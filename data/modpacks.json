@@ -1,0 +1,1156 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29T16:31:14+08:00",
+  "total": 22,
+  "meta": {
+    "source": "bilibili-wbi-search",
+    "llmReviewEnabled": false,
+    "lastRunStats": {
+      "searchHits": 153,
+      "inspected": 60,
+      "accepted": 25,
+      "grayZone": 23,
+      "rejected": 35
+    }
+  },
+  "items": [
+    {
+      "bvid": "BV1wD2KzxE4H",
+      "aid": 117868532336354,
+      "title": "【MC整合包发布】冒险向：根本没有这样的整合包！V1.0.1 一款纯正的粪作！",
+      "packName": "冒险向：根本没有这样的 V1.0.1 一款纯正的粪作",
+      "description": "这是一个冒险向的休闲恶搞整合包，你将与好朋友皮革一起探险。 目前为测试版，更多内容请等待后续更新，欢迎品尝新鲜的大份。 你会陪伴着这条黄金巨蟒一起成长的，对吧 夸克网盘：https://pan.quark.cn/s/11f73276a6c4 钛盘：https://ttttt.link/f/6b33628faeb40 小飞机网盘：https://share.feijipan.com/s/WXi00G48 作者真的尽力了，第一次做整合包，各种操作还不太熟悉，导致文件有点大，就没搞蓝奏云 要是玩的人多我再建个Q群 给个三连吧，做这个整合包目前总消费¥77.42，作者也是为爱发电，感谢您的支持 拒绝收费整合包，从你我做起",
+      "cover": "https://i1.hdslb.com/bfs/archive/d2adfd765c3e737bdb5a7bfcb4012b69582fe863.jpg",
+      "duration": 60,
+      "durationText": "01:00",
+      "pubdate": 1798531381,
+      "tname": "",
+      "author": {
+        "mid": 2016057914,
+        "name": "门口基本",
+        "face": "https://i2.hdslb.com/bfs/face/001a430182836c2c567f0707f32f75b34ee7538f.jpg"
+      },
+      "stats": {
+        "view": 5,
+        "like": 2,
+        "favorite": 0,
+        "coin": 0,
+        "reply": 0
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "蓝奏云",
+        "爱发电"
+      ],
+      "biliTags": [
+        "游戏",
+        "娱乐",
+        "猎奇",
+        "自制",
+        "AI",
+        "沙盒游戏",
+        "整合包",
+        "我的世界",
+        "奶龙",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,蓝奏云(+28)"
+      ]
+    },
+    {
+      "bvid": "BV14q2Pz4Ebk",
+      "aid": 117867643209698,
+      "title": "【MC整合包发布：命轮无章IV】当黑魔法与现代军火彻底融合，子弹不再是枪械唯一的弹药！无限维度迎来史诗级革新，全新枪械强化系统解锁，以血肉与钢铁铸造末日神兵！",
+      "packName": "【MC整合包发布：命轮无章IV】当黑魔法与现代军火彻底融",
+      "description": "本整合包在关注后私信\"已三连\"也无法获取 一周内下载如果过w就火速推出服务端! 这个包的下载量数据好差哎,为什么这么好玩的包没人玩嘞,伤心了www 总之这是一个颠覆性的大更新,现在整合包的可玩性与深度更上一层! 战斗的爽感也会更强! 下载链接:https://www.xyebbs.com/res-id/IR4 交流群:1018021087",
+      "cover": "https://i1.hdslb.com/bfs/archive/8adbacb0679be305dc72931692b2239732502542.jpg",
+      "duration": 79,
+      "durationText": "01:19",
+      "pubdate": 1798517753,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 1841,
+        "like": 269,
+        "favorite": 160,
+        "coin": 41,
+        "reply": 22
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "恐怖求生",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《MONTAGEM XONADA》",
+        "整合包",
+        "沙盒游戏",
+        "我的世界",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1c12wzVEwM",
+      "aid": 117864774240563,
+      "title": "狗屎后室整合包震撼发布",
+      "packName": "狗屎后室震撼",
+      "description": "有个 小bug没修，应该不影响流程，如果误入了levelfun可以开作弊使用backroom指令切走 目前处于未完成版，本质还是走路模拟器，每层没有任务 流程非常短,你甚至可以开局直接打最终boss 下载链接 https://sanss.lanzout.com/irLEw4l30u5e (不恰夸克网盘的米)",
+      "cover": "https://i1.hdslb.com/bfs/archive/7e6ce27c8589de66592d3800af00a511c6d85751.jpg",
+      "duration": 21,
+      "durationText": "00:21",
+      "pubdate": 1798473799,
+      "tname": "",
+      "author": {
+        "mid": 440167419,
+        "name": "_TruNK",
+        "face": "https://i0.hdslb.com/bfs/face/e10b513a29dbbe14b04c928755a3ea756307f940.jpg"
+      },
+      "stats": {
+        "view": 153,
+        "like": 4,
+        "favorite": 0,
+        "coin": 0,
+        "reply": 0
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "蓝奏云",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "整合包",
+        "我的世界",
+        "后室",
+        "mod"
+      ],
+      "isOriginal": false,
+      "releaseScore": 68,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘,蓝奏云(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1MT2cznEnt",
+      "aid": 117863700564200,
+      "title": "【MC整合包发布】新手不迷路、老手不无聊：《遗尘往事》1.1.0正式发布",
+      "packName": "遗尘往事",
+      "description": "下载链接： 夸克网盘： https://pan.quark.cn/s/776f999d8d82?pwd=9YCJ 百度网盘： https://pan.baidu.com/s/1w9zqKOG_Y9-6K1VvkHggdQ?pwd=love 迅雷网盘： https://pan.xunlei.com/s/VP9wMPltMychZtcuROsrDzwAA1?pwd=vaa4 如果有疑问，请加Q群，或者站内评论区，私信都可，UP经常看！ Q群：273074981",
+      "cover": "https://i2.hdslb.com/bfs/archive/21cc6b6dee6ba01a4eed1b003bd73df10842b891.jpg",
+      "duration": 443,
+      "durationText": "07:23",
+      "pubdate": 1798457599,
+      "tname": "",
+      "author": {
+        "mid": 600367647,
+        "name": "创想云云云",
+        "face": "https://i0.hdslb.com/bfs/face/667ed197f477b2e7c1a89f97661debbbbb2cdeca.jpg"
+      },
+      "stats": {
+        "view": 7983,
+        "like": 324,
+        "favorite": 722,
+        "coin": 153,
+        "reply": 116
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界整合包推荐",
+        "整合包",
+        "MOD",
+        "沙盒游戏",
+        "单机游戏",
+        "我的世界",
+        "元旦",
+        "优质",
+        "宣传片",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1ny2pzeE7y",
+      "aid": 117862458989942,
+      "title": "【最新整合包发布】最终魔法使1.0",
+      "packName": "最终魔法使1.0",
+      "description": "交流群：1092111806 整合包链接：https://bbsmc.net/modpack/fme",
+      "cover": "https://i1.hdslb.com/bfs/archive/2e98cd6b11defc72cf5b96f87a8e5737fc1bcf15.jpg",
+      "duration": 294,
+      "durationText": "04:54",
+      "pubdate": 1798438586,
+      "tname": "",
+      "author": {
+        "mid": 1424949239,
+        "name": "落烟雨辰呀",
+        "face": "https://i2.hdslb.com/bfs/face/e7b0dc828be411a30fdb54271c82f5feb701e08c.jpg"
+      },
+      "stats": {
+        "view": 2404,
+        "like": 119,
+        "favorite": 129,
+        "coin": 44,
+        "reply": 44
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "发现《Meaning the start》",
+        "我的世界",
+        "沙盒游戏",
+        "MOD",
+        "魔法",
+        "整合包",
+        "RPG",
+        "最终魔法使",
+        "像素风",
+        "最新"
+      ],
+      "isOriginal": false,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
+      ]
+    },
+    {
+      "bvid": "BV1Xu2jzPEco",
+      "aid": 117858130533846,
+      "title": "【MC整合包更新】MON0.7.5 枪绳 高低姿态持枪 更多尼龙以及PVP模式",
+      "packName": "【MC整合包更新】MON0.7.5 枪绳 高低姿态持枪",
+      "description": "MON0.7.5版本更新日志 ·增加PVP模式 ·增加枪械的枪绳配件，增加持枪时的机动性 ·增加浪人腰带 ·增加UCP迷彩，重绘AOR1、AOR2迷彩 ·增加更多角色语音 ·增加改枪的数值显示 ·增加高/低姿态持枪动画 ·优化踢门动画 ·适配枪包弹匣兼容问题 ·优化AI队友的部分寻路问题，并可以自动收集证物/上报 ·优化门的交互 修复BUG ·修复了左轮武器无法持盾开火问题 ·修复了左轮武器的弹药问题 ·修复了部分地图中的嫌疑人/平民的AI问题 ·修复了地图中荧光棒/掉落物/布娃娃不消失的问题 ·修复了部分情况下玩家无法喊话的问题 ·修复了枪械的弹道问题 ·修复了部分嫌疑人不会晕眩的问题 ·修复了玩家观战时无法重置的问题 感谢@caiye_FRL 制作的枪械模型 感谢@早濑优香老婆的计算器 的SOCOM Weapons Pack枪包 https://www.curseforge.com/minecraft/customization/taczsocom-weapons-pack 以及感谢各模组开发者和各位玩家，你们的支持是我创作的动力",
+      "cover": "https://i2.hdslb.com/bfs/archive/db0695d6f96306d3a6a6a4a6965d8afe97826385.jpg",
+      "duration": 53,
+      "durationText": "00:53",
+      "pubdate": 1798372686,
+      "tname": "",
+      "author": {
+        "mid": 322197853,
+        "name": "Locknar",
+        "face": "https://i1.hdslb.com/bfs/face/2d5dcefb984e5a5c07f0b3197aaba1200333e578.jpg"
+      },
+      "stats": {
+        "view": 4585,
+        "like": 357,
+        "favorite": 220,
+        "coin": 159,
+        "reply": 150
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "恐怖求生",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "CurseForge"
+      ],
+      "biliTags": [
+        "发现《blunt》",
+        "战术",
+        "FPS",
+        "我的世界",
+        "硬核",
+        "TacZ",
+        "像素风",
+        "特警",
+        "MC整合包",
+        "Ready or Not"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1ey2jzgEQv",
+      "aid": 117857476215873,
+      "title": "【MC整合包】主打群架优化的史诗战斗整合包！艾尔吉亚的颂歌：解放的战火 更新发布！",
+      "packName": "主打群架优化的史诗战斗 艾尔吉亚的颂歌：解放的战火 更新",
+      "description": "总有一天，能悠闲地与天使共舞…… The Anthem of Erusea: Flames of Liberation 【艾尔吉亚的颂歌：解放的战火】 各位，圣诞节快乐（虽然还没到）！ 这是一款以史诗战斗为核心、架空世界观驱动的线性剧情整合包。 你将扮演阿尼亚大陆伊斯托伐克帝国的一位传道士——永濑莹，踏上古尤吉亚大陆，与老骑士塔布洛伊德并肩作战，夺回被古欧西亚大陆萨宾帝国侵略的艾尔吉亚王国。 在整合包中，你将与形形色色的王牌中队交锋。没有耐久限制，没有耐力限制，也没有饱食度限制——让你全身心投入这场史诗级的作战体验。 本整合包发展的世界观并不在SR星，而是在“奇幻与扯淡”世界观里发生的一个不明所以的故事（枫叶：不要吐槽我剧本，我希望这处这么写，那我就这么写。） 总之，你找到了人生中最尤吉亚人的时光，音乐很棒，就连尤利西斯也会坠落。 ***下载链接见置顶评论*** （有问题或为了唠嗑欢迎加群： 一群：526239979（推荐，除非人满），二群：665050593（不建议加，不怎么看）",
+      "cover": "https://i0.hdslb.com/bfs/archive/04ae919f2aff770384d0e7425eaa928f1f816af7.jpg",
+      "duration": 143,
+      "durationText": "02:23",
+      "pubdate": 1798362531,
+      "tname": "",
+      "author": {
+        "mid": 89847924,
+        "name": "岩星MegamegaStar",
+        "face": "https://i0.hdslb.com/bfs/face/2bec707ead434cb473b966b6eab0681a0b13fe2b.jpg"
+      },
+      "stats": {
+        "view": 3690,
+        "like": 160,
+        "favorite": 214,
+        "coin": 34,
+        "reply": 24
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "置顶评论自取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《ZERO》",
+        "沙盒游戏",
+        "我的世界",
+        "MOD",
+        "minecraft",
+        "像素风",
+        "史诗战斗",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 60,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含获取指引:置顶评论自取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1bD25ztEqM",
+      "aid": 117856637358003,
+      "title": "《星之篇章：新视野》整合包发布，永不跑路！我们制作了[万机星穹]二代目！！",
+      "packName": "星之篇章：新视野",
+      "description": "别人众筹 800 块喜提连夜跑路，我们 0 块 MIT 免费开源还要倒贴 160 个模组伺候你！ MC 1.21.1 / NeoForge 硬核（大概）魔改整合包《星之篇章：新视野》v0.1.0 震撼降世！ 嫌原版太轻松？嫌别家整合包光画大饼？这里有 21 章 488 项手写任务，包教包会（教不会就进群骂作者），带你从手撸木头一路考公考研读到博士后： · 四维奥术 ME 控制器：接满魔源/魔力/气压再塞两罐罐装魔灵，通个网比写毕业论文还累 · 三大星穹温室 & 四阶五合一输入总成：懂不懂什么叫真·科技魔法深度融合啊（战术后仰） · 万机星穹传送门：把你辛苦挖的钻石绿宝石 1:1 丢进去，光荣换取天空厕所原味大便 · 终局双奶娃 & 奶豆三巨构：零电耗手搓模拟创造模式与九大权能，最后把通用创造单元丢进传送门，原地喜提「博士后证明」毕业证 GitHub 免费白嫖（开源无暗门）：https://github.com/TrZeal/Chapter-of-Meteor-New-Horizon/releases/tag/v0.1.0 整合包 QQ 群：1141361120（进群领包 / 催更 / 现场抓作者修 Bug）",
+      "cover": "https://i1.hdslb.com/bfs/archive/61f1ba1e0ed07e25f2c18e418f172abc13f53a89.jpg",
+      "duration": 161,
+      "durationText": "02:41",
+      "pubdate": 1798349767,
+      "tname": "",
+      "author": {
+        "mid": 372615647,
+        "name": "TrZeal_",
+        "face": "https://i2.hdslb.com/bfs/face/faf632be4ff9fe64beb9f7929cc6789fb3727e7a.jpg"
+      },
+      "stats": {
+        "view": 2194,
+        "like": 48,
+        "favorite": 83,
+        "coin": 29,
+        "reply": 24
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "科技工业",
+        "魔法奇幻",
+        "恐怖求生",
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "GitHub/Gitee"
+      ],
+      "biliTags": [
+        "我的世界整合包",
+        "我的世界",
+        "奶娃",
+        "永不跑路",
+        "超级诈骗王秋圣",
+        "mc"
+      ],
+      "isOriginal": true,
+      "releaseScore": 100,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:GitHub/Gitee(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1dJ2LzqE9o",
+      "aid": 117856519854812,
+      "title": "《寄生真菌》测试版整合包发布｜我的世界1.21｜下载链接在简介",
+      "packName": "寄生真菌",
+      "description": "11岁自制休 闲整合包（bushi） 下载链接https://pan.quark.cn/s/7add0e1049bf#/list/share",
+      "cover": "https://i1.hdslb.com/bfs/archive/94a309c5b7c34e6863db607c01ed98f48d459a83.jpg",
+      "duration": 570,
+      "durationText": "09:30",
+      "pubdate": 1798348023,
+      "tname": "",
+      "author": {
+        "mid": 3546382761724568,
+        "name": "寄生真菌的作者",
+        "face": "https://i2.hdslb.com/bfs/face/1ce2dd048cc105968f183c82e94feb4e326756cd.jpg"
+      },
+      "stats": {
+        "view": 305,
+        "like": 5,
+        "favorite": 8,
+        "coin": 2,
+        "reply": 23
+      },
+      "mcVersions": [
+        "1.21.1",
+        "1.21"
+      ],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "寄生真菌",
+        "逃逸：寄生体",
+        "1.21.1整合包发布",
+        "自制整合包",
+        "寄生体"
+      ],
+      "isOriginal": true,
+      "releaseScore": 94,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1ma2VzDEUA",
+      "aid": 117855345450434,
+      "title": "【MC整合包发布：命轮无章 IV】当真菌不断进化，维度秩序彻底崩塌！你将踏入完全随机的未知维度，以黑魔法与现代枪械杀穿菌疫末日！",
+      "packName": "【MC整合包发布：命轮无章 IV】当真菌不断进化，维度秩",
+      "description": "本整合包在关注后私信\"已三连\"也无法获取 一周内下载如果过w就火速推出服务端! 宣传片基本没展示啥东西,大家还是自己下载体验一下比较好awa 以真菌末日、随机维度、地牢探险、现代枪械与禁忌巫法为核心的生存冒险整合包。在这个逐渐走向毁灭的世界中，你必须抢在真菌完成最终进化之前，从无数未知的异世界中寻找逆转命运的力量！ 下载链接:https://www.xyebbs.com/res-id/IR4",
+      "cover": "https://i0.hdslb.com/bfs/archive/9e92b405fb810ccf5465d42a07f9ae71b52ca062.jpg",
+      "duration": 107,
+      "durationText": "01:47",
+      "pubdate": 1798330094,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 18538,
+        "like": 1794,
+        "favorite": 1510,
+        "coin": 220,
+        "reply": 79
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险",
+        "恐怖求生",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《SLOW MOTION (高燃版)》",
+        "我的世界",
+        "沙盒游戏",
+        "像素风",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1QCSgz4E7C",
+      "aid": 117848416455207,
+      "title": "【MC整合包发布】天空开拓者：耕云纪元v0.2.5-云海食肆篇（巨量定制内容！模拟经营！连锁开店！空岛地形！火车网络！全新商店系统！",
+      "packName": "【MC整合包发布】天空开拓者：耕云纪元v0.2.5-云海",
+      "description": "关注私信获取整合包下载链接！！！三连拜托了！ 关注私信获取整合包下载链接！！！三连拜托了！ 关注私信获取整合包下载链接！！！三连拜托了！ 赞助可加赞助群 赞助10r档位可以入驻0.2版本的赞助者殿堂（也是出生点空岛） 并且会作为模拟经营玩法的顾客出现在游戏里 具体看主页置顶动态哦 频道也已经创建了tx频道：pd97602046 整合包反馈④群1135722304 视频发出来的时候0.2.6版本已经发布了 本次更新添加了模拟经营玩法 基于下单了mod进行了巨量内容重置 制作了全新的ui界面以及玩法优化 新增12种店铺 自制一键生成mod 并添加了11种预制建筑图纸 新增400余种家具以及店铺属性加成 将1000余种食物进行分类并添加到不同店铺内 28名带剧情的特殊顾客以及5种特殊剧情事件 28种特殊纪念品家具 并添加了第一人称沉浸式做饭mod 添加多种全新设定以及全新的商店系统！",
+      "cover": "https://i2.hdslb.com/bfs/archive/37d96a2742d281936be508c6040a906dd89d8cac.jpg",
+      "duration": 131,
+      "durationText": "02:11",
+      "pubdate": 1798279200,
+      "tname": "",
+      "author": {
+        "mid": 122464337,
+        "name": "蒜蓉小龙虾lesiry",
+        "face": "https://i2.hdslb.com/bfs/face/1731061bec294718a0db80e1e9c11ba408032249.jpg"
+      },
+      "stats": {
+        "view": 15199,
+        "like": 927,
+        "favorite": 622,
+        "coin": 714,
+        "reply": 188
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "RPG冒险",
+        "空岛生存",
+        "养老种田",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Stardew Valley Overture》",
+        "整点电子榨菜",
+        "整合包",
+        "我的世界",
+        "剧情",
+        "模拟经营",
+        "冒险",
+        "机械动力",
+        "养老",
+        "航空学"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1xiSuzVEHZ",
+      "aid": 117846738736781,
+      "title": "【MC整合包发布】奇妙商店物语2.0 酒馆！买车！蜜雪冰冰！",
+      "packName": "奇妙商店物语2.0 酒馆 买车 蜜雪冰冰",
+      "description": "关注获取下载链接！！！求大家多多三连！！！！谢谢大家！！ 关注获取下载链接！！！求大家多多三连！！！！谢谢大家！！ 关注获取下载链接！！！求大家多多三连！！！！谢谢大家！！ 此次发动前的四十一秒内，商店物语再次响起了玩家的吟唱。「餐馆」「双S」「冷切火腿」「07通铺」。此刻「桌」「椅」在全家桶眼前完成了交叠，全家桶也没有任何机会阻止「AAA火腿批发」的诞生了。无限制的火腿如同核爆一般在后厨亮起，象征着人类文明的摩天大楼成片成片消失 废墟之中拼尽全力护住自己的全家桶无力地靠在残破的建筑上支撑身体。也就是说——没错，是玩家赢了。",
+      "cover": "https://i2.hdslb.com/bfs/archive/8a9a5e33d2e6796617aedbcc6f31a8add39220e7.jpg",
+      "duration": 114,
+      "durationText": "01:54",
+      "pubdate": 1798198702,
+      "tname": "",
+      "author": {
+        "mid": 3706929822042789,
+        "name": "终极劲爽全家桶",
+        "face": "https://i0.hdslb.com/bfs/face/90ab7fb06432b1416c51a2892936b73d95d7cea5.jpg"
+      },
+      "stats": {
+        "view": 36152,
+        "like": 2363,
+        "favorite": 1766,
+        "coin": 948,
+        "reply": 228
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "整合包",
+        "我的世界",
+        "模拟经营",
+        "Minecraft",
+        "奇妙商店物语",
+        "养老",
+        "像素风",
+        "休闲",
+        "物语",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV131SYzsEnG",
+      "aid": 117844759020667,
+      "title": "MC专家整合包“寄巢花园”发布宣传片",
+      "packName": "专家“寄巢花园”宣传片",
+      "description": "这是一个围绕着“寄生体”主题展开的1.20.1整合包。 整合包下载 | Github整合包支持与发布仓库 https://github.com/Parasitic-Garden/Parasitic-Garden-Modpack/releases BBSMC https://bbsmc.net/modpack/parasitic-garden Curseforge (等待审核) https://www.curseforge.com/minecraft/modpacks/parasitic-garden/ MC百科 (等待审核) 制作名单 | 整合包设计 @SeanLenardB 测试 @葡萄糖不吃葡萄 @Mad-sky @放弃思考の乔孙 @听风散尽秋雨 @REMAIN_Sama @D0N9-XU @安逸Cyrene 文本(英语) @葡萄糖不吃葡萄 @SeanLenardB 文本(中文) @Mad-sky @葡萄糖不吃葡萄 @SeanLenardB 感谢所有让整合包发生的寄生体！ 音乐 | Sean Lenard B. - Prism Core (Extended) [Disclaimer] *I do not own the game, images or music used in the video unless otherwise explicitly specified. I",
+      "cover": "https://i1.hdslb.com/bfs/archive/6c1d91279b218d440bb522864c83242910c9c3d1.jpg",
+      "duration": 77,
+      "durationText": "01:17",
+      "pubdate": 1798170300,
+      "tname": "",
+      "author": {
+        "mid": 148850304,
+        "name": "SeanLenardB",
+        "face": "https://i0.hdslb.com/bfs/face/56265a903646fc7fc6e09a2ca359f3da3de40c5b.jpg"
+      },
+      "stats": {
+        "view": 9354,
+        "like": 254,
+        "favorite": 278,
+        "coin": 106,
+        "reply": 177
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "MC百科",
+        "GitHub/Gitee"
+      ],
+      "biliTags": [
+        "MC",
+        "我的世界",
+        "Sean Lenard B.",
+        "专家包",
+        "深度魔改",
+        "专家整合包",
+        "寄生体"
+      ],
+      "isOriginal": false,
+      "releaseScore": 78,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:CurseForge,MC百科(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV17US8zdENf",
+      "aid": 117842125129700,
+      "title": "我的世界自制整合包-地图正式发布【枪械过关玩法】",
+      "packName": "自制 地图正式",
+      "description": "地图做好了，正式放出来给大家玩。地图本体和资源包是分开的，两个都要下，下完自己组装一下，地图大约 150MB，资源包 300MB。 主线五关，另外还有几张附加关卡，其中一关能跟雪人在冰原上一起打。机制都齐了：击杀拿积分换升级，近战武器双倍积分，能切难度，有存档点。每关天花板上有个按钮，按了能召唤村民帮忙抗伤害。第四关可以撤离，回来升个级、把狗召出来再继续。第三关前面还有个隐藏点，能刷到一把高伤害的刀。 小提醒：玩家面部没有防护，被弓箭手打到头会直接被秒杀，可以背身挡一下；爆头伤害很高，打怪尽量瞄头。下载链接在评论区，地图刚做完没两天，还有 bug，我后面会接着改。 我用夸克网盘给你分享了「1.20.1-清剿.zip」，点击链接或复制整段内容，打开「夸克网盘APP」即可获取。 /~f60c3dDIko~:/ 链接：https://pan.quark.cn/s/86886080682b",
+      "cover": "https://i2.hdslb.com/bfs/archive/2957cf6b95d0eab902cbf5e81a14dd3233d623e9.jpg",
+      "duration": 678,
+      "durationText": "11:18",
+      "pubdate": 1798156800,
+      "tname": "",
+      "author": {
+        "mid": 412510148,
+        "name": "尘封夕夏",
+        "face": "https://i2.hdslb.com/bfs/face/59d13717a8882268cc0fed8b08045e766be2bf25.jpg"
+      },
+      "stats": {
+        "view": 277,
+        "like": 4,
+        "favorite": 4,
+        "coin": 0,
+        "reply": 4
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "恐怖求生",
+        "剧情任务",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "MOD",
+        "沙盒游戏",
+        "我的世界",
+        "枪械",
+        "僵尸",
+        "地图",
+        "演示",
+        "自制地图",
+        "玩法",
+        "像素风"
+      ],
+      "isOriginal": true,
+      "releaseScore": 94,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1WKUXzfEVx",
+      "aid": 117836420744436,
+      "title": "整合包发布；「基因英雄·末日」0.3——十环，万磁王镭射眼加强以及其他的一些更新制作。",
+      "packName": "整合包发布；「基因英雄·末日」0.3——十环，万磁王镭射",
+      "description": "我用夸克网盘给你分享了「基因英雄·末日0.3.zip」，点击链接或复制整段内容，打开「夸克APP」即可获取。/~7c073dBy6e~:/链接：https://pan.quark.cn/s/ac7602454cdf",
+      "cover": "https://i0.hdslb.com/bfs/archive/e1e6fb203ae89b611635bbd737b33d491774ba41.jpg",
+      "duration": 272,
+      "durationText": "04:32",
+      "pubdate": 1798071600,
+      "tname": "",
+      "author": {
+        "mid": 3546891946035739,
+        "name": "水元呀",
+        "face": "https://i1.hdslb.com/bfs/face/1b35e200d0ade9ab0bbe275d96cac41ee42faaf1.jpg"
+      },
+      "stats": {
+        "view": 6185,
+        "like": 179,
+        "favorite": 167,
+        "coin": 53,
+        "reply": 24
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "恐怖求生"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "发现《IVORY TOWER》",
+        "沙盒游戏",
+        "漫威",
+        "我的世界",
+        "MOD",
+        "整合包",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1LjUUziEfh",
+      "aid": 117834306820455,
+      "title": "【独创玩法/类幸存者/肉鸽/可咸鱼】整合包发布：超限征伐2.0！",
+      "packName": "：超限征伐2.0",
+      "description": "超限征伐2.0正式发布！ 制作初衷：打造一个极致放松解压好玩的整合包，让大家玩的开心，玩的轻松，玩的自由 核心玩法：赚取足够多的资金，来让自己不断变强迎接更难的挑战 有独创玩法与极致的视觉体验，类幸存者肉鸽玩法，也可以选择其他的玩法。 无论是新手也好，老手也好，此包都能给你们带来独特的体验。 整合包需要导入到启动器安装 链接：https://pan.quark.cn/s/1ceae3e16ce8",
+      "cover": "https://i2.hdslb.com/bfs/archive/ee45e4082b13c2d31397c2f0a9b980744a5d8540.jpg",
+      "duration": 709,
+      "durationText": "11:49",
+      "pubdate": 1798016400,
+      "tname": "",
+      "author": {
+        "mid": 1480503380,
+        "name": "菩-提-树-下",
+        "face": "https://i2.hdslb.com/bfs/face/56611428778acc0aab35afae9cc7dd1efba30075.jpg"
+      },
+      "stats": {
+        "view": 9111,
+        "like": 214,
+        "favorite": 328,
+        "coin": 50,
+        "reply": 103
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "发现《逆战》",
+        "我的世界",
+        "冒险",
+        "枪械",
+        "整合包",
+        "拔刀剑",
+        "类幸存者",
+        "tacz",
+        "超限征伐",
+        "肉鸽"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV14hU2zEEan",
+      "aid": 117833317024649,
+      "title": "[光谱/养成/冒险/安塔奇]整合包0.6.0发布&更新汇总：围绕光谱世界展开的冒险 1.21.1",
+      "packName": "[光谱/养成/冒险/安塔奇]整合包0.6.0发布&更新汇",
+      "description": "游戏版本-1.21.1 食用方法： 推荐使用Java23，建议分配8GB以上内存，小于8GB可能出现卡顿 建议使用PCL2导入整合包（主要是没用过其他启动器 ———————————————————————— 获取方法： https://pan.quark.cn/s/a7d4311574d9 或 Q群：686527201 ———————————————————————— 视频素材：我自己 视频制作：我自己 文案：我自己 表情包and梗图：取自网络 配音：曼波 目前只在本站发布，无其他平台分身",
+      "cover": "https://i0.hdslb.com/bfs/archive/3dc4d18b2c643f1ce5e04cbe79d401476347c491.jpg",
+      "duration": 333,
+      "durationText": "05:33",
+      "pubdate": 1797993886,
+      "tname": "",
+      "author": {
+        "mid": 168928500,
+        "name": "番名为茄",
+        "face": "https://i0.hdslb.com/bfs/face/b189754ec5497b34c1cb1b4359b128722d3aba5a.jpg"
+      },
+      "stats": {
+        "view": 739,
+        "like": 33,
+        "favorite": 21,
+        "coin": 16,
+        "reply": 3
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "生存",
+        "我的世界",
+        "冒险",
+        "Minecraft",
+        "安塔奇",
+        "AntOS",
+        "晶体工艺",
+        "光谱世界",
+        "MC整合包",
+        "整合包发布"
+      ],
+      "isOriginal": false,
+      "releaseScore": 64,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘(+28)",
+        "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1LxURz9ERM",
+      "aid": 117819593196653,
+      "title": "[MC整合包发布]踏上美食与狩猎之旅——𝑮𝒐𝒖𝒓𝒎𝒆𝒕𝑯𝒖𝒏𝒕𝒆𝒓:𝑾𝒐𝒓𝒍𝒅",
+      "packName": "[MC整合包发布]踏上美食与狩猎之旅——𝑮𝒐𝒖𝒓𝒎𝒆𝒕𝑯",
+      "description": "我是佩拉瑞斯，我将向你展示，怎样才能在这片方块世界上、某些最危险的地方获取食材。 在这些地方，如果没有一口趁手的锅铲和过硬的本领，你甚至连一晚都活不下去。 收拾行囊，准备出发吧！ 整合包下载：见评论区 反馈与联机交流群：433592358",
+      "cover": "https://i2.hdslb.com/bfs/archive/21d921c536b09ec3c36e46eae42f4bc7fdcf4dc3.jpg",
+      "duration": 313,
+      "durationText": "05:13",
+      "pubdate": 1797823800,
+      "tname": "",
+      "author": {
+        "mid": 470114423,
+        "name": "Perarisu",
+        "face": "https://i2.hdslb.com/bfs/face/1ca81619f0e8a4a41776c13e95881874f96e70bc.jpg"
+      },
+      "stats": {
+        "view": 87297,
+        "like": 3445,
+        "favorite": 4745,
+        "coin": 1226,
+        "reply": 352
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "发现《《舌尖上的中国》片头音乐》",
+        "怪物猎人",
+        "冒险",
+        "整合包",
+        "我的世界",
+        "怪物猎人世界",
+        "Minecraft",
+        "史诗战斗",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1HAU5z7EYF",
+      "aid": 117811020044375,
+      "title": "【正式版整合包】什么叫我在MC里玩灾厄？——异界手记",
+      "packName": "什么叫我在里玩灾厄 异界手记",
+      "description": "【下载地址在置顶动态】 ========================== 感谢大家这一周来不断的反馈！ 到此为止，共消耗350亿token 正式版之后的更新都会支持更新包覆盖，能够保留存档 ========================== 整合包会保持更新，不过不会再像之前一样两三天一更甚至日更了（） 这是我第一次做整合包，有任何改动建议都欢迎私信反馈，后续每收集一定数量的反馈就会进行一次更新 喜欢的话就点点三连关注吧，后续小更新会在动态发布 ========================== 言尽于此，玩得开心",
+      "cover": "https://i0.hdslb.com/bfs/archive/1075c132514a793f8e8cc27e469f6fd588ac784f.jpg",
+      "duration": 210,
+      "durationText": "03:30",
+      "pubdate": 1797653642,
+      "tname": "",
+      "author": {
+        "mid": 109066388,
+        "name": "风小黑",
+        "face": "https://i2.hdslb.com/bfs/face/a8ede087a4d26d7dd14b0d811c43817680c85780.jpg"
+      },
+      "stats": {
+        "view": 68434,
+        "like": 3101,
+        "favorite": 3230,
+        "coin": 1154,
+        "reply": 769
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《The Tale of a Cruel World》",
+        "泰拉瑞亚",
+        "MOD",
+        "我的世界",
+        "Minecraft",
+        "灾厄",
+        "正式版",
+        "Terraria",
+        "Calamity mod",
+        "整合包发布"
+      ],
+      "isOriginal": false,
+      "releaseScore": 60,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1d5UAzgEyk",
+      "aid": 117788387647316,
+      "title": "【宣传PV】你管这叫整合包？！全网首个大型MC ARG剧情解谜游戏即将发布！",
+      "packName": "你管这叫 全网首个大型 ARG剧情解谜游戏即将",
+      "description": "本视频为作品宣传PV，部分画面及内容仍处于开发阶段，最终效果请以正式发布版本为准 这是一款基于 Minecraft 设计,由我和GPT6.3辅助开发的大型 ARG 剧情策略解谜整合包，融合沉浸式剧情、心理博弈、策略推演与跨媒介解谜，尝试打破传统整合包的玩法框架，模糊游戏与现实之间的界限 这一次，我想以独立游戏的标准，重新探索 Minecraft 整合包的可能性 作品类型：ARG / 剧情 / 策略 / 解谜 / 心理悬疑 开发状态：立项制作阶段 发布时间：敬请关注后续动态 希望有一天，当我们提起 Minecraft 整合包时，想到的不只是传统定义的整合包，更是一部拥有独立世界观、完整叙事与独特玩法的游戏作品 [更多信息请看置顶评论]",
+      "cover": "https://i2.hdslb.com/bfs/archive/3d2101694ddcd6194613a4666e85185699959d85.jpg",
+      "duration": 57,
+      "durationText": "00:57",
+      "pubdate": 1797308263,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 38023,
+        "like": 1621,
+        "favorite": 1687,
+        "coin": 422,
+        "reply": 80
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "置顶评论自取"
+      ],
+      "biliTags": [
+        "原创",
+        "整合包",
+        "剧情向",
+        "解密游戏",
+        "我的世界",
+        "Minecraft",
+        "心理悬疑",
+        "ARG"
+      ],
+      "isOriginal": false,
+      "releaseScore": 60,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含获取指引:置顶评论自取(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV178khzGEyB",
+      "aid": 117732351740716,
+      "title": "什么？刚更新的等价就被ban了？《李芒果空岛》整合包3.7.0发布",
+      "packName": "李芒果空岛",
+      "description": "李芒果空岛 3.7.0 更新内容： · 主菜单新增 DLC 按钮，视觉类模组可以随时禁用，不用退游戏 · 村民交易重做，附魔支持一键刷新 · 附魔突破等级上限，最高能到原版附魔+4的等级 · 新增机械动力模组 · 移除了等价交换，重新调平衡 整合包内模组有问题可以进群反馈，单独的模组问题建议反馈给原作者。 群号：1134901056 下载地址：https://bbsmc.net/modpack/limango-skyblock",
+      "cover": "https://i0.hdslb.com/bfs/archive/02d8c0d61071b6a7f8ee91b54f669cbc1366d7c3.jpg",
+      "duration": 419,
+      "durationText": "06:59",
+      "pubdate": 1796453196,
+      "tname": "",
+      "author": {
+        "mid": 3546614106949704,
+        "name": "--Eleven-_-",
+        "face": "https://i0.hdslb.com/bfs/face/baaad2399f847e87b8e4eb82f68f455f5c0b7c80.png"
+      },
+      "stats": {
+        "view": 2234,
+        "like": 26,
+        "favorite": 24,
+        "coin": 14,
+        "reply": 25
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "空岛生存"
+      ],
+      "downloadChannels": [
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Flower Dance》",
+        "我的世界？我的世界启动！",
+        "MC",
+        "游戏实况",
+        "整合包",
+        "沙盒游戏",
+        "我的世界",
+        "原创",
+        "李芒果空岛",
+        "空岛"
+      ],
+      "isOriginal": false,
+      "releaseScore": 60,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含获取指引:交流群获取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV18V1gzVEoP",
+      "aid": 117695810903933,
+      "title": "【MC整合包发布: 永生V1.3】超级大更新! 一场提升自我的征途，一段关于探索的史诗!!!",
+      "packName": "超级大更新  一场提升自我的征途，一段关于探索的史诗",
+      "description": "整合包：【永生·零 溯忆】发布 整合包版本：1.20.1；整合包主题：地牢肉鸽 支持多人,建议1~6,最多10人 整合包特色：几乎百分百原创内容(战斗体系,敌人,武器,收藏品等)，附带专属地图，给玩家流畅愉快的游戏体验 在探索途中，利用自己的【职业技能】，获得【天赋】和【收藏品】，构筑出自己喜欢的流派并且探索这个世界的真相吧! --------------------------- 目前为公测V1.3，后续会更新或调整大量新内容 如果你有建议/灵感需要提出/投稿，请加QQ群932358868私信我(群主)！ 该整合包(包括核心模组和地图)永久免费 --------------------------- 夸克 客户端下载地址: 链接：链接：https://pan.quark.cn/s/bb46a6197950?pwd=Y7N9 提取码：Y7N9 夸克一直把服务端判定为违规文件orz 要服务端请加群或者走底下googledrive下载 Googledrive下载地址(内容一致): 客户端-下载包(需要下载): https://drive.google.com/file/d/1KtemYz-11BGNpvXG3X6fc66aV07woSGm/view?usp=sharing 服务端: https://drive.google.com/file/d/1piQuNeRPIiUKJFsrAl-",
+      "cover": "https://i1.hdslb.com/bfs/archive/1d2d44b0e34f42e3c62add1ccb4bf90da96a834f.jpg",
+      "duration": 277,
+      "durationText": "04:37",
+      "pubdate": 1795906800,
+      "tname": "",
+      "author": {
+        "mid": 335350270,
+        "name": "TearH_Pi",
+        "face": "https://i1.hdslb.com/bfs/face/7832d5d78364e1967e4d7df37a113444b2daaeb6.jpg"
+      },
+      "stats": {
+        "view": 96923,
+        "like": 1592,
+        "favorite": 2253,
+        "coin": 766,
+        "reply": 372
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "轻量优化",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "推荐宝藏游戏",
+        "模组",
+        "地图",
+        "整合包",
+        "原创",
+        "沙盒游戏",
+        "我的世界",
+        "肉鸽",
+        "炫酷",
+        "MC整合包"
+      ],
+      "isOriginal": true,
+      "releaseScore": 94,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    }
+  ]
+}

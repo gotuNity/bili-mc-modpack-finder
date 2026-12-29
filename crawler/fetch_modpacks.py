@@ -1,0 +1,192 @@
+"""Main crawler script: fetch, filter, merge, and save Minecraft modpack release videos."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import random
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+# Ensure local crawler imports work regardless of CWD
+CRAWLER_DIR = Path(__file__).resolve().parent
+ROOT_DIR = CRAWLER_DIR.parent
+if str(CRAWLER_DIR) not in sys.path:
+    sys.path.insert(0, str(CRAWLER_DIR))
+
+from filter_engine import build_modpack_record, evaluate_video, prefilter_search_title  # noqa: E402
+from llm_reviewer import is_llm_enabled, review_gray_zone_candidate  # noqa: E402
+from wbi import BilibiliClient  # noqa: E402
+
+# Release-focused search queries (paired with order)
+SEARCH_QUERIES: list[tuple[str, str]] = [
+    ("我的世界 整合包 发布", "pubdate"),
+    ("我的世界 整合包 发布", "totalrank"),
+    ("MC 自制整合包 发布", "pubdate"),
+    ("我的世界 原创整合包 发布", "pubdate"),
+    ("我的世界 整合包 公测 开源", "pubdate"),
+    ("我的世界 1.20.1 整合包 发布", "pubdate"),
+    ("我的世界 1.21 整合包 发布", "pubdate"),
+    ("我的世界 魔改整合包 发布", "pubdate"),
+]
+
+
+def load_existing(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data.get("items") or []
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def run_crawl(
+    *,
+    max_pages: int = 2,
+    max_details: int = 80,
+    max_items: int = 240,
+    output_path: Path = ROOT_DIR / "data" / "modpacks.json",
+    snapshot_path: Path = ROOT_DIR / "public" / "data" / "modpacks.json",
+    merge_existing: bool = True,
+) -> dict[str, Any]:
+    client = BilibiliClient()
+    client.bootstrap()
+
+    candidate_bvids: list[str] = []
+    seen_bvids: set[str] = set()
+    total_search_hits = 0
+
+    for keyword, order in SEARCH_QUERIES:
+        for page in range(1, max_pages + 1):
+            try:
+                results = client.search_videos(keyword, order=order, page=page, page_size=20)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[warn] search failed ({keyword}, {order}, p{page}): {exc}")
+                time.sleep(1.2)
+                continue
+
+            total_search_hits += len(results)
+            for item in results:
+                bvid = str(item.get("bvid") or "").strip()
+                title = str(item.get("title") or "")
+                if not bvid or bvid in seen_bvids:
+                    continue
+                seen_bvids.add(bvid)
+                if prefilter_search_title(title):
+                    candidate_bvids.append(bvid)
+
+            time.sleep(random.uniform(0.45, 0.85))
+            if len(candidate_bvids) >= max_details * 2:
+                break
+
+    print(
+        f"[crawl] search hits={total_search_hits}, unique={len(seen_bvids)}, "
+        f"post-title-prefilter={len(candidate_bvids)}"
+    )
+
+    llm_active = is_llm_enabled()
+    print(f"[crawl] LLM gray-zone reviewer: {'ENABLED' if llm_active else 'DISABLED (rule-only)'}")
+
+    accepted_map: dict[str, dict[str, Any]] = {}
+    if merge_existing:
+        for old in load_existing(output_path):
+            bvid = old.get("bvid")
+            if bvid:
+                accepted_map[bvid] = old
+
+    new_accepted = 0
+    gray_count = 0
+    rejected_count = 0
+
+    for idx, bvid in enumerate(candidate_bvids[:max_details], start=1):
+        try:
+            detail = client.get_video_detail(bvid)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] detail failed for {bvid}: {exc}")
+            time.sleep(1.0)
+            continue
+
+        if not detail:
+            continue
+
+        view = detail["view"]
+        tags = detail["tags"]
+        title = str(view.get("title") or "")
+        desc = str(view.get("desc") or "")
+        tname = str(view.get("tname") or "")
+
+        decision = evaluate_video(title, desc, tags, tname)
+        if decision.status == "gray_zone":
+            gray_count += 1
+            if llm_active:
+                decision = review_gray_zone_candidate(title, desc, tags, decision)
+
+        if decision.status == "accepted":
+            record = build_modpack_record(view, tags, decision)
+            accepted_map[bvid] = record
+            new_accepted += 1
+            print(f"  [+] ({idx}/{min(len(candidate_bvids), max_details)}) {bvid} [{decision.score}] {record['title'][:46]}")
+        else:
+            rejected_count += 1
+
+        time.sleep(random.uniform(0.35, 0.7))
+
+    # Sort by pubdate descending and cap total items
+    items = sorted(
+        accepted_map.values(),
+        key=lambda x: (int(x.get("pubdate") or 0), int((x.get("stats") or {}).get("view") or 0)),
+        reverse=True,
+    )[:max_items]
+
+    now_iso = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
+    payload = {
+        "schemaVersion": 1,
+        "updatedAt": now_iso,
+        "total": len(items),
+        "meta": {
+            "source": "bilibili-wbi-search",
+            "llmReviewEnabled": llm_active,
+            "lastRunStats": {
+                "searchHits": total_search_hits,
+                "inspected": min(len(candidate_bvids), max_details),
+                "accepted": new_accepted,
+                "grayZone": gray_count,
+                "rejected": rejected_count,
+            },
+        },
+        "items": items,
+    }
+
+    for target in (output_path, snapshot_path):
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(
+        f"[done] saved {len(items)} modpack release videos -> {output_path} & {snapshot_path} "
+        f"(new/updated={new_accepted}, gray={gray_count}, rejected={rejected_count})"
+    )
+    return payload
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Fetch Bilibili Minecraft modpack release videos.")
+    parser.add_argument("--max-pages", type=int, default=2, help="Max search pages per query")
+    parser.add_argument("--limit", type=int, default=80, help="Max video detail requests per run")
+    parser.add_argument("--max-items", type=int, default=240, help="Max items kept in modpacks.json")
+    parser.add_argument("--no-merge", action="store_true", help="Do not merge with previous modpacks.json")
+    args = parser.parse_args()
+
+    run_crawl(
+        max_pages=args.max_pages,
+        max_details=args.limit,
+        max_items=args.max_items,
+        merge_existing=not args.no_merge,
+    )
+
+
+if __name__ == "__main__":
+    main()

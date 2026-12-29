@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>MC整合包发布雷达 - Bilibili</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#FB7299",
+            "background-light": "#f8f5f6",
+            "background-dark": "#230f15",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: "Public Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: #F6F7F8;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .pt-safe {
+      padding-top: max(12px, env(safe-area-inset-top));
+    }
+    .pb-safe {
+      padding-bottom: max(16px, env(safe-area-inset-bottom));
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-zinc-900 antialiased min-h-screen flex flex-col items-center">
+<!-- Mobile App Container -->
+<div class="w-full max-w-md min-h-screen bg-[#F6F7F8] flex flex-col relative pb-20">
+<!-- Compact Mobile Header (Sticky Top) -->
+<header class="sticky top-0 z-50 w-full bg-white dark:bg-zinc-900 shadow-sm pt-safe pb-3 px-4 flex flex-col gap-2.5">
+<!-- Top Row -->
+<div class="w-full flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-green-600/10 text-green-600 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]" data-icon="deployed_code" data-weight="fill" style="font-variation-settings: 'FILL' 1;">deployed_code</span>
+</div>
+<h1 class="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-zinc-100">MC整合包发布雷达</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-semibold active:scale-95 transition-transform duration-150" id="wishlist-btn" type="button">
+<span class="material-symbols-outlined text-[15px]" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>想玩(<span id="wishlist-count">3</span>)</span>
+</button>
+<button aria-label="分享二维码" class="w-8 h-8 rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-600 flex items-center justify-center active:scale-95 transition-transform duration-150" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="qr_code_2">qr_code_2</span>
+</button>
+</div>
+</div>
+<!-- Second Row: Pill Search Bar -->
+<div class="relative w-full">
+<span class="material-symbols-outlined text-[18px] text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" data-icon="search">search</span>
+<input class="w-full h-9 pl-9 pr-4 rounded-full bg-zinc-100 border-none text-xs text-zinc-800 placeholder-zinc-400 focus:ring-2 focus:ring-primary/40 focus:bg-white transition-all" id="search-input" placeholder="搜整合包名 / 版本 / UP主 / BV号" type="text"/>
+</div>
+</header>
+<!-- Horizontally Scrollable Filter Strips -->
+<section class="w-full bg-white/95 backdrop-blur-sm px-4 py-2.5 flex flex-col gap-2 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
+<!-- First Row: MC Versions + Divider + Loaders -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+<button class="version-chip shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-primary text-white transition-colors" data-filter-version="全部" type="button">全部</button>
+<button class="version-chip shrink-0 px-3 py-1 rounded-full text-xs font-medium bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-colors" data-filter-version="1.21.1" type="button">1.21.1</button>
+<button class="version-chip shrink-0 px-3 py-1 rounded-full text-xs font-medium bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-colors" data-filter-version="1.20.1" type="button">1.20.1</button>
+<button class="version-chip shrink-0 px-3 py-1 rounded-full text-xs font-medium bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-colors" data-filter-version="1.19.2" type="button">1.19.2</button>
+<button class="version-chip shrink-0 px-3 py-1 rounded-full text-xs font-medium bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-colors" data-filter-version="1.16.5" type="button">1.16.5</button>
+<button class="version-chip shrink-0 px-3 py-1 rounded-full text-xs font-medium bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-colors" data-filter-version="1.12.2" type="button">1.12.2</button>
+<div class="h-4 w-px bg-zinc-200 shrink-0 mx-1"></div>
+<button class="loader-chip shrink-0 px-2.5 py-1 rounded-full text-xs font-medium bg-amber-50 text-amber-700 border border-amber-200/70 hover:bg-amber-100 transition-colors" data-filter-loader="Forge" type="button">Forge</button>
+<button class="loader-chip shrink-0 px-2.5 py-1 rounded-full text-xs font-medium bg-teal-50 text-teal-700 border border-teal-200/70 hover:bg-teal-100 transition-colors" data-filter-loader="Fabric" type="button">Fabric</button>
+<button class="loader-chip shrink-0 px-2.5 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 border border-indigo-200/70 hover:bg-indigo-100 transition-colors" data-filter-loader="NeoForge" type="button">NeoForge</button>
+</div>
+<!-- Second Row: Gameplay Tags + Sort + Original Toggle -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+<button class="tag-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-600 hover:bg-primary/10 hover:text-primary transition-colors" type="button">科技工业</button>
+<button class="tag-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-600 hover:bg-primary/10 hover:text-primary transition-colors" type="button">RPG冒险</button>
+<button class="tag-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-600 hover:bg-primary/10 hover:text-primary transition-colors" type="button">魔法奇幻</button>
+<button class="tag-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-600 hover:bg-primary/10 hover:text-primary transition-colors" type="button">养老种田</button>
+<button class="tag-chip shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-600 hover:bg-primary/10 hover:text-primary transition-colors" type="button">空岛生存</button>
+<div class="h-3.5 w-px bg-zinc-200 shrink-0 mx-0.5"></div>
+<button class="shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-700 flex items-center gap-0.5" type="button">
+<span>最新发布</span>
+<span class="text-[10px]">▾</span>
+</button>
+<button class="shrink-0 px-2.5 py-1 rounded-full text-[11px] font-medium bg-zinc-100 text-zinc-600 border border-transparent transition-colors" id="original-toggle" type="button">
+          仅看原创
+        </button>
+</div>
+</section>
+<!-- Bilibili Community Feed List -->
+<main class="flex-1 px-3.5 py-3.5 flex flex-col gap-3.5" id="feed-list">
+<!-- Card 1 -->
+<article class="modpack-card bg-white rounded-xl border border-[#E3E5E7] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow" data-loader="Forge" data-original="true" data-version="1.20.1">
+<!-- 16:10 Thumbnail -->
+<div class="relative w-full aspect-[16/10] bg-zinc-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A vibrant, sunlit Minecraft modpack showcase scene featuring a sprawling steampunk and arcane sky-workshop built with brass gears, glowing crystal conduits, and lush floating islands. Rendered with bright, crisp shaders in a clean light-mode aesthetic, accented by warm amber light and soft sky blues, capturing the exciting spirit of a Bilibili Minecraft community release." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3OzjWZ5kwbZY_7bkruKhOHVOh6FsTOW53Z6Lz9S3Krh0gsPDA3d91UyqIa-3KJu97m6bQ_74L7r8bAG2fP4MPl8A_pPBSisE2SA_7UA51ShFkEtrMv530s-MivjYAsP3qGNi6Ucl3BD-QOJ4m20TzL4GqoyGkulRKpY0Ynr_Z3XM1youz_jgInsdCmJLAqOQKqXL3ApOzrs-hDGxtGOWF4Ui24WpBiO7AhXwFJFZpv3KrgYenKnAxQaOgCHObIQ"/>
+<!-- Top-left floating badges -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-green-600 text-white text-[11px] font-bold shadow-sm">1.20.1</span>
+<span class="px-2 py-0.5 rounded-md bg-amber-600 text-white text-[11px] font-semibold shadow-sm">Forge</span>
+</div>
+<!-- Top-right bookmark button -->
+<button aria-label="收藏整合包" class="bookmark-btn w-8 h-8 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center absolute top-2.5 right-2.5 active:scale-90 transition-transform" data-bookmarked="true" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<!-- Bottom dark gradient overlay -->
+<div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/75 via-black/35 to-transparent px-2.5 pb-2 flex items-end justify-between text-white text-[11px] font-medium">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1">▶ 12.4万</span>
+<span class="flex items-center gap-1">★ 8,420</span>
+</div>
+<span class="px-1.5 py-0.5 rounded bg-black/55 text-[10px] font-semibold tracking-wide">06:42</span>
+</div>
+</div>
+<!-- Card Body -->
+<div class="p-3 flex flex-col gap-2">
+<h2 class="text-[15px] font-bold text-zinc-900 leading-snug line-clamp-2">
+            【我的世界】历时半年原创科技魔法整合包《星辰工坊》正式发布！
+          </h2>
+<!-- Tag Row -->
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 text-[11px] font-medium">科技工业</span>
+<span class="px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 text-[11px] font-medium">魔法奇幻</span>
+<span class="px-2 py-0.5 rounded-md bg-green-50 text-green-700 text-[11px] font-semibold">整合包发布</span>
+<span class="px-2 py-0.5 rounded-md bg-primary/10 text-primary text-[11px] font-medium">夸克网盘</span>
+</div>
+<!-- Bottom Meta Bar -->
+<div class="pt-1.5 mt-0.5 border-t border-zinc-100 flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<img class="w-6 h-6 rounded-full object-cover shrink-0 border border-zinc-200" data-alt="A clean, friendly stylized avatar of a young Minecraft creator wearing pixelated engineering goggles and a bright smile, set against a soft pastel studio background with subtle Bilibili pink and emerald accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFkze2Nzbwp_boOOioEp9RqM71sybyurYLsKRZJo7mwPhsmmtDcxoBcaYrTfIhB8_62xLwUcDRgx1nsR-Z77xIaxYR0_XiRJGFBNhz-6rSiLn7XQ2jFy5BviMvrPqVuMdtOvTEQmbsHuyWO5xA4z053XbPeltYn9V3b5JCw11Q9GZMFE7MmvLp28dbklGHCaDUAcO4qD8PVHV13DyN--0s7di4eZiRcAEPv3Zxv5SxUqEfYMDR9FCtI74sascMbw"/>
+<div class="flex items-center gap-1 min-w-0">
+<span class="text-xs font-semibold text-zinc-700 truncate">方块工匠阿哲</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[11px] text-zinc-400 shrink-0">· 5小时前</span>
+</div>
+</div>
+<a class="shrink-0 px-3 py-1 rounded-full bg-primary text-white text-xs font-semibold hover:bg-primary/90 active:scale-95 transition-all" href="#bilibili">
+              去B站看
+            </a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="modpack-card bg-white rounded-xl border border-[#E3E5E7] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow" data-loader="Fabric" data-original="true" data-version="1.21.1">
+<div class="relative w-full aspect-[16/10] bg-zinc-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A cozy, pastoral Minecraft cottagecore village surrounded by blooming cherry blossom trees, golden wheat fields, and gentle streams under warm morning sunlight. Bright, refreshing light-mode shader visuals with crisp voxel details and peaceful rural charm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFZKTRuj2zsC5aZczoQ7zgFAkOwVgzJnpPHh2C1mKxJnvO1rzIRxo5q90XhjzLelYOptVfAs6Bu9c8PFGh3qEiwNjaC7TlnKuZnzULwr0x9TastUKpnDwDQ9KCSWPBehvLKPv1qYp2A18mwT4LqLX4VAxdKsv3-e9B_CxbbFFyI4W1XKrXqV8wkcz3RvT0vgMUKi3slWj1SjRKaVKIEpt77szYUh4TLIpOG3pE6S9qGH8sw6vwGON-P1_MP8NyuQ"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-green-600 text-white text-[11px] font-bold shadow-sm">1.21.1</span>
+<span class="px-2 py-0.5 rounded-md bg-teal-600 text-white text-[11px] font-semibold shadow-sm">Fabric</span>
+</div>
+<button aria-label="收藏整合包" class="bookmark-btn w-8 h-8 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center absolute top-2.5 right-2.5 active:scale-90 transition-transform" data-bookmarked="false" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/75 via-black/35 to-transparent px-2.5 pb-2 flex items-end justify-between text-white text-[11px] font-medium">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1">▶ 5.8万</span>
+<span class="flex items-center gap-1">★ 4,190</span>
+</div>
+<span class="px-1.5 py-0.5 rounded bg-black/55 text-[10px] font-semibold tracking-wide">04:18</span>
+</div>
+</div>
+<div class="p-3 flex flex-col gap-2">
+<h2 class="text-[15px] font-bold text-zinc-900 leading-snug line-clamp-2">
+            【MC1.21.1】轻量级养老种田向整合包《森之物语》V1.0 开源发布
+          </h2>
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 text-[11px] font-medium">养老种田</span>
+<span class="px-2 py-0.5 rounded-md bg-green-50 text-green-700 text-[11px] font-semibold">整合包发布</span>
+<span class="px-2 py-0.5 rounded-md bg-sky-50 text-sky-600 text-[11px] font-medium">CurseForge</span>
+</div>
+<div class="pt-1.5 mt-0.5 border-t border-zinc-100 flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<img class="w-6 h-6 rounded-full object-cover shrink-0 border border-zinc-200" data-alt="A soft, pastel-toned avatar of a cheerful female Minecraft builder holding a tiny pixelated flower, set against a bright mint-green and cream background with clean modern illustration styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKsgAV9OS1nLOQC5yw35mIpG6OpU9sh_DcB3b5mar3EI6ijZBCEjA3KQ3rtr-8rGO20zlSKZfQjT2ShYYxmha9EfGllm_BiGNQC9qiloI7qG446W2Kd79CUmuu-IC1WTeNqbKxuUMZVs6-eH2zRiPRKbI5KaC2afxpMfx5r5yt_l1gRSGoWzZOeUBne9IxUkXk5l98uQHp0PZcSWzmIWuRctEQqs4PkUlLEPEzzCUUwmf5dwW5432_r1Bht0Y0HQ"/>
+<div class="flex items-center gap-1 min-w-0">
+<span class="text-xs font-semibold text-zinc-700 truncate">森屿Cozy</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[11px] text-zinc-400 shrink-0">· 1天前</span>
+</div>
+</div>
+<a class="shrink-0 px-3 py-1 rounded-full border border-primary text-primary text-xs font-semibold hover:bg-primary/5 active:scale-95 transition-all" href="#bilibili">
+              去B站看
+            </a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="modpack-card bg-white rounded-xl border border-[#E3E5E7] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow" data-loader="NeoForge" data-original="false" data-version="1.19.2">
+<div class="relative w-full aspect-[16/10] bg-zinc-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An epic Minecraft skyblock industrial fortress suspended in a dramatic twilight sky, packed with glowing redstone conduits, automated ore-processing towers, and futuristic energy cores. High-contrast voxel lighting with crisp indigo and neon cyan highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC57_Q13xTF1YBL8TFfAYoARb4UWkyN044-4Xle9hvRLGZdbEnolSoud1umCGEHi3X5GHU76eIDKjdUTFkR0BYqNIvWMAVF4dkXoKThhukRjtk8wado6Y27YWp7B5oal0eGcWiubgBdTNgiDWBhcN_7qpT8ST15LKW6WxoaYUhd3QNRN0kyofQ_wfLwJKH8Ktj_dMs8xQ-wHaD1HSUOlSyXSGfij1PcFg1wh7UlMC_QVX9keWzo4Pb0eVi6xxsvsA"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-green-600 text-white text-[11px] font-bold shadow-sm">1.19.2</span>
+<span class="px-2 py-0.5 rounded-md bg-indigo-600 text-white text-[11px] font-semibold shadow-sm">NeoForge</span>
+</div>
+<button aria-label="收藏整合包" class="bookmark-btn w-8 h-8 rounded-full bg-black/40 backdrop-blur-sm text-white flex items-center justify-center absolute top-2.5 right-2.5 active:scale-90 transition-transform" data-bookmarked="false" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/75 via-black/35 to-transparent px-2.5 pb-2 flex items-end justify-between text-white text-[11px] font-medium">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1">▶ 21.6万</span>
+<span class="flex items-center gap-1">★ 1.3万</span>
+</div>
+<span class="px-1.5 py-0.5 rounded bg-black/55 text-[10px] font-semibold tracking-wide">09:15</span>
+</div>
+</div>
+<div class="p-3 flex flex-col gap-2">
+<h2 class="text-[15px] font-bold text-zinc-900 leading-snug line-clamp-2">
+            【整合包发布】硬核魔改空岛《虚空机械纪元》汉化+任务线全汉化
+          </h2>
+<div class="flex flex-wrap items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 text-[11px] font-medium">空岛生存</span>
+<span class="px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-600 text-[11px] font-medium">科技工业</span>
+<span class="px-2 py-0.5 rounded-md bg-sky-50 text-sky-600 text-[11px] font-medium">网盘直链</span>
+</div>
+<div class="pt-1.5 mt-0.5 border-t border-zinc-100 flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<img class="w-6 h-6 rounded-full object-cover shrink-0 border border-zinc-200" data-alt="A sleek, cute anime-inspired avatar of a mechanical engineer character with headphones and a glowing gear emblem, rendered in bright, clean Bilibili community colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzMZm1A9wImY-maSFzt9LfwJPVC75m9r9gaV9jvdh7OguS4WavcR-I4-XHFRu7VOQIuSC3bYz8YcsLvN_D75-qyz34q5A6MwgAr-m8QxqS9kdq0tIzuGYNr5tn8B_Zn3vuLvGUP668EGM1qRJUxtvURp0rV4whS_rLAjRhFraKovcnU_vF3ec69BnSSTCWefFKwnXtRdZ3iZWmHZe3LzTKCh_RzniYe1IqwR2C3Gd9xx6aZVEiveCTUXFIWB9EPA"/>
+<div class="flex items-center gap-1 min-w-0">
+<span class="text-xs font-semibold text-zinc-700 truncate">机械齿轮酱</span>
+<span class="material-symbols-outlined text-[14px] text-primary shrink-0" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[11px] text-zinc-400 shrink-0">· 2天前</span>
+</div>
+</div>
+<a class="shrink-0 px-3 py-1 rounded-full border border-primary text-primary text-xs font-semibold hover:bg-primary/5 active:scale-95 transition-all" href="#bilibili">
+              去B站看
+            </a>
+</div>
+</div>
+</article>
+</main>
+<!-- Floating Bottom Summary Pill -->
+<div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 pb-safe pointer-events-none">
+<div class="pointer-events-auto flex items-center gap-2 px-4 py-2 rounded-full bg-white/95 backdrop-blur-md border border-[#E3E5E7] shadow-lg text-xs text-zinc-600 font-medium whitespace-nowrap">
+<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+<span>已收录 42 个发布视频 · 10分钟前更新</span>
+</div>
+</div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const versionChips = document.querySelectorAll('.version-chip');
+      const loaderChips = document.querySelectorAll('.loader-chip');
+      const originalToggle = document.getElementById('original-toggle');
+      const searchInput = document.getElementById('search-input');
+      const cards = document.querySelectorAll('.modpack-card');
+      const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+      const wishlistCountEl = document.getElementById('wishlist-count');
+
+      let activeVersion = '全部';
+      let activeLoader = null;
+      let onlyOriginal = false;
+      let wishlistCount = 3;
+
+      function applyFilters() {
+        const query = searchInput.value.trim().toLowerCase();
+        cards.forEach(card => {
+          const v = card.dataset.version;
+          const l = card.dataset.loader;
+          const orig = card.dataset.original === 'true';
+          const text = card.innerText.toLowerCase();
+
+          const matchVersion = activeVersion === '全部' || v === activeVersion;
+          const matchLoader = !activeLoader || l === activeLoader;
+          const matchOriginal = !onlyOriginal || orig;
+          const matchQuery = !query || text.includes(query);
+
+          card.style.display = (matchVersion && matchLoader && matchOriginal && matchQuery) ? 'block' : 'none';
+        });
+      }
+
+      versionChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          activeVersion = chip.dataset.filterVersion;
+          versionChips.forEach(c => {
+            c.classList.remove('bg-primary', 'text-white', 'font-semibold');
+            c.classList.add('bg-zinc-100', 'text-zinc-600', 'font-medium');
+          });
+          chip.classList.remove('bg-zinc-100', 'text-zinc-600', 'font-medium');
+          chip.classList.add('bg-primary', 'text-white', 'font-semibold');
+          applyFilters();
+        });
+      });
+
+      loaderChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          const loader = chip.dataset.filterLoader;
+          if (activeLoader === loader) {
+            activeLoader = null;
+            chip.classList.remove('ring-2', 'ring-primary/50');
+          } else {
+            activeLoader = loader;
+            loaderChips.forEach(c => c.classList.remove('ring-2', 'ring-primary/50'));
+            chip.classList.add('ring-2', 'ring-primary/50');
+          }
+          applyFilters();
+        });
+      });
+
+      originalToggle.addEventListener('click', () => {
+        onlyOriginal = !onlyOriginal;
+        if (onlyOriginal) {
+          originalToggle.classList.remove('bg-zinc-100', 'text-zinc-600', 'border-transparent');
+          originalToggle.classList.add('bg-primary/10', 'text-primary', 'border-primary/30');
+        } else {
+          originalToggle.classList.add('bg-zinc-100', 'text-zinc-600', 'border-transparent');
+          originalToggle.classList.remove('bg-primary/10', 'text-primary', 'border-primary/30');
+        }
+        applyFilters();
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      bookmarkBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const icon = btn.querySelector('.material-symbols-outlined');
+          const isBookmarked = btn.dataset.bookmarked === 'true';
+          if (isBookmarked) {
+            btn.dataset.bookmarked = 'false';
+            icon.classList.remove('text-primary');
+            icon.style.fontVariationSettings = "'FILL' 0";
+            wishlistCount = Math.max(0, wishlistCount - 1);
+          } else {
+            btn.dataset.bookmarked = 'true';
+            icon.classList.add('text-primary');
+            icon.style.fontVariationSettings = "'FILL' 1";
+            wishlistCount += 1;
+          }
+          wishlistCountEl.textContent = wishlistCount;
+        });
+      });
+    });
+  </script>
+</body></html>

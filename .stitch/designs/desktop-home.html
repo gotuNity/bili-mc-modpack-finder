@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MC整合包发布雷达 · 仅收录B站整合包发布视频</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&amp;family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#FB7299",
+            "background-light": "#f8f5f6",
+            "background-dark": "#230f15",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Public Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="bg-background-light text-slate-900 min-h-screen flex flex-col antialiased selection:bg-primary/20 selection:text-primary">
+<!-- Sticky Top Navigation Bar -->
+<header class="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-sm">
+<div class="flex items-center justify-between max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 gap-4">
+<!-- Left: Brand Icon + Title -->
+<div class="flex items-center gap-3 shrink-0">
+<div class="relative w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center shadow-sm">
+<!-- Voxel Grass Block + Radar Badge -->
+<div class="w-6 h-6 rounded-md overflow-hidden flex flex-col shadow-inner">
+<div class="h-2.5 bg-emerald-500 w-full"></div>
+<div class="h-3.5 bg-amber-700 w-full"></div>
+</div>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-primary text-white flex items-center justify-center ring-2 ring-white">
+<span class="material-symbols-outlined text-[11px]">radar</span>
+</span>
+</div>
+<div class="flex flex-col">
+<span class="text-lg font-extrabold tracking-tight text-slate-900 leading-tight">MC整合包发布雷达</span>
+<span class="text-xs text-slate-500 hidden sm:inline-block">仅收录B站整合包发布视频</span>
+</div>
+</div>
+<!-- Center: Prominent Pill-Shaped Search Input -->
+<div class="flex-1 max-w-xl hidden md:block">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-slate-400 text-xl pointer-events-none">search</span>
+<input class="w-full pl-11 pr-4 py-2 bg-slate-100 hover:bg-slate-200/70 focus:bg-white border border-transparent focus:border-primary/40 focus:ring-4 focus:ring-primary/10 rounded-full text-sm text-slate-800 placeholder-slate-400 transition-all outline-none" id="searchInput" placeholder="搜索整合包名、MC版本、UP主或 BV 号..." type="text"/>
+</div>
+</div>
+<!-- Right: Status Pill, Bookmark Toggle, Share Button -->
+<div class="flex items-center gap-2 sm:gap-3 shrink-0">
+<div class="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-medium border border-emerald-200/80">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span>已更新 · 42个发布视频</span>
+</div>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-primary/10 text-slate-700 hover:text-primary text-sm font-medium transition-colors active:scale-95" id="myBookmarksBtn" type="button">
+<span class="material-symbols-outlined text-lg text-primary" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span class="hidden sm:inline">我的想玩</span>
+<span class="px-1.5 py-0.5 text-xs font-bold rounded-full bg-primary text-white leading-none" id="bookmarkCount">3</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200/80 text-slate-700 text-sm font-medium transition-colors active:scale-95" id="shareBtn" title="分享/二维码" type="button">
+<span class="material-symbols-outlined text-lg">share</span>
+<span class="hidden sm:inline">分享</span>
+</button>
+</div>
+</div>
+<!-- Mobile Search Bar -->
+<div class="px-4 pb-3 md:hidden">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-slate-400 text-lg pointer-events-none">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-100 focus:bg-white border border-transparent focus:border-primary/40 rounded-full text-sm text-slate-800 placeholder-slate-400 outline-none" id="mobileSearchInput" placeholder="搜索整合包名、MC版本、UP主或 BV 号..." type="text"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+<!-- Multi-Dimensional Filter Panel -->
+<section class="bg-white rounded-xl border border-slate-200/80 shadow-sm p-4 sm:p-5 space-y-4">
+<!-- Row 1: MC 版本 -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="text-xs font-bold text-slate-500 uppercase tracking-wider w-20 shrink-0">MC 版本</span>
+<div class="flex flex-wrap items-center gap-1.5" id="versionFilters">
+<button class="filter-version px-3 py-1 rounded-full text-xs font-semibold bg-primary text-white shadow-sm transition-all" data-version="all">全部版本</button>
+<button class="filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-version="1.21.1">1.21.1</button>
+<button class="filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-version="1.20.1">1.20.1</button>
+<button class="filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-version="1.19.2">1.19.2</button>
+<button class="filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-version="1.18.2">1.18.2</button>
+<button class="filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-version="1.16.5">1.16.5</button>
+<button class="filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-version="1.12.2">1.12.2</button>
+</div>
+</div>
+<!-- Row 2: 加载器与玩法 -->
+<div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100">
+<span class="text-xs font-bold text-slate-500 uppercase tracking-wider w-20 shrink-0">加载器与玩法</span>
+<div class="flex flex-wrap items-center gap-1.5">
+<!-- Loaders -->
+<div class="flex flex-wrap items-center gap-1.5" id="loaderFilters">
+<button class="filter-loader px-3 py-1 rounded-full text-xs font-semibold bg-primary text-white shadow-sm transition-all" data-loader="all">全部</button>
+<button class="filter-loader px-3 py-1 rounded-full text-xs font-medium bg-amber-50 text-amber-700 border border-amber-200/70 hover:bg-amber-100 transition-all" data-loader="Forge">Forge</button>
+<button class="filter-loader px-3 py-1 rounded-full text-xs font-medium bg-teal-50 text-teal-700 border border-teal-200/70 hover:bg-teal-100 transition-all" data-loader="Fabric">Fabric</button>
+<button class="filter-loader px-3 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 border border-indigo-200/70 hover:bg-indigo-100 transition-all" data-loader="NeoForge">NeoForge</button>
+</div>
+<div class="h-4 w-px bg-slate-200 mx-1.5 hidden sm:block"></div>
+<!-- Gameplay Tags -->
+<div class="flex flex-wrap items-center gap-1.5" id="tagFilters">
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="科技工业">科技工业</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="魔法奇幻">魔法奇幻</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="RPG冒险">RPG冒险</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="空岛生存">空岛生存</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="养老种田">养老种田</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="恐怖求生">恐怖求生</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="魔改专家">魔改专家</button>
+<button class="filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all" data-tag="轻量优化">轻量优化</button>
+</div>
+</div>
+</div>
+<!-- Row 3: Toolbar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 border-t border-slate-100">
+<div class="flex flex-wrap items-center gap-4">
+<span class="text-xs text-slate-500">
+            共筛选出 <strong class="text-slate-900 font-bold" id="resultCount">8</strong> 个整合包发布视频
+          </span>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="sr-only peer" id="originalOnlyToggle" type="checkbox"/>
+<div class="relative w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-emerald-500"></div>
+<span class="text-xs font-medium text-slate-700">仅看原创/自制</span>
+</label>
+</div>
+<!-- Sort Segmented Control -->
+<div class="inline-flex items-center bg-slate-100 p-1 rounded-lg self-start sm:self-auto" id="sortControls">
+<button class="sort-btn px-3 py-1 rounded-md text-xs font-semibold bg-white text-primary shadow-sm transition-all" data-sort="latest">最新发布</button>
+<button class="sort-btn px-3 py-1 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition-all" data-sort="plays">最多播放</button>
+<button class="sort-btn px-3 py-1 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition-all" data-sort="favs">最多收藏</button>
+<button class="sort-btn px-3 py-1 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition-all" data-sort="confidence">发布置信度</button>
+</div>
+</div>
+</section>
+<!-- Modpack Release Video Card Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5" id="modpackGrid">
+<!-- Cards will be rendered by JS -->
+</section>
+<!-- Empty State (Hidden by default) -->
+<div class="hidden bg-white rounded-xl border border-slate-200/80 p-12 text-center space-y-3" id="emptyState">
+<div class="w-12 h-12 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto">
+<span class="material-symbols-outlined text-2xl">search_off</span>
+</div>
+<h3 class="text-base font-bold text-slate-800">未找到符合条件的整合包发布视频</h3>
+<p class="text-sm text-slate-500">尝试切换 MC 版本、加载器或清除搜索关键词</p>
+<button class="px-4 py-2 rounded-full bg-primary text-white text-xs font-semibold hover:opacity-90 transition-opacity" id="resetFiltersBtn">重置全部筛选</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-white mt-12">
+<div class="flex flex-col sm:flex-row items-center justify-between max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 gap-4">
+<div class="flex flex-col gap-1 text-center sm:text-left">
+<p class="text-sm text-slate-500">© 2025 MC整合包发布雷达 · 基于 B站公开数据</p>
+<p class="text-xs text-slate-400">数据定时抓取自B站公开视频并经双层发布引擎过滤 · 站内视频跳转由 Bilibili Toy SDK 驱动</p>
+</div>
+<div class="flex items-center gap-6 text-sm text-slate-500">
+<a class="hover:text-slate-900 transition-colors" href="#">关于我们</a>
+<a class="hover:text-slate-900 transition-colors" href="#">反馈建议</a>
+<a class="hover:text-slate-900 transition-colors" href="#">免责声明</a>
+</div>
+</div>
+</footer>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-slate-900 text-white text-xs font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-200" id="toast">
+    已添加到我的想玩
+  </div>
+<script>
+    const modpacks = [
+      {
+        id: "BV1xK421a7Zq",
+        title: "【我的世界】历时半年原创科技魔法整合包《星辰工坊》正式发布！",
+        version: "1.20.1",
+        loader: "Forge",
+        tags: ["科技工业", "魔法奇幻"],
+        channel: "夸克网盘",
+        upName: "方块工匠阿哲",
+        dateText: "5小时前",
+        plays: "12.4万",
+        playsNum: 124000,
+        favs: "8,420",
+        favsNum: 8420,
+        duration: "06:42",
+        original: true,
+        confidence: 99,
+        bookmarked: true,
+        coverAlt: "A vibrant Minecraft modpack showcase thumbnail featuring glowing magical runes and intricate steampunk brass machinery in a sunlit voxel valley. Bright Bilibili community aesthetic with crisp shaders, volumetric sunlight, and a clean modern composition.",
+        avatarAlt: "A cute stylized Minecraft voxel craftsman character avatar wearing brass goggles against a soft pastel sky blue background, bright and friendly Bilibili creator icon style."
+      },
+      {
+        id: "BV1mZ421b9Lp",
+        title: "【MC1.21.1】轻量级养老种田向整合包《森之物语》V1.0 开源发布",
+        version: "1.21.1",
+        loader: "Fabric",
+        tags: ["养老种田", "轻量优化"],
+        channel: "置顶评论自取",
+        upName: "森屿Cozy",
+        dateText: "1天前",
+        plays: "8.9万",
+        playsNum: 89000,
+        favs: "6,150",
+        favsNum: 6150,
+        duration: "04:18",
+        original: true,
+        confidence: 97,
+        bookmarked: true,
+        coverAlt: "A cozy Minecraft cottagecore farm scene with lush cherry blossom trees, wooden windmills, and golden wheat fields under warm morning light. Crisp voxel shaders, bright cheerful colors, high-key Bilibili community visual style.",
+        avatarAlt: "A cheerful anime-inspired Minecraft girl avatar holding a tiny green sprout, set against a soft mint green pastel background with clean lines."
+      },
+      {
+        id: "BV1nW421c3Rt",
+        title: "【整合包发布】硬核魔改空岛《虚空机械纪元》汉化+任务线全汉化",
+        version: "1.19.2",
+        loader: "Forge",
+        tags: ["空岛生存", "魔改专家", "科技工业"],
+        channel: "网盘直链",
+        upName: "机械齿轮酱",
+        dateText: "2天前",
+        plays: "15.7万",
+        playsNum: 157000,
+        favs: "1.1万",
+        favsNum: 11000,
+        duration: "09:15",
+        original: false,
+        confidence: 95,
+        bookmarked: false,
+        coverAlt: "An epic Minecraft skyblock island suspended in a bright starry twilight sky, covered with glowing cyan fusion reactors and automated conveyor belts. High contrast, sharp voxel details, clean modern modpack showcase aesthetic.",
+        avatarAlt: "A sleek mechanical robot Minecraft skin avatar with glowing pink visor eyes on a clean light gray background."
+      },
+      {
+        id: "BV1pQ421d8Yv",
+        title: "【我的世界】恐怖求生向《寂静矿洞》多人联机整合包正式上线",
+        version: "1.20.1",
+        loader: "NeoForge",
+        tags: ["恐怖求生", "RPG冒险"],
+        channel: "夸克网盘",
+        upName: "深夜矿工小王",
+        dateText: "3天前",
+        plays: "6.3万",
+        playsNum: 63000,
+        favs: "4,280",
+        favsNum: 4280,
+        duration: "05:50",
+        original: true,
+        confidence: 96,
+        bookmarked: true,
+        coverAlt: "A moody yet crisp Minecraft deep dark cavern illuminated by flickering soul lanterns and eerie turquoise sculk veins. Atmospheric fog, dramatic volumetric lighting, high-resolution voxel horror modpack thumbnail.",
+        avatarAlt: "A Minecraft miner character avatar wearing a glowing headlamp helmet against a slate blue background."
+      },
+      {
+        id: "BV1rT421e2Mn",
+        title: "【1.20.1】史诗级RPG冒险整合包《艾尔登方块》2.0大型更新发布",
+        version: "1.20.1",
+        loader: "Forge",
+        tags: ["RPG冒险", "魔法奇幻"],
+        channel: "置顶评论自取",
+        upName: "勇者史莱姆",
+        dateText: "4天前",
+        plays: "21.2万",
+        playsNum: 212000,
+        favs: "1.6万",
+        favsNum: 16000,
+        duration: "11:24",
+        original: true,
+        confidence: 98,
+        bookmarked: false,
+        coverAlt: "A grand Minecraft fantasy citadel perched on jagged cliffs with a glowing golden erdtree in the background. Epic cinematic shaders, bright sunset sky, heroic RPG modpack cover art.",
+        avatarAlt: "A cute blue Minecraft slime wearing a tiny golden knight crown on a soft cream background."
+      },
+      {
+        id: "BV1sU421f6Kx",
+        title: "【MC1.18.2】极致帧率优化+光影预设《极光轻享版》整合包发布",
+        version: "1.18.2",
+        loader: "Fabric",
+        tags: ["轻量优化"],
+        channel: "网盘直链",
+        upName: "帧率救星",
+        dateText: "5天前",
+        plays: "9.5万",
+        playsNum: 95000,
+        favs: "7,890",
+        favsNum: 7890,
+        duration: "03:36",
+        original: true,
+        confidence: 94,
+        bookmarked: false,
+        coverAlt: "A crystal-clear Minecraft snowy pine forest with shimmering aurora borealis ribbons in a bright twilight sky and reflective ice lakes. Ultra-clean shaders, crisp voxel geometry, modern optimization modpack aesthetic.",
+        avatarAlt: "A minimalist geometric rocket icon blended with a Minecraft grass block on a bright white background."
+      },
+      {
+        id: "BV1tV421g4Jw",
+        title: "【整合包发布】经典1.12.2格雷科技魔改《工业黎明》终极版",
+        version: "1.12.2",
+        loader: "Forge",
+        tags: ["科技工业", "魔改专家"],
+        channel: "夸克网盘",
+        upName: "格雷老玩家",
+        dateText: "1周前",
+        plays: "18.1万",
+        playsNum: 181000,
+        favs: "1.3万",
+        favsNum: 13000,
+        duration: "08:05",
+        original: false,
+        confidence: 93,
+        bookmarked: false,
+        coverAlt: "A massive industrial Minecraft factory complex with towering blast furnaces, copper pipes, and glowing redstone circuits under a bright clear sky. Detailed voxel engineering showcase.",
+        avatarAlt: "A classic Minecraft Steve avatar wearing industrial safety glasses and a yellow hard hat."
+      },
+      {
+        id: "BV1uW421h1Pq",
+        title: "【MC1.16.5】东方奇幻修仙RPG整合包《青云志》完整汉化发布",
+        version: "1.16.5",
+        loader: "Forge",
+        tags: ["RPG冒险", "魔法奇幻"],
+        channel: "置顶评论自取",
+        upName: "御剑方块人",
+        dateText: "1周前",
+        plays: "11.6万",
+        playsNum: 116000,
+        favs: "9,120",
+        favsNum: 9120,
+        duration: "07:19",
+        original: true,
+        confidence: 96,
+        bookmarked: false,
+        coverAlt: "A serene Chinese-style Minecraft mountain temple floating among soft white clouds with glowingjade spirit swords and blooming peach blossoms. Bright, ethereal voxel fantasy aesthetic.",
+        avatarAlt: "A stylized Minecraft cultivator character avatar in flowing cyan robes against a soft cloud background."
+      }
+    ];
+
+    let state = {
+      version: "all",
+      loader: "all",
+      tag: null,
+      originalOnly: false,
+      sort: "latest",
+      search: "",
+      onlyBookmarked: false
+    };
+
+    const grid = document.getElementById("modpackGrid");
+    const emptyState = document.getElementById("emptyState");
+    const resultCount = document.getElementById("resultCount");
+    const bookmarkCountEl = document.getElementById("bookmarkCount");
+    const toast = document.getElementById("toast");
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.remove("opacity-0", "translate-y-2");
+      toast.classList.add("opacity-100", "translate-y-0");
+      setTimeout(() => {
+        toast.classList.remove("opacity-100", "translate-y-0");
+        toast.classList.add("opacity-0", "translate-y-2");
+      }, 2000);
+    }
+
+    function getLoaderBadgeClass(loader) {
+      if (loader === "Forge") return "bg-amber-500/90 text-white";
+      if (loader === "Fabric") return "bg-teal-600/90 text-white";
+      if (loader === "NeoForge") return "bg-indigo-600/90 text-white";
+      return "bg-slate-700/90 text-white";
+    }
+
+    function renderCards() {
+      let filtered = modpacks.filter(item => {
+        if (state.version !== "all" && item.version !== state.version) return false;
+        if (state.loader !== "all" && item.loader !== state.loader) return false;
+        if (state.tag && !item.tags.includes(state.tag)) return false;
+        if (state.originalOnly && !item.original) return false;
+        if (state.onlyBookmarked && !item.bookmarked) return false;
+        if (state.search.trim() !== "") {
+          const q = state.search.trim().toLowerCase();
+          const match = item.title.toLowerCase().includes(q) ||
+                        item.version.toLowerCase().includes(q) ||
+                        item.upName.toLowerCase().includes(q) ||
+                        item.id.toLowerCase().includes(q);
+          if (!match) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === "plays") {
+        filtered.sort((a, b) => b.playsNum - a.playsNum);
+      } else if (state.sort === "favs") {
+        filtered.sort((a, b) => b.favsNum - a.favsNum);
+      } else if (state.sort === "confidence") {
+        filtered.sort((a, b) => b.confidence - a.confidence);
+      }
+
+      resultCount.textContent = filtered.length;
+      const totalBookmarks = modpacks.filter(m => m.bookmarked).length;
+      bookmarkCountEl.textContent = totalBookmarks;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      grid.innerHTML = filtered.map(item => `
+        <article class="group bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md hover:border-primary/30 transition-all duration-200 flex flex-col">
+          <!-- 16:10 Thumbnail -->
+          <div class="relative aspect-[16/10] bg-slate-100 overflow-hidden">
+            <img
+              src="placeholder"
+              data-alt="${item.coverAlt}"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <!-- Top-left floating badges -->
+            <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-emerald-600/90 backdrop-blur-sm text-white text-[11px] font-bold shadow-sm">${item.version}</span>
+              <span class="px-2 py-0.5 rounded-md ${getLoaderBadgeClass(item.loader)} backdrop-blur-sm text-[11px] font-bold shadow-sm">${item.loader}</span>
+            </div>
+            <!-- Top-right floating heart bookmark button -->
+            <button
+              type="button"
+              onclick="toggleBookmark('${item.id}')"
+              class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 backdrop-blur-sm flex items-center justify-center text-white transition-all active:scale-90"
+              title="加入我的想玩"
+            >
+              <span class="material-symbols-outlined text-lg ${item.bookmarked ? 'text-primary' : 'text-white'}" style="font-variation-settings: 'FILL' ${item.bookmarked ? 1 : 0};">favorite</span>
+            </button>
+            <!-- Bottom gradient overlay -->
+            <div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/75 via-black/35 to-transparent flex items-end justify-between px-2.5 pb-2 text-white text-[11px] font-medium">
+              <div class="flex items-center gap-2.5">
+                <span class="flex items-center gap-0.5">
+                  <span class="material-symbols-outlined text-sm">play_arrow</span>
+                  ${item.plays}
+                </span>
+                <span class="flex items-center gap-0.5">
+                  <span class="material-symbols-outlined text-sm">bookmark</span>
+                  ${item.favs}
+                </span>
+              </div>
+              <span class="px-1.5 py-0.5 rounded bg-black/50 font-mono text-[10px]">${item.duration}</span>
+            </div>
+          </div>
+
+          <!-- Card Body -->
+          <div class="p-3.5 flex-1 flex flex-col justify-between gap-3">
+            <div class="space-y-2">
+              <a href="https://www.bilibili.com/video/${item.id}" target="_blank" rel="noopener noreferrer" class="block">
+                <h3 class="text-sm font-bold text-slate-900 group-hover:text-primary transition-colors line-clamp-2 leading-snug">
+                  ${item.title}
+                </h3>
+              </a>
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${item.tags.map(t => `<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">${t}</span>`).join("")}
+                <span class="px-2 py-0.5 rounded-md bg-primary/10 text-primary text-[11px] font-medium">${item.channel}</span>
+              </div>
+            </div>
+
+            <!-- Footer Row -->
+            <div class="flex items-center justify-between pt-2.5 border-t border-slate-100 text-xs text-slate-500">
+              <div class="flex items-center gap-2 min-w-0">
+                <img
+                  src="placeholder"
+                  data-alt="${item.avatarAlt}"
+                  class="w-5 h-5 rounded-full object-cover shrink-0 border border-slate-200"
+                />
+                <span class="truncate font-medium text-slate-700">${item.upName}</span>
+                ${item.original ? `<span class="material-symbols-outlined text-emerald-500 text-sm shrink-0" title="原创/自制">verified</span>` : ""}
+              </div>
+              <span class="shrink-0 text-[11px] text-slate-400">${item.dateText}</span>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    window.toggleBookmark = function(id) {
+      const target = modpacks.find(m => m.id === id);
+      if (target) {
+        target.bookmarked = !target.bookmarked;
+        renderCards();
+        showToast(target.bookmarked ? "已添加到「我的想玩」" : "已从「我的想玩」移除");
+      }
+    };
+
+    // Event Listeners
+    document.querySelectorAll(".filter-version").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.version = btn.dataset.version;
+        document.querySelectorAll(".filter-version").forEach(b => {
+          b.className = "filter-version px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all";
+        });
+        btn.className = "filter-version px-3 py-1 rounded-full text-xs font-semibold bg-primary text-white shadow-sm transition-all";
+        renderCards();
+      });
+    });
+
+    document.querySelectorAll(".filter-loader").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.loader = btn.dataset.loader;
+        document.querySelectorAll(".filter-loader").forEach(b => {
+          b.classList.remove("ring-2", "ring-primary", "bg-primary", "text-white", "font-semibold");
+        });
+        if (state.loader === "all") {
+          btn.classList.add("bg-primary", "text-white", "font-semibold");
+        } else {
+          btn.classList.add("ring-2", "ring-primary", "font-semibold");
+        }
+        renderCards();
+      });
+    });
+
+    document.querySelectorAll(".filter-tag").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const clickedTag = btn.dataset.tag;
+        if (state.tag === clickedTag) {
+          state.tag = null;
+          btn.className = "filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all";
+        } else {
+          state.tag = clickedTag;
+          document.querySelectorAll(".filter-tag").forEach(b => {
+            b.className = "filter-tag px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200/70 transition-all";
+          });
+          btn.className = "filter-tag px-2.5 py-1 rounded-full text-xs font-semibold bg-primary text-white shadow-sm transition-all";
+        }
+        renderCards();
+      });
+    });
+
+    document.getElementById("originalOnlyToggle").addEventListener("change", (e) => {
+      state.originalOnly = e.target.checked;
+      renderCards();
+    });
+
+    document.querySelectorAll(".sort-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.sort = btn.dataset.sort;
+        document.querySelectorAll(".sort-btn").forEach(b => {
+          b.className = "sort-btn px-3 py-1 rounded-md text-xs font-medium text-slate-600 hover:text-slate-900 transition-all";
+        });
+        btn.className = "sort-btn px-3 py-1 rounded-md text-xs font-semibold bg-white text-primary shadow-sm transition-all";
+        renderCards();
+      });
+    });
+
+    function handleSearch(val) {
+      state.search = val;
+      renderCards();
+    }
+    document.getElementById("searchInput").addEventListener("input", (e) => handleSearch(e.target.value));
+    document.getElementById("mobileSearchInput").addEventListener("input", (e) => handleSearch(e.target.value));
+
+    document.getElementById("myBookmarksBtn").addEventListener("click", () => {
+      state.onlyBookmarked = !state.onlyBookmarked;
+      const btn = document.getElementById("myBookmarksBtn");
+      if (state.onlyBookmarked) {
+        btn.classList.add("ring-2", "ring-primary", "bg-primary/10");
+        showToast("正在查看「我的想玩」收藏");
+      } else {
+        btn.classList.remove("ring-2", "ring-primary", "bg-primary/10");
+        showToast("已显示全部发布视频");
+      }
+      renderCards();
+    });
+
+    document.getElementById("shareBtn").addEventListener("click", () => {
+      showToast("已复制当前雷达筛选链接，快去分享给小伙伴吧！");
+    });
+
+    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      state = { version: "all", loader: "all", tag: null, originalOnly: false, sort: "latest", search: "", onlyBookmarked: false };
+      document.getElementById("searchInput").value = "";
+      document.getElementById("mobileSearchInput").value = "";
+      document.getElementById("originalOnlyToggle").checked = false;
+      renderCards();
+    });
+
+    // Initial render
+    renderCards();
+  </script>
+</body></html>
