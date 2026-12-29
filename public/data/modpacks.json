@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:43:59+00:00",
-  "total": 44,
+  "updatedAt": "2026-12-29T14:59:58+00:00",
+  "total": 50,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
-      "searchHits": 146,
+      "searchHits": 143,
       "inspected": 60,
-      "accepted": 5,
-      "grayZone": 35,
-      "rejected": 55,
+      "accepted": 7,
+      "grayZone": 36,
+      "rejected": 53,
       "circuitTripped": false
     }
   },
@@ -141,11 +141,11 @@
         "face": "https://i2.hdslb.com/bfs/face/001a430182836c2c567f0707f32f75b34ee7538f.jpg"
       },
       "stats": {
-        "view": 5,
-        "like": 2,
-        "favorite": 0,
-        "coin": 0,
-        "reply": 0
+        "view": 129,
+        "like": 9,
+        "favorite": 4,
+        "coin": 4,
+        "reply": 2
       },
       "mcVersions": [],
       "loaders": [],
@@ -159,14 +159,14 @@
         "爱发电"
       ],
       "biliTags": [
-        "游戏",
         "娱乐",
-        "猎奇",
-        "自制",
         "AI",
+        "我的世界",
+        "猎奇",
+        "游戏",
         "沙盒游戏",
         "整合包",
-        "我的世界",
+        "自制",
         "奶龙",
         "像素风"
       ],
@@ -1940,6 +1940,62 @@
       ]
     },
     {
+      "bvid": "BV1M2sS6HEwL",
+      "aid": 117637208082144,
+      "title": "【MC整合包发布】天空开拓者：耕云纪元v0.2-维度开拓篇（自制内容翻倍！ alex洞穴x新生魔艺x航空学联动科技 硬核核聚变玩法 更多冒险内容！",
+      "packName": "【MC整合包发布】天空开拓者：耕云纪元v0.2-维度开拓",
+      "description": "天空开拓者：耕云纪元v0.2.0更新 依旧全程实录 所见即所得 本视频是短的宣传视频 后面还会出玩法介绍视频 下载链接1：https://www.xyebbs.com/resources/43150 下载链接2：https://bbsmc.net/modpack/skyexplorer 开服可以来https://www.na-mc.cn/ 他们进行了压力测试 会给推荐配置 赞助可加赞助群 赞助10r档位可以入驻0.2版本的赞助者殿堂（也是出生点空岛） 具体看主页置顶动态哦 频道也已经创建了tx频道：pd97602046 整合包反馈群1131359579 游玩须知！ 本整合包尽力做了优化 用了比较新的优化mod 硬性要求java25 其他版本的java会有问题 必须更新到最新的显卡驱动 否则可能导致画面帧率较低 主机需要一定的配置 至少分配12g内存 开启自动加载超视距选项后 cpu和gpu有概率会满载 但不会崩溃 所以可以放心玩 如遇崩溃或打不开可以带日志进群反馈 服务端最好关闭超视距自动加载 带宽会扛不住的 0.2新增超视距显示物理结构的功能 请去世界配置界面自由开启 该功能会增加性能开销 请视情况开启或关闭 由于视频篇幅限制 本宣传片展示的内容并不全面 更多详细内容会在之后的玩法视频一一讲解展示 玩法视频会在后面几天发出 0.2更新日志： 添加alex洞穴mod 添加新生魔艺m",
+      "cover": "https://i1.hdslb.com/bfs/archive/4bc8595e5e35e313957904df6e5db49d17e76d99.jpg",
+      "duration": 240,
+      "durationText": "04:00",
+      "pubdate": 1795001586,
+      "tname": "",
+      "author": {
+        "mid": 122464337,
+        "name": "蒜蓉小龙虾lesiry",
+        "face": "https://i2.hdslb.com/bfs/face/1731061bec294718a0db80e1e9c11ba408032249.jpg"
+      },
+      "stats": {
+        "view": 47378,
+        "like": 2068,
+        "favorite": 1733,
+        "coin": 1063,
+        "reply": 488
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "魔法奇幻",
+        "RPG冒险",
+        "空岛生存",
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《sh0ut》",
+        "整点电子榨菜",
+        "我的世界",
+        "科技",
+        "冒险",
+        "沙盒游戏",
+        "机械动力",
+        "voxy",
+        "养老",
+        "航空学"
+      ],
+      "isOriginal": true,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
       "bvid": "BV1P9sL6UEF8",
       "aid": 117615632581630,
       "title": "【整合包发布】菌の空 v1.0 冰封大地，趁一切还来得及",
@@ -1993,6 +2049,66 @@
         "简介含发布/更新说明(+14)",
         "含MC版本:1.21.1(+10)",
         "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV17NWM6LE6K",
+      "aid": 117590047397619,
+      "title": "【MC整合包发布】MC最强御兽师整合包诞生！基因改造X附身战斗 92个模组,却能创造百亿可能！",
+      "packName": "【MC整合包发布】MC最强御兽师整合包诞生！基因改造X附",
+      "description": "0.3已经发布! BV1ZYWi6fEZo 【万灵结契录 正式版】 游戏版本：1.20.1 Forge 模组数量：92个 交流群号：1018021087 681091576 下载链接看置顶评论",
+      "cover": "https://i0.hdslb.com/bfs/archive/c129feb6ac16f71a52f3f77826b83b7139c147dd.jpg",
+      "duration": 99,
+      "durationText": "01:39",
+      "pubdate": 1794281998,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 29955,
+        "like": 1807,
+        "favorite": 1810,
+        "coin": 592,
+        "reply": 55
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "置顶评论自取",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "整合包",
+        "MC",
+        "沙盒游戏",
+        "单机游戏",
+        "冒险",
+        "深度魔改",
+        "御兽师",
+        "万灵结契录",
+        "基因改造"
+      ],
+      "isOriginal": false,
+      "releaseScore": 92,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:置顶评论自取,交流群获取(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Forge(+6)"
       ]
     },
     {
@@ -2199,6 +2315,60 @@
       ]
     },
     {
+      "bvid": "BV1XGp36VEES",
+      "aid": 117417762167491,
+      "title": "[VM汉化组][重投]超多魔改的养老包！农业森友会5整合包汉化发布&安装教程",
+      "packName": "超多魔改的养老包 农业森友会5汉化&安装教程",
+      "description": "整合包版本：1.21.1 NeoForge 目前汉化已内置至整合包，直接下载整合包和i18n汉化模组即可或者完整汉化 汉化组网站：https://vmct.top/modpacks/fc5 整合包原地址：https://www.curseforge.com/minecraft/modpacks/farming-crossing-5-made-to-order 整合包WiKi：https://vmct.top/modpacks/fc5-wiki/ I18n汉化模组下载：https://www.curseforge.com/minecraft/mc-mods/i18nupdatemod [宣传] 汉化组招新了！VM汉化组招新了！无论你是精通模组却对汉化无从下手的整合包大佬，还是刚入门整合包的萌新。只要你对我们汉化组感兴趣，那就可以来加入我们的汉化组！ 汉化组群：https://qm.qq.com/q/HWVQXvdQeA",
+      "cover": "https://i1.hdslb.com/bfs/archive/3ec58436eb9635d621d12123d0a18b311d377d27.jpg",
+      "duration": 212,
+      "durationText": "03:32",
+      "pubdate": 1791680400,
+      "tname": "",
+      "author": {
+        "mid": 3546956559288550,
+        "name": "VM汉化组",
+        "face": "https://i1.hdslb.com/bfs/face/87922c5ae887d58a96a4cbed573b30f52ffecdd2.jpg"
+      },
+      "stats": {
+        "view": 5269,
+        "like": 187,
+        "favorite": 204,
+        "coin": 56,
+        "reply": 11
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "养老种田",
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "CurseForge"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "模拟经营",
+        "我的世界",
+        "Minecraft",
+        "农业森友会",
+        "Farming Crossing",
+        "VM汉化组"
+      ],
+      "isOriginal": true,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
       "bvid": "BV1Rspg6LEtW",
       "aid": 117416201814298,
       "title": "【MC整合包发布】天空开拓者：耕云纪元v0.1-传奇灾变篇（自制灾变x航空学联动科技 轻量化魔改产线 老吴军团 原生自动预加载超视距mod）",
@@ -2257,6 +2427,167 @@
         "含具体获取平台:夸克网盘,CurseForge(+28)",
         "简介含发布/更新说明(+14)",
         "含加载器:Fabric(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1i3ar6ZEv4",
+      "aid": 117365350074033,
+      "title": "【MC整合包发布】：「幻梦境」在这如梦幻泡影的世界中追寻一切的尽头吧",
+      "packName": "：「幻梦境」在这如梦幻泡影的世界中追寻一切的尽头吧",
+      "description": "游戏版本1.20.1forge建议Java21内存建议分配6-8gb整合包版本1.0.7 夸克网盘下载：https://pan.quark.cn/s/165dc6900016 xyebbs下载：https://www.xyebbs.com/res-id/huanmengjing/downloads（最近xye上传不了站内文件） bbsmc下载：https://bbsmc.net/modpack/huanmengjing 整合包交流群：1080100154 整合包交流频道：https://pd.qq.com/s/fzaezn29f 百科界面：https://www.mcmod.cn/modpack/1511.html 其实早就有正式版了只是没有时间搞视频，祝大家国庆快乐",
+      "cover": "https://i2.hdslb.com/bfs/archive/35581e713632ebb6da2a0da87bf9acc8c05de8a2.jpg",
+      "duration": 68,
+      "durationText": "01:08",
+      "pubdate": 1790853313,
+      "tname": "",
+      "author": {
+        "mid": 3546707392465205,
+        "name": "一团鱼猫",
+        "face": "https://i2.hdslb.com/bfs/face/178f3a1df51b482098293cf3c7e027e24bc06609.jpg"
+      },
+      "stats": {
+        "view": 19705,
+        "like": 353,
+        "favorite": 568,
+        "coin": 130,
+        "reply": 123
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "魔改专家",
+        "轻量优化"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "MC百科",
+        "交流群获取"
+      ],
+      "biliTags": [
+        "我的世界Minecraft",
+        "我的世界",
+        "MOD",
+        "整合包",
+        "冒险",
+        "轻量化整合包",
+        "法术",
+        "魔改",
+        "幻梦境",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,MC百科(+28)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Forge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1xdYA6ME9M",
+      "aid": 117364041521039,
+      "title": "【MC整合包发布】《无罪》v1.0：没有诅咒的魔法世界，从新生魔艺到咒法学的休闲魔法巡礼！九大模组自由选修，9999+法术，想玩哪个就玩哪个！",
+      "packName": "无罪",
+      "description": "整合包交流群599172440",
+      "cover": "https://i0.hdslb.com/bfs/archive/7bdcd92985c9b219d6b82543948e9670d452b60e.jpg",
+      "duration": 124,
+      "durationText": "02:04",
+      "pubdate": 1790833319,
+      "tname": "",
+      "author": {
+        "mid": 3546620421474999,
+        "name": "latehua",
+        "face": "https://i0.hdslb.com/bfs/face/member/noface.jpg"
+      },
+      "stats": {
+        "view": 11213,
+        "like": 245,
+        "favorite": 411,
+        "coin": 43,
+        "reply": 118
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "发现《BUTTERSAND》",
+        "模组",
+        "录屏",
+        "整合包",
+        "沙盒游戏",
+        "MOD",
+        "我的世界",
+        "像素风",
+        "法术",
+        "法师"
+      ],
+      "isOriginal": false,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
+      ]
+    },
+    {
+      "bvid": "BV1EPaj64E4v",
+      "aid": 117351123000005,
+      "title": "[整合包发布] 全新多职业长流程重度魔改整合包！勇者之章IV!",
+      "packName": "全新多职业长流程重度魔改 勇者之章IV",
+      "description": "整合包下载链接：https://pan.quark.cn/s/683d65500a23?pwd=i7G8",
+      "cover": "https://i0.hdslb.com/bfs/archive/41e0665eeb7dc057272ff472aa55cf586ff14478.jpg",
+      "duration": 281,
+      "durationText": "04:41",
+      "pubdate": 1790636242,
+      "tname": "",
+      "author": {
+        "mid": 3546745361402058,
+        "name": "账号已注销",
+        "face": "https://i0.hdslb.com/bfs/face/member/noface.jpg"
+      },
+      "stats": {
+        "view": 108481,
+        "like": 340,
+        "favorite": 220,
+        "coin": 21,
+        "reply": 486
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界整合包",
+        "沙盒游戏",
+        "我的世界",
+        "游戏实况",
+        "MOD",
+        "整合包",
+        "勇者",
+        "像素风"
+      ],
+      "isOriginal": true,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
       ]
     },
     {
