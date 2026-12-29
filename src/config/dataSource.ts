@@ -10,7 +10,7 @@
  * driven by GitHub Actions. When left empty, the Toy seamlessly loads the
  * bundled snapshot at "./data/modpacks.json".
  */
-export const GITHUB_REPO = '' // e.g. 'yourname/bili-mc-modpack-finder'
+export const GITHUB_REPO = 'gotuNity/bili-mc-modpack-finder'
 export const GITHUB_BRANCH = 'main'
 export const DATA_FILE_PATH = 'data/modpacks.json'
 
