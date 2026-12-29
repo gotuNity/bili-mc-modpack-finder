@@ -43,8 +43,8 @@ export function useModpacks() {
     for (const url of urls) {
       try {
         const controller = new AbortController()
-        const timer = window.setTimeout(() => controller.abort(), 8000)
-        const resp = await fetch(url, { signal: controller.signal })
+        const timer = window.setTimeout(() => controller.abort(), 5000)
+        const resp = await fetch(url, { signal: controller.signal, cache: 'no-store' })
         window.clearTimeout(timer)
         if (!resp.ok) continue
         const json = (await resp.json()) as ModpackDataset

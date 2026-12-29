@@ -7,7 +7,7 @@ import json
 import random
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -182,7 +182,8 @@ def run_crawl(
         reverse=True,
     )[:max_items]
 
-    now_iso = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.astimezone().isoformat(timespec="seconds")
     payload = {
         "schemaVersion": 1,
         "updatedAt": now_iso,
@@ -202,12 +203,29 @@ def run_crawl(
         "items": items,
     }
 
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2)
     for target in (output_path, snapshot_path):
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        target.write_text(serialized, encoding="utf-8")
+
+    # Write UTC hourly bucket file for zero-cache jsDelivr CDN reads & prune >36h buckets
+    hourly_dir = output_path.parent / "hourly"
+    hourly_dir.mkdir(parents=True, exist_ok=True)
+    bucket_name = now_utc.strftime("%Y-%m-%d-%H") + ".json"
+    (hourly_dir / bucket_name).write_text(serialized, encoding="utf-8")
+
+    cutoff = now_utc - timedelta(hours=36)
+    for old_file in hourly_dir.glob("*.json"):
+        try:
+            file_dt = datetime.strptime(old_file.stem, "%Y-%m-%d-%H").replace(tzinfo=timezone.utc)
+            if file_dt < cutoff:
+                old_file.unlink(missing_ok=True)
+        except ValueError:
+            pass
 
     print(
-        f"[done] saved {len(items)} modpack release videos -> {output_path} & {snapshot_path} "
+        f"[done] saved {len(items)} modpack release videos -> {output_path}, {snapshot_path}, "
+        f"and {hourly_dir / bucket_name} "
         f"(new/updated={new_accepted}, gray={gray_count}, rejected={rejected_count})"
     )
     return payload
