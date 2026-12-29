@@ -11,7 +11,7 @@
   - `toy.share` & `toy.getQrCode`：站内分享与专属二维码（支持 `#/detail/<bvid>` 精准直达某款整合包）
 - **数据抓取与零后端同步**：
   - Python 爬虫（`crawler/`）基于 B站搜索 API（含 WBI 签名与 `buvid3` 初始化）+ `/x/web-interface/view/detail` 拉取完整简介与标签，经双层发布过滤引擎筛选后生成 `data/modpacks.json` 与内置兜底快照 `public/data/modpacks.json`。
-  - 利用 B站 Toy CSP 原生放行 `cdn.jsdelivr.net` / `fastly.jsdelivr.net` / `gcore.jsdelivr.net` 的特性，配合 GitHub Actions 定时抓取实现**零外部域名审批的云端自动更新**。
+  - 利用 B站 Toy CSP 原生放行 `fastly.jsdelivr.net` / `gcore.jsdelivr.net` / `cdn.jsdelivr.net` 的特性，配合 GitHub Actions 每小时定时抓取与自动刷新 CDN 缓存，实现**零外部域名审批的云端实时更新**。
 
 ## 本地开发与常用命令
 

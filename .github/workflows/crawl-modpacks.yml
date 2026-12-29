@@ -2,14 +2,14 @@ name: Crawl Bilibili MC Modpack Releases
 
 on:
   schedule:
-    # Run every 6 hours (UTC)
-    - cron: "0 */6 * * *"
+    # Run every hour on the hour (UTC)
+    - cron: "0 * * * *"
   workflow_dispatch:
     inputs:
       limit:
         description: "Max video details to inspect per run"
         required: false
-        default: "90"
+        default: "60"
 
 permissions:
   contents: write
@@ -41,8 +41,8 @@ jobs:
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: |
-          LIMIT="${{ github.event.inputs.limit || '90' }}"
-          python crawler/fetch_modpacks.py --max-pages 2 --limit "$LIMIT"
+          LIMIT="${{ github.event.inputs.limit || '60' }}"
+          python crawler/fetch_modpacks.py --max-pages 1 --limit "$LIMIT"
 
       - name: Commit and push updated dataset
         run: |
@@ -53,5 +53,10 @@ jobs:
             exit 0
           fi
           git add data/modpacks.json public/data/modpacks.json
-          git commit -m "chore(data): update Bilibili MC modpack releases"
+          git commit -m "chore(data): hourly update Bilibili MC modpack releases"
           git push
+
+      - name: Purge jsDelivr CDN cache for instant hourly refresh
+        if: always()
+        run: |
+          curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/data/modpacks.json" || true
