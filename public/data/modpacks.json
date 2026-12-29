@@ -1,20 +1,68 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:29:16+00:00",
-  "total": 39,
+  "updatedAt": "2026-12-29T12:43:59+00:00",
+  "total": 44,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
-      "searchHits": 151,
+      "searchHits": 146,
       "inspected": 60,
-      "accepted": 17,
-      "grayZone": 27,
-      "rejected": 43,
+      "accepted": 5,
+      "grayZone": 35,
+      "rejected": 55,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1GV2uzEEQM",
+      "aid": 117869186714199,
+      "title": "我的世界unbound更新介绍及整合包更新0.19更新",
+      "packName": "unbound更新介绍及更新0.19更新",
+      "description": "unbound简易整合包：一个主要以unbound模组和其它辅助模组的简易整合包（做了些减负），版本为26.3 首先叠个甲：用到了ai！不喜欢我没办法好叭，我毕竟不是专门做整合包的up，我是个实况教程up好叭，顺带求求关注和三连！ unbound更新，整合包也会同步更新 夸克盘：https://pan.quark.cn/s/ec8c271577bf?pwd=NAhp 百度盘: https://pan.baidu.com/s/1dMhnVZgD6IHqs41fXbgMYg?pwd=qfsc 用ai搓了几个减负的东西： 1.一个调节各维度或星球的事件/天气等物品 2.一个商店mod：有些基础资源/难获取的蓝图/开启地牢boss房间的物品 3.增加了日志队伍模式，可以邀请朋友，然后同步日志进度 4.结构罗盘和群系罗盘的unbound汉化",
+      "cover": "https://i0.hdslb.com/bfs/archive/524f361d5f17f490d60bd22587654295c6aa0380.jpg",
+      "duration": 291,
+      "durationText": "04:51",
+      "pubdate": 1798541188,
+      "tname": "",
+      "author": {
+        "mid": 355715522,
+        "name": "冰糖雪梨不太甜冫",
+        "face": "https://i2.hdslb.com/bfs/face/f75b55d74ae96de8af3203296102e4986fb6ec02.jpg"
+      },
+      "stats": {
+        "view": 152,
+        "like": 10,
+        "favorite": 4,
+        "coin": 0,
+        "reply": 14
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘"
+      ],
+      "biliTags": [
+        "发现《昏婚欲睡的下午》",
+        "方块制片局",
+        "MOD",
+        "沙盒游戏",
+        "我的世界",
+        "unbound",
+        "mc"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)"
+      ]
+    },
     {
       "bvid": "BV1Pm2KztEEG",
       "aid": 117868632998675,
@@ -1422,6 +1470,56 @@
       ]
     },
     {
+      "bvid": "BV1uvmdzCEag",
+      "aid": 117801071220895,
+      "title": "【魔法/经营/tetra/机械动力】整合包发布：无际魔旅IterMagiae",
+      "packName": "：无际魔旅IterMagiae",
+      "description": "૮⸝⸝ > ꇴ <⸝⸝ づ━☆*:･ﾟ✧ 魔法的世界 就是想象力的世界！ 下载链接 夸克网盘：https://pan.quark.cn/s/6cb6742caaf1 xyeBBS：https://www.xyebbs.com/resources/41518",
+      "cover": "https://i0.hdslb.com/bfs/archive/2fdc210c35252a05aaec70911e7d03485720aa35.jpg",
+      "duration": 217,
+      "durationText": "03:37",
+      "pubdate": 1797501991,
+      "tname": "",
+      "author": {
+        "mid": 501463581,
+        "name": "彼临_bilin",
+        "face": "https://i0.hdslb.com/bfs/face/4253646ede6c4b386982ca7ad8a96f5bdb845600.jpg"
+      },
+      "stats": {
+        "view": 3447,
+        "like": 69,
+        "favorite": 83,
+        "coin": 31,
+        "reply": 37
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "魔法奇幻"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《7 Years》",
+        "我的世界整合包",
+        "魔法",
+        "MC",
+        "机械动力",
+        "经营",
+        "mod"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
       "bvid": "BV1d5UAzgEyk",
       "aid": 117788387647316,
       "title": "【宣传PV】你管这叫整合包？！全网首个大型MC ARG剧情解谜游戏即将发布！",
@@ -1469,6 +1567,59 @@
         "标题发布/版本意图(+26)",
         "含获取指引:置顶评论自取(+20)",
         "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1qfCbzqENx",
+      "aid": 117751309932960,
+      "title": "[VM汉化组][重投]等价交换为核心的魔改包！等价交换工程2整合包介绍&汉化发布&服务端安装",
+      "packName": "[VM汉化组][重投]等价交换为核心的魔改包！等价交换工",
+      "description": "整合包版本：1.20.1 Forge 汉化组网站：https://vmct.top/modpacks/architect2 整合包原地址：https://www.curseforge.com/minecraft/modpacks/project-architect-2 I18n汉化模组下载：https://www.curseforge.com/minecraft/mc-mods/i18nupdatemod [宣传] 汉化组招新了！VM汉化组招新了！无论你是精通模组却对汉化无从下手的整合包大佬，还是刚入门整合包的萌新。只要你对我们汉化组感兴趣，那就可以来加入我们的汉化组！",
+      "cover": "https://i2.hdslb.com/bfs/archive/528dc60415e3dbc71fa7e1aec7b53159bfa0b822.jpg",
+      "duration": 210,
+      "durationText": "03:30",
+      "pubdate": 1796774400,
+      "tname": "",
+      "author": {
+        "mid": 3546956559288550,
+        "name": "VM汉化组",
+        "face": "https://i1.hdslb.com/bfs/face/87922c5ae887d58a96a4cbed573b30f52ffecdd2.jpg"
+      },
+      "stats": {
+        "view": 2579,
+        "like": 96,
+        "favorite": 73,
+        "coin": 6,
+        "reply": 5
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "CurseForge"
+      ],
+      "biliTags": [
+        "我的世界",
+        "整合包",
+        "沙盒游戏",
+        "Minecraft",
+        "project-architect-2",
+        "等价交换",
+        "VM汉化组"
+      ],
+      "isOriginal": true,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Forge(+6)"
       ]
     },
     {
@@ -1742,6 +1893,50 @@
         "含具体获取平台:夸克网盘(+28)",
         "简介含发布/更新说明(+14)",
         "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1NCyZzNEyX",
+      "aid": 117671215503126,
+      "title": "2026年小翔的修仙世界最强魔改整合包修仙启示录0.6正式版发布 整合包在简介",
+      "packName": "2026年小翔的修仙世界最强魔改修仙启示录0.6 在简介",
+      "description": "修仙启示录0.6正式版 官方交流群：1137573121",
+      "cover": "https://i1.hdslb.com/bfs/archive/cbb2312085e670947dba9161b72e8c7398cb9c4b.jpg",
+      "duration": 287,
+      "durationText": "04:47",
+      "pubdate": 1795520431,
+      "tname": "",
+      "author": {
+        "mid": 1563919752,
+        "name": "11oou-",
+        "face": "https://i0.hdslb.com/bfs/face/6ae20264fc9d6435f5a3a39d8a22ca7e9ac82dd1.jpg"
+      },
+      "stats": {
+        "view": 48882,
+        "like": 533,
+        "favorite": 690,
+        "coin": 330,
+        "reply": 540
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "我的世界",
+        "修仙整合包",
+        "小翔的修仙世界"
+      ],
+      "isOriginal": true,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
       ]
     },
     {
@@ -2062,6 +2257,62 @@
         "含具体获取平台:夸克网盘,CurseForge(+28)",
         "简介含发布/更新说明(+14)",
         "含加载器:Fabric(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1c4gK6LEH4",
+      "aid": 117094213490019,
+      "title": "【MC整合包发布】筑梦·远行_bata测试1.0-原版增强休闲冒险整合包，少量魔改，寻找最初游玩我的世界的那份初心与激情",
+      "packName": "【MC整合包发布】筑梦·远行_bata测试1.0-原版增",
+      "description": "游戏版本：1.21.1 模组数量：258 原版增强探索休闲包，开启属于你的新冒险 下载： 整合包QQ频道：pd47759798 加入Q群：910739797 蓝奏云： https://wwbxj.lanzoul.com/iHgYS4f6zggd 密码:5m9g 夸克：https://pan.quark.cn/s/bfc82a2e8bab BBSMC：https://bbsmc.net/modpack/architects-adventure-dream XyeBBS：https://www.xyebbs.com/resources/41660",
+      "cover": "https://i1.hdslb.com/bfs/archive/9b0ad32c332e08a6b224ceed0518d08400fa0e04.jpg",
+      "duration": 268,
+      "durationText": "04:28",
+      "pubdate": 1786716346,
+      "tname": "",
+      "author": {
+        "mid": 120013592,
+        "name": "一只柚子_-",
+        "face": "https://i2.hdslb.com/bfs/face/f6bb5f2cfac3512831ccc8cc89e745536a557952.jpg"
+      },
+      "stats": {
+        "view": 3800,
+        "like": 80,
+        "favorite": 98,
+        "coin": 35,
+        "reply": 1
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "魔改专家",
+        "原版增强"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "蓝奏云"
+      ],
+      "biliTags": [
+        "发现《Tropical Therapy》",
+        "MOD",
+        "生存",
+        "沙盒游戏",
+        "我的世界",
+        "整合包",
+        "筑梦·远行",
+        "休闲",
+        "汉化"
+      ],
+      "isOriginal": true,
+      "releaseScore": 80,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,蓝奏云(+28)",
+        "含MC版本:1.21.1(+10)"
       ]
     }
   ]
