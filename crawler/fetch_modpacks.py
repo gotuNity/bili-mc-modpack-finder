@@ -19,7 +19,7 @@ if str(CRAWLER_DIR) not in sys.path:
 
 from filter_engine import build_modpack_record, evaluate_video, prefilter_search_title  # noqa: E402
 from llm_reviewer import is_llm_enabled, review_gray_zone_candidate  # noqa: E402
-from wbi import BilibiliClient  # noqa: E402
+from wbi import BilibiliClient, BilibiliRiskControlError  # noqa: E402
 
 # Release-focused search queries (paired with order)
 SEARCH_QUERIES: list[tuple[str, str]] = [
@@ -47,7 +47,8 @@ def load_existing(path: Path) -> list[dict[str, Any]]:
 def run_crawl(
     *,
     max_pages: int = 2,
-    max_details: int = 80,
+    max_details: int = 60,
+    refresh_existing: int = 8,
     max_items: int = 240,
     output_path: Path = ROOT_DIR / "data" / "modpacks.json",
     snapshot_path: Path = ROOT_DIR / "public" / "data" / "modpacks.json",
@@ -56,17 +57,38 @@ def run_crawl(
     client = BilibiliClient()
     client.bootstrap()
 
+    accepted_map: dict[str, dict[str, Any]] = {}
+    if merge_existing:
+        for old in load_existing(output_path):
+            bvid = old.get("bvid")
+            if bvid:
+                accepted_map[bvid] = old
+
     candidate_bvids: list[str] = []
     seen_bvids: set[str] = set()
     total_search_hits = 0
+    consecutive_risk_errors = 0
+    circuit_tripped = False
 
     for keyword, order in SEARCH_QUERIES:
+        if circuit_tripped:
+            break
         for page in range(1, max_pages + 1):
             try:
                 results = client.search_videos(keyword, order=order, page=page, page_size=20)
+                consecutive_risk_errors = 0
+            except BilibiliRiskControlError as exc:
+                consecutive_risk_errors += 1
+                print(f"[risk] search blocked ({keyword}, {order}, p{page}): {exc}")
+                if consecutive_risk_errors >= 3:
+                    print("[circuit] 3 consecutive risk-control errors — stopping search early.")
+                    circuit_tripped = True
+                    break
+                time.sleep(random.uniform(3.0, 5.5))
+                continue
             except Exception as exc:  # noqa: BLE001
                 print(f"[warn] search failed ({keyword}, {order}, p{page}): {exc}")
-                time.sleep(1.2)
+                time.sleep(1.5)
                 continue
 
             total_search_hits += len(results)
@@ -79,35 +101,48 @@ def run_crawl(
                 if prefilter_search_title(title):
                     candidate_bvids.append(bvid)
 
-            time.sleep(random.uniform(0.45, 0.85))
+            time.sleep(random.uniform(0.8, 1.5))
             if len(candidate_bvids) >= max_details * 2:
                 break
 
+    # Prioritize brand-new candidates; only refresh a small rolling slice of already-known items
+    # so hourly runs stay lightweight (~10-25 API calls instead of 60+ every hour).
+    brand_new = [b for b in candidate_bvids if b not in accepted_map]
+    known_refresh = [b for b in candidate_bvids if b in accepted_map][:refresh_existing]
+    inspect_queue = (brand_new + known_refresh)[:max_details]
+
     print(
         f"[crawl] search hits={total_search_hits}, unique={len(seen_bvids)}, "
-        f"post-title-prefilter={len(candidate_bvids)}"
+        f"new={len(brand_new)}, refresh={len(known_refresh)}, inspecting={len(inspect_queue)}"
     )
 
     llm_active = is_llm_enabled()
     print(f"[crawl] LLM gray-zone reviewer: {'ENABLED' if llm_active else 'DISABLED (rule-only)'}")
 
-    accepted_map: dict[str, dict[str, Any]] = {}
-    if merge_existing:
-        for old in load_existing(output_path):
-            bvid = old.get("bvid")
-            if bvid:
-                accepted_map[bvid] = old
-
     new_accepted = 0
     gray_count = 0
     rejected_count = 0
+    inspected_count = 0
 
-    for idx, bvid in enumerate(candidate_bvids[:max_details], start=1):
+    for idx, bvid in enumerate(inspect_queue, start=1):
+        if circuit_tripped:
+            break
         try:
             detail = client.get_video_detail(bvid)
+            consecutive_risk_errors = 0
+            inspected_count += 1
+        except BilibiliRiskControlError as exc:
+            consecutive_risk_errors += 1
+            print(f"[risk] detail blocked for {bvid}: {exc}")
+            if consecutive_risk_errors >= 3:
+                print("[circuit] 3 consecutive risk-control errors — stopping detail fetch early.")
+                circuit_tripped = True
+                break
+            time.sleep(random.uniform(3.0, 5.5))
+            continue
         except Exception as exc:  # noqa: BLE001
             print(f"[warn] detail failed for {bvid}: {exc}")
-            time.sleep(1.0)
+            time.sleep(1.5)
             continue
 
         if not detail:
@@ -129,11 +164,16 @@ def run_crawl(
             record = build_modpack_record(view, tags, decision)
             accepted_map[bvid] = record
             new_accepted += 1
-            print(f"  [+] ({idx}/{min(len(candidate_bvids), max_details)}) {bvid} [{decision.score}] {record['title'][:46]}")
+            print(f"  [+] ({idx}/{len(inspect_queue)}) {bvid} [{decision.score}] {record['title'][:46]}")
         else:
             rejected_count += 1
 
-        time.sleep(random.uniform(0.35, 0.7))
+        time.sleep(random.uniform(0.6, 1.2))
+
+    # Protect existing dataset if a run was completely blocked by temporary risk control
+    if not accepted_map:
+        print("[warn] no items available after crawl; skipping write to avoid empty overwrite.")
+        return {"total": 0, "items": []}
 
     # Sort by pubdate descending and cap total items
     items = sorted(
@@ -152,10 +192,11 @@ def run_crawl(
             "llmReviewEnabled": llm_active,
             "lastRunStats": {
                 "searchHits": total_search_hits,
-                "inspected": min(len(candidate_bvids), max_details),
+                "inspected": inspected_count,
                 "accepted": new_accepted,
                 "grayZone": gray_count,
                 "rejected": rejected_count,
+                "circuitTripped": circuit_tripped,
             },
         },
         "items": items,

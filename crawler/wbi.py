@@ -10,11 +10,19 @@ from __future__ import annotations
 
 import hashlib
 import os
+import random
 import time
 import urllib.parse
 from typing import Any
 
 import requests
+
+RISK_CONTROL_HTTP_CODES = {412, 429}
+RISK_CONTROL_BILI_CODES = {-352, -412, -509, -799}
+
+
+class BilibiliRiskControlError(RuntimeError):
+    """Raised when Bilibili returns a rate-limit or temporary risk-control response."""
 
 MIXIN_KEY_ENC_TAB = [
     46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35,
@@ -117,6 +125,55 @@ class BilibiliClient:
         assert self._img_key and self._sub_key
         return self._img_key, self._sub_key
 
+    def _get_json_with_retry(
+        self,
+        url: str,
+        *,
+        params: dict[str, Any] | None = None,
+        max_retries: int = 3,
+    ) -> dict[str, Any]:
+        """GET JSON with exponential backoff + jitter on transient/risk-control errors."""
+        last_exc: Exception | None = None
+        for attempt in range(max_retries + 1):
+            try:
+                resp = self.session.get(url, params=params, timeout=self.timeout)
+                if resp.status_code in RISK_CONTROL_HTTP_CODES:
+                    raise BilibiliRiskControlError(
+                        f"HTTP {resp.status_code} rate-limit/risk-control on {url}"
+                    )
+                if resp.status_code >= 500:
+                    raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
+                resp.raise_for_status()
+                payload = resp.json()
+                code = payload.get("code")
+                if code in RISK_CONTROL_BILI_CODES:
+                    raise BilibiliRiskControlError(
+                        f"Bilibili code={code} ({payload.get('message', 'risk control')})"
+                    )
+                return payload
+            except BilibiliRiskControlError as exc:
+                last_exc = exc
+                if attempt >= max_retries:
+                    raise
+                delay = (2.0 * (2**attempt)) + random.uniform(0.6, 2.0)
+                print(f"[backoff] {exc}; retrying in {delay:.1f}s (attempt {attempt + 1}/{max_retries})")
+                time.sleep(delay)
+                # Refresh anonymous cookies & WBI keys before retrying
+                if "Cookie" not in self.session.headers:
+                    try:
+                        self.bootstrap()
+                    except Exception:  # noqa: BLE001
+                        pass
+            except (requests.RequestException, ValueError) as exc:
+                last_exc = exc
+                if attempt >= max_retries:
+                    raise
+                delay = (1.5 * (2**attempt)) + random.uniform(0.4, 1.4)
+                print(f"[retry] network/parse error ({exc}); retrying in {delay:.1f}s")
+                time.sleep(delay)
+        assert last_exc is not None
+        raise last_exc
+
     def search_videos(
         self,
         keyword: str,
@@ -126,7 +183,7 @@ class BilibiliClient:
         page_size: int = 20,
         tids: int = 0,
     ) -> list[dict[str, Any]]:
-        """Search Bilibili videos via /x/web-interface/search/type with WBI fallback."""
+        """Search Bilibili videos via /x/web-interface/search/type with WBI fallback & retry."""
         img_key, sub_key = self._ensure_keys()
         params: dict[str, Any] = {
             "search_type": "video",
@@ -140,25 +197,21 @@ class BilibiliClient:
 
         # Classic search/type works reliably with homepage buvid3+b_nut cookies;
         # fall back to WBI-signed search/type if needed.
-        resp = self.session.get(
+        payload = self._get_json_with_retry(
             "https://api.bilibili.com/x/web-interface/search/type",
             params=params,
-            timeout=self.timeout,
+            max_retries=2,
         )
-        if resp.ok:
-            payload = resp.json()
-            result = (payload.get("data") or {}).get("result")
-            if payload.get("code") == 0 and isinstance(result, list):
-                return result
+        result = (payload.get("data") or {}).get("result")
+        if payload.get("code") == 0 and isinstance(result, list):
+            return result
 
         signed = sign_wbi_params(params, img_key, sub_key)
-        resp2 = self.session.get(
+        payload2 = self._get_json_with_retry(
             "https://api.bilibili.com/x/web-interface/wbi/search/type",
             params=signed,
-            timeout=self.timeout,
+            max_retries=2,
         )
-        resp2.raise_for_status()
-        payload2 = resp2.json()
         code = payload2.get("code")
         if code != 0:
             raise RuntimeError(
@@ -168,13 +221,11 @@ class BilibiliClient:
 
     def get_video_detail(self, bvid: str) -> dict[str, Any] | None:
         """Fetch full video detail + tags in a single call via /x/web-interface/view/detail."""
-        resp = self.session.get(
+        payload = self._get_json_with_retry(
             "https://api.bilibili.com/x/web-interface/view/detail",
             params={"bvid": bvid},
-            timeout=self.timeout,
+            max_retries=3,
         )
-        resp.raise_for_status()
-        payload = resp.json()
         if payload.get("code") != 0:
             return None
         data = payload.get("data") or {}
