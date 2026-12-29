@@ -2,8 +2,8 @@ name: Crawl Bilibili MC Modpack Releases
 
 on:
   schedule:
-    # Run every hour on the hour (UTC)
-    - cron: "0 * * * *"
+    # Run every hour at minute 17 (UTC) to avoid top-of-the-hour GitHub Actions queue spikes
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       limit:
