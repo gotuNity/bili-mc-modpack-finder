@@ -22,9 +22,9 @@ export function getDataSourceUrls(bustCache = false): string[] {
     const repo = GITHUB_REPO.trim()
     const base = `${repo}@${GITHUB_BRANCH}/${DATA_FILE_PATH}`
     urls.push(
-      `https://cdn.jsdelivr.net/gh/${base}${qs}`,
       `https://fastly.jsdelivr.net/gh/${base}${qs}`,
       `https://gcore.jsdelivr.net/gh/${base}${qs}`,
+      `https://cdn.jsdelivr.net/gh/${base}${qs}`,
     )
   }
 
