@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:55:42+00:00",
-  "total": 50,
+  "updatedAt": "2026-12-30T03:14:51+00:00",
+  "total": 51,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
-      "searchHits": 148,
+      "searchHits": 150,
       "inspected": 60,
       "accepted": 1,
-      "grayZone": 38,
+      "grayZone": 36,
       "rejected": 59,
       "circuitTripped": false
     }
@@ -1520,6 +1520,62 @@
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘(+28)",
         "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV13XUMzSE8M",
+      "aid": 117790853890125,
+      "title": "【开源】把47个MC模组工具做成MCP！接入Claude / CodeX，一句话让AI制作整合包",
+      "packName": "【开源】把47个MC模组工具做成MCP！接入Claude",
+      "description": "以前让 AI 写 MC 模组，经常只给你一段报错代码或几张假截图，根本跑不起来。 所以我做并开源了 ModCrafting —— 面向 Minecraft 的开放 MCP 模组工坊，直接接入你正在用的 AI 编程助手，从创意到进真游戏跑测一步打通！ ✨ 核心能力 • 47 项专业 MCP 工具：覆盖 16×16 像素贴图绘制、3×3 合成配方、百块建筑结构搭建、自定义武器/全套龙甲与整合包工作流 • 跨版本全系生态：覆盖 Fabric / NeoForge / Forge × 10 代 MC 版本（1.20.1 — 26.3，共 30 套官方构建目标） • 拒绝“只看截图”：Fabric 1.21.4 内置 Observer V2，支持自动编译、拉起真游戏客户端进服并完成实机断言验收 • 开放多宿主接入：支持 Claude Code、Cursor、Codex、Gemini CLI 等 26+ 主流 AI 宿主 🚀 开源免费（GPL-3.0），一行命令无缝安装： npx -y github:newstarbar/ModCrafting#release install --auto 🔗 GitHub 仓库：https://github.com/newstarbar/ModCrafting 如果这个项目对你有启发，求一个三连 + GitHub Star！评论区说说你最想用一句话让 AI ",
+      "cover": "https://i0.hdslb.com/bfs/archive/935888283b2e57ce296664b39e1882f7cc6386da.jpg",
+      "duration": 45,
+      "durationText": "00:45",
+      "pubdate": 1797345883,
+      "tname": "",
+      "author": {
+        "mid": 478007113,
+        "name": "辰沫星空",
+        "face": "https://i1.hdslb.com/bfs/face/032e9075a833106de35462d28112cca800e968a3.jpg"
+      },
+      "stats": {
+        "view": 1201,
+        "like": 37,
+        "favorite": 106,
+        "coin": 12,
+        "reply": 8
+      },
+      "mcVersions": [
+        "1.21.4",
+        "1.20.1"
+      ],
+      "loaders": [
+        "NeoForge",
+        "Forge",
+        "Fabric"
+      ],
+      "gameplayTags": [
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "GitHub/Gitee"
+      ],
+      "biliTags": [
+        "模组",
+        "AI",
+        "我的世界",
+        "MOD",
+        "MCP",
+        "MC模组"
+      ],
+      "isOriginal": false,
+      "releaseScore": 100,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:GitHub/Gitee(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.4(+10)",
+        "含加载器:NeoForge(+6)"
       ]
     },
     {
