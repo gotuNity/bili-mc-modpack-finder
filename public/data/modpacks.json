@@ -1,20 +1,71 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T05:04:34+00:00",
-  "total": 144,
+  "updatedAt": "2026-12-30T09:12:27+00:00",
+  "total": 146,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 3,
-      "grayZone": 46,
-      "rejected": 57,
+      "accepted": 2,
+      "grayZone": 48,
+      "rejected": 58,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1Pb2rztEUV",
+      "aid": 117874102437536,
+      "title": "【MC整合包发布】空战整合包 空中杀手：无瑕王牌 1.1.5更新发布",
+      "packName": "空战 空中杀手：无瑕王牌 1.1.5更新",
+      "description": "在筹集预算制作《艾尔吉亚的颂歌》多人模式前，我需要更新这个整合包。 本整合包为单机空战动作整合包，暂不支持多人模式。 本次修复主要围绕画质优化与历史遗留问题的解决。 现在，你将扮演教父来一场酣畅淋漓的空战了！ 祝各位狩猎愉快！ （下载链接见置顶评论）",
+      "cover": "https://i1.hdslb.com/bfs/archive/1daa3e72043f642ae64db529df81b3663b4197e2.jpg",
+      "duration": 419,
+      "durationText": "06:59",
+      "pubdate": 1798616265,
+      "tname": "",
+      "author": {
+        "mid": 89847924,
+        "name": "岩星MegamegaStar",
+        "face": "https://i0.hdslb.com/bfs/face/2bec707ead434cb473b966b6eab0681a0b13fe2b.jpg"
+      },
+      "stats": {
+        "view": 342,
+        "like": 14,
+        "favorite": 10,
+        "coin": 2,
+        "reply": 6
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "置顶评论自取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "皇牌空战",
+        "我的世界",
+        "空战",
+        "沙盒游戏",
+        "Minecraft",
+        "像素风",
+        "史诗战斗",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:置顶评论自取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
     {
       "bvid": "BV18d2zzcEJa",
       "aid": 117872978297298,
@@ -6487,6 +6538,58 @@
         "标题发布/版本意图(+26)",
         "含具体获取平台:CurseForge,Modrinth(+28)",
         "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV132596kEBL",
+      "aid": 116571955728494,
+      "title": "ATM之星？还有宝可梦之星！全宝可梦整合包 All-the-Mons汉化发布！汉化补丁保姆级安装教程！汉化补丁大集合表格！",
+      "packName": "ATM之星？还有宝可梦之星！全宝可梦整合包 All-th",
+      "description": "三连+关注不要再白嫖啦！ - 整合包下载地址：https://www.curseforge.com/minecraft/modpacks/all-the-mons - 汉化表格链接：可能会更新链接所以要在**UP主主页动态置顶**拿表格链接噢 任何整合包都一样，如果在表格中没有搜到，可以往下填入需要汉化的整合包！！ - 本汉化补丁使用以下工具制作： https://www.bilibili.com/read/cv27842040 萌新开多人服务器推荐:https://www.bilibili.com/opus/882821284947296272",
+      "cover": "https://i1.hdslb.com/bfs/archive/e32ddfd7ea96713b1b0da724a188347072245879.jpg",
+      "duration": 233,
+      "durationText": "03:53",
+      "pubdate": 1778837400,
+      "tname": "",
+      "author": {
+        "mid": 383989569,
+        "name": "柠娜",
+        "face": "https://i0.hdslb.com/bfs/face/af3b3e575454c86b20c5db180a6f57c3e5ecf504.jpg"
+      },
+      "stats": {
+        "view": 22316,
+        "like": 372,
+        "favorite": 261,
+        "coin": 171,
+        "reply": 76
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "联机向",
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "整合包",
+        "宝可梦",
+        "我的世界",
+        "任务汉化",
+        "手把手",
+        "汉化补丁",
+        "汉化教程",
+        "保姆级教程",
+        "模组汉化"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
       ]
     },
     {
