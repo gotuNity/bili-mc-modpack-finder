@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:26:29+08:00",
-  "total": 87,
+  "updatedAt": "2026-12-30T12:10:57+08:00",
+  "total": 109,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
-      "searchHits": 782,
-      "inspected": 220,
-      "accepted": 42,
-      "grayZone": 72,
+      "searchHits": 1042,
+      "inspected": 200,
+      "accepted": 22,
+      "grayZone": 99,
       "rejected": 178,
       "circuitTripped": false
     }
@@ -1632,6 +1632,108 @@
       ]
     },
     {
+      "bvid": "BV1tCUCzkE87",
+      "aid": 117830917823916,
+      "title": "【MC整合包发布】殖产兴业：从幕府到群星v0.1测试版（自制时代与法制系统，机械动力附属工业长路、交错电网、大型涡轮、热核工业、坍毁化合魔改以及UnBound）",
+      "packName": "【MC整合包发布】殖产兴业：从幕府到群星v0.1测试版（",
+      "description": "----------------------- 《殖产兴业：从幕府到群星》是一款以工业发展、经济贸易、殖民地经营与星际探索为核心的 Minecraft 科技整合包。玩家将从幕府时代的农业经济起步，经历明治维新、工业革命、电气化、现代化工与核能革命，最终迈向星际时代。 核心玩法 - 工业发展： 从基础机械传动、蒸汽动力，到大型涡轮机、内燃机、多方块发电机，再到核裂变与核聚变，逐步建立完整的工业生产体系。 - 经济贸易： 通过出售农产品、料理及工业制成品获取资金，并利用市场购买原材料、生产设备和时代认定证，实现产业升级与资本积累。 - 殖民地经营： 以 RTS 模式规划城镇，建设住宅、农田、牧场及公共设施。居民负责农业生产与后勤保障，工业建设则由玩家主导。 - 法律与制度： 通过建设公共建筑、积累立法点，逐步建立法律制度，获得产业发展、财政管理及殖民地经营方面的增益。 - 时代演进： 以日本近现代产业发展史为背景构建科技树，通过阶段性的产业发展目标解锁新时代。 - 航空与星际探索： 建造飞机、舰船与宇宙飞船，发展跨维度能源网络，最终将工业文明拓展至其他星球。 整合包以教学式任务书引导玩家认识各个工业系统，而非强制完成大量重复任务。玩家可以自由选择产业发展方向，通过技术革新、生产效率提升与贸易获利，建立属于自己的工业文明。 从田间农耕到机器轰鸣，从殖产兴业到星辰大海。 游玩须知 本整合包",
+      "cover": "https://i0.hdslb.com/bfs/archive/c6d6fa070d434161bc8d7c3a30707614829a7c58.jpg",
+      "duration": 328,
+      "durationText": "05:28",
+      "pubdate": 1797957311,
+      "tname": "",
+      "author": {
+        "mid": 15057714,
+        "name": "濃丶",
+        "face": "https://i0.hdslb.com/bfs/face/82ee160c8060c3f676665f0680ec2472bd7952e4.jpg"
+      },
+      "stats": {
+        "view": 2345,
+        "like": 54,
+        "favorite": 112,
+        "coin": 24,
+        "reply": 18
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "科技工业",
+        "RPG冒险",
+        "养老种田",
+        "魔改专家",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "GitHub/Gitee",
+        "交流群获取"
+      ],
+      "biliTags": [
+        "文明",
+        "科技",
+        "和风",
+        "我的世界",
+        "机械动力",
+        "UnBound",
+        "航空学",
+        "魔改",
+        "MC整合包"
+      ],
+      "isOriginal": true,
+      "releaseScore": 100,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:GitHub/Gitee(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1BAUyzfEqo",
+      "aid": 117830632676752,
+      "title": "小翔修仙整合包发布仇远附属",
+      "packName": "小翔修仙仇远附属",
+      "description": "整合包群：1039415443",
+      "cover": "https://i1.hdslb.com/bfs/archive/87a170523e678758e6a6282dd51fc65f3b9a98ce.jpg",
+      "duration": 278,
+      "durationText": "04:38",
+      "pubdate": 1797953049,
+      "tname": "",
+      "author": {
+        "mid": 670223969,
+        "name": "欢都-洛兰",
+        "face": "https://i2.hdslb.com/bfs/face/6b0a0f627b3c7ba85eed11d2b084c35de6d5d78e.jpg"
+      },
+      "stats": {
+        "view": 166,
+        "like": 2,
+        "favorite": 0,
+        "coin": 0,
+        "reply": 1
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "我的世界",
+        "小翔修仙世界",
+        "我的世界仇远"
+      ],
+      "isOriginal": false,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
+      ]
+    },
+    {
       "bvid": "BV1qASNzJEso",
       "aid": 117826438300452,
       "title": "【整合包发布预热PV】菌の空-v1.1这一次，你不再是孤身一人",
@@ -2125,6 +2227,52 @@
       ]
     },
     {
+      "bvid": "BV13sU5zAEt3",
+      "aid": 117811120707830,
+      "title": "Fields_and_Gears_Beneath 整合包发布！！！（下载链接看简介）",
+      "packName": "Fields_and_Gears_Beneath 整合包",
+      "description": "素材时间：2026-06-06 20-13-46 下载链接：https://wwazz.lanzouw.com/ihEzl4k7qupi 密码：9394 拖到PCL2中以下载 此版更改：1.重做任务系统（不是视频中的，视频中的是半年前的素材，任务系统是上周改的） 2.把部分通用机械燃料改为可燃 备注：任务系统是文心做的（一堆特性，学业问题时间不够有空再改），有些物品找不到，任务无法完成，可以用FTB任务的编辑模式一键完成。打开 FTB 任务编辑模式只用一条指令：聊天栏输入 /ftbquests editing_mode，输一次开启、再输一次关闭；单人游戏不用开作弊。",
+      "cover": "https://i1.hdslb.com/bfs/archive/db6199c8aa239f57865062ce6622ce8a035a4942.jpg",
+      "duration": 483,
+      "durationText": "08:03",
+      "pubdate": 1797655302,
+      "tname": "",
+      "author": {
+        "mid": 3493269587626394,
+        "name": "小羊很珜",
+        "face": "https://i2.hdslb.com/bfs/face/8aede0d719ef1e7a44e2e1a103a46cb569a81366.jpg"
+      },
+      "stats": {
+        "view": 146,
+        "like": 0,
+        "favorite": 2,
+        "coin": 0,
+        "reply": 1
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔改专家",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "蓝奏云",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "我的世界",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:蓝奏云(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
       "bvid": "BV1HAU5z7EYF",
       "aid": 117811020044375,
       "title": "【正式版整合包】什么叫我在MC里玩灾厄？——异界手记",
@@ -2223,6 +2371,59 @@
       ]
     },
     {
+      "bvid": "BV1PuUazTExi",
+      "aid": 117806574076158,
+      "title": "【整合包发布】超还原的龙珠爽包【龙珠新生0.64】！！！",
+      "packName": "超还原的龙珠爽包",
+      "description": "整合包下载链接：pan.quark.cn/s/e7068ac050e0 pan.baidu.com/s/1chR1FdlJBk6w5g2ZlZvkOA?pwd=1111 提取码: 1111 大家去新手盒子下可以www.wclbox.com/share/ANDSDG26fKe，邀请码mianyang 还有什么问题可以问绵羊",
+      "cover": "https://i2.hdslb.com/bfs/archive/48873e6c6977b0cfaf4c395a20513e22eb83bd20.jpg",
+      "duration": 245,
+      "durationText": "04:05",
+      "pubdate": 1797595199,
+      "tname": "",
+      "author": {
+        "mid": 3546957331040542,
+        "name": "MC绵羊",
+        "face": "https://i1.hdslb.com/bfs/face/7ea0a95c5349fc899360d969a7cbea58826f88c7.jpg"
+      },
+      "stats": {
+        "view": 9570,
+        "like": 332,
+        "favorite": 129,
+        "coin": 198,
+        "reply": 207
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《HERO~希望の歌~ (HERO~希望之歌~) (Short Ver.-)》",
+        "龙珠",
+        "整合包",
+        "我的世界",
+        "沙盒游戏",
+        "MC",
+        "Minecraft",
+        "龙珠新生",
+        "我的世界中国版",
+        "整合包推荐"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
       "bvid": "BV19iUezsEVB",
       "aid": 117807111280492,
       "title": "【我的世界】重铸宝可梦整合包下载与介绍-神奇宝贝",
@@ -2276,6 +2477,101 @@
         "含具体获取平台:夸克网盘(+28)",
         "简介含发布/更新说明(+14)",
         "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1cJUezMEHV",
+      "aid": 117807027062552,
+      "title": "神人匠魂传整合包发布",
+      "packName": "神人匠魂传",
+      "description": "链接：https://pan.quark.cn/s/2f150e01dc6e?pwd=d17U 提取码：d17U",
+      "cover": "https://i0.hdslb.com/bfs/archive/a0a8dbe87a88e2f92538bbf47c277118c16d309d.jpg",
+      "duration": 101,
+      "durationText": "01:41",
+      "pubdate": 1797592622,
+      "tname": "",
+      "author": {
+        "mid": 1161411823,
+        "name": "该昵称已存在喵-",
+        "face": "https://i1.hdslb.com/bfs/face/da4e95d8bbbc1ba4c4788c0337b99b99c85bc8ce.jpg"
+      },
+      "stats": {
+        "view": 5476,
+        "like": 146,
+        "favorite": 183,
+        "coin": 41,
+        "reply": 46
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界MC",
+        "沙盒游戏",
+        "我的世界",
+        "整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV19tmdz7EJT",
+      "aid": 117801087930854,
+      "title": "【整合包发布】超限征伐1.9发布！平衡性大优化，无尽能源陨落！",
+      "packName": "超限征伐1.9 平衡性大优化，无尽能源陨落",
+      "description": "这个整合包初衷是让玩家：玩的开心，玩的轻松，玩的自由 对任何玩家都极其友好，可以当启蒙包玩。玩法简单，完整的任务系统，通俗易懂。 整合包需要导入启动器安装 链接：https://pan.quark.cn/s/795a9cf2346e",
+      "cover": "https://i0.hdslb.com/bfs/archive/e22ada5734709395e1e5d9dd0e974f8d06a3169f.jpg",
+      "duration": 321,
+      "durationText": "05:21",
+      "pubdate": 1797503400,
+      "tname": "",
+      "author": {
+        "mid": 1480503380,
+        "name": "菩-提-树-下",
+        "face": "https://i2.hdslb.com/bfs/face/56611428778acc0aab35afae9cc7dd1efba30075.jpg"
+      },
+      "stats": {
+        "view": 7598,
+        "like": 179,
+        "favorite": 139,
+        "coin": 34,
+        "reply": 90
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "发现《Let Me Down Slowly》",
+        "恋爱",
+        "枪械",
+        "冒险",
+        "魔法",
+        "整合包",
+        "我的世界",
+        "拔刀剑",
+        "tacz",
+        "超限征伐"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
       ]
     },
     {
@@ -2683,6 +2979,55 @@
       ]
     },
     {
+      "bvid": "BV1hwC2z6ETq",
+      "aid": 117779428678161,
+      "title": "【MC整合包发布：旅行】“欢迎你，旅行者”",
+      "packName": "“欢迎你，旅行者”",
+      "description": "我用夸克网盘给你分享了「旅行.zip」，点击链接或复制整段内容，打开「夸克APP」即可获取。 /~89d33cyWMj~:/ 链接：https://pan.quark.cn/s/db808cd5ddba?pwd=JDhR 提取码：JDhR",
+      "cover": "https://i2.hdslb.com/bfs/archive/0e1ac63085c20759290c6ac6da7b40c440935f0e.jpg",
+      "duration": 163,
+      "durationText": "02:43",
+      "pubdate": 1797171617,
+      "tname": "",
+      "author": {
+        "mid": 3493128556252054,
+        "name": "在下荒滩",
+        "face": "https://i1.hdslb.com/bfs/face/1ef2d0bed8d75a6e9e0b38913322bbd7ff72b2eb.jpg"
+      },
+      "stats": {
+        "view": 3183,
+        "like": 53,
+        "favorite": 108,
+        "coin": 6,
+        "reply": 6
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界？我的世界启动！",
+        "MC",
+        "我的世界",
+        "MOD",
+        "风景",
+        "沙盒游戏",
+        "MC整合包发布",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
       "bvid": "BV1RsCkzMEzs",
       "aid": 117777583113939,
       "title": "《我的创世纪》整合包正式发布",
@@ -2773,6 +3118,60 @@
       "releaseReasons": [
         "标题强发布意图(+42)",
         "含获取指引:置顶评论自取(+20)"
+      ]
+    },
+    {
+      "bvid": "BV1k8yPz5Ewz",
+      "aid": 117774210892869,
+      "title": "【整合包发布】带点车万的低配航空学包！附属超多！5G畅玩！",
+      "packName": "带点车万的低配航空学包 附属超多 5G畅玩",
+      "description": "开拓长路：幻想航空0.2.0beta 下载链接： https://wwbqm.lanzouv.com/idab34jgzsng 密码:604f 这个包没有主线，也没有任务书，几乎没有冒险内容，主要是做一些模组兼容和bug修复来的，魔改很少，所以想玩什么冒险自己加.jpg 整合包有枪械了，不需要再加tacz，另外tacz好超模的说（ 目前还是早期测试版本，有什么问题可以在评论区或者交流群里反馈：1061364217 如果后续增加内容的话应该就没有现在这么轻量了(ˉ﹃ˉ)",
+      "cover": "https://i2.hdslb.com/bfs/archive/32eb46e5133b30ca3dd1d24e4818850a97dbd5d2.jpg",
+      "duration": 272,
+      "durationText": "04:32",
+      "pubdate": 1797091948,
+      "tname": "",
+      "author": {
+        "mid": 382202314,
+        "name": "失智是屑",
+        "face": "https://i1.hdslb.com/bfs/face/046ec194ed558d4052c8987b8a8c6f407465b59f.jpg"
+      },
+      "stats": {
+        "view": 5037,
+        "like": 132,
+        "favorite": 174,
+        "coin": 55,
+        "reply": 32
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "RPG冒险",
+        "魔改专家",
+        "轻量优化",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "蓝奏云",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《changeability》",
+        "我的世界",
+        "整合包",
+        "东方project",
+        "机械动力",
+        "开拓长路：幻想航空",
+        "航空学"
+      ],
+      "isOriginal": true,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:蓝奏云(+28)",
+        "简介含发布/更新说明(+14)"
       ]
     },
     {
@@ -3036,6 +3435,165 @@
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘,百度网盘(+28)",
         "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1ryC4zuEPv",
+      "aid": 117767550273881,
+      "title": "「整合包发布」六万行代码宴请童年的pvz整合包~化植",
+      "packName": "「」六万行代码宴请童年的pvz 化植",
+      "description": "下载链接我会发在评论区置顶，视频内全部为测试画面，实际整合包的美术等表现可能会有些不同，整合包交流群1139800485，米青的我的世界交流群1002323013 整合包下载链接https://pan.quark.cn/s/404bbd629687",
+      "cover": "https://i2.hdslb.com/bfs/archive/92ded81f0a10efc48023112032af4956b3dd1472.jpg",
+      "duration": 166,
+      "durationText": "02:46",
+      "pubdate": 1796990319,
+      "tname": "",
+      "author": {
+        "mid": 3706928066726321,
+        "name": "新免米青",
+        "face": "https://i2.hdslb.com/bfs/face/d8df21d25f71d80e7c51c10722dccbd78911e0e1.jpg"
+      },
+      "stats": {
+        "view": 460,
+        "like": 19,
+        "favorite": 25,
+        "coin": 13,
+        "reply": 10
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "恐怖求生"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "置顶评论自取",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Brainiac Maniac》",
+        "我的世界整合包",
+        "MOD",
+        "花园战争",
+        "PVZ",
+        "我的世界",
+        "植物大战僵尸",
+        "僵尸",
+        "植物大战僵尸2",
+        "代码"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1VCCtzfEP2",
+      "aid": 117766963076618,
+      "title": "【MC整合包发布】「剑痕纪元」「这将是一场全新的异世界冒险之旅！」",
+      "packName": "「剑痕纪元」「这将是一场全新的异世界冒险之旅 」",
+      "description": "视频内整合包版本为0.9.81 关注up即可获取整合包下载链接！",
+      "cover": "https://i0.hdslb.com/bfs/archive/444f554c70a325c3e582f663e7c456849982f7db.jpg",
+      "duration": 78,
+      "durationText": "01:18",
+      "pubdate": 1796981298,
+      "tname": "",
+      "author": {
+        "mid": 687791892,
+        "name": "加一点芝士",
+        "face": "https://i0.hdslb.com/bfs/face/3ed90f8d018ca4d9e5d5aca72ffee2ca2b81597a.jpg"
+      },
+      "stats": {
+        "view": 73608,
+        "like": 1548,
+        "favorite": 2799,
+        "coin": 382,
+        "reply": 402
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "冒险",
+        "中世纪",
+        "MOD",
+        "单机游戏",
+        "我的世界",
+        "宣传片",
+        "剑与魔法",
+        "像素风",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1cFCszaEfP",
+      "aid": 117765050474417,
+      "title": "我的世界休闲整合包发布《观星物语》",
+      "packName": "观星物语",
+      "description": "1.21.1neoforge版 根据自己喜好做的整合包，模组不多，没有烂大街的模组，主打一个休闲+轻度冒险 暂时未上架平台，准备先用百度网盘一段时间 整合包构建使用了AI",
+      "cover": "https://i2.hdslb.com/bfs/archive/725e36077bda92d8cb150a0943ba3a7508cdc1e9.jpg",
+      "duration": 365,
+      "durationText": "06:05",
+      "pubdate": 1796952342,
+      "tname": "",
+      "author": {
+        "mid": 511760174,
+        "name": "康师兄找mod",
+        "face": "https://i2.hdslb.com/bfs/face/c1bf7465267076882aff29fa13be624b742c3f9f.jpg"
+      },
+      "stats": {
+        "view": 210,
+        "like": 3,
+        "favorite": 3,
+        "coin": 0,
+        "reply": 1
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "原版增强"
+      ],
+      "downloadChannels": [
+        "百度网盘"
+      ],
+      "biliTags": [
+        "录屏",
+        "我的世界",
+        "整合包",
+        "休闲",
+        "养老"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:百度网盘(+28)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
       ]
     },
     {
@@ -3346,6 +3904,55 @@
       ]
     },
     {
+      "bvid": "BV1PaC3zAEiS",
+      "aid": 117739146451373,
+      "title": "整个世界只有一个方块，却要迎战凋灵风暴？枪械魔法割草战斗爽！命轮无章III整合包发布！",
+      "packName": "整个世界只有一个方块，却要迎战凋灵风暴？枪械魔法割草战斗",
+      "description": "本整合包在关注后私信\"已三连\"也无法获取 [更多信息请看置顶评论]",
+      "cover": "https://i2.hdslb.com/bfs/archive/fef22071d39a15f22ca53b529ad467e20997030f.jpg",
+      "duration": 91,
+      "durationText": "01:31",
+      "pubdate": 1796556988,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 11429,
+        "like": 984,
+        "favorite": 544,
+        "coin": 174,
+        "reply": 46
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "置顶评论自取"
+      ],
+      "biliTags": [
+        "发现《旅人はワルツを踊る (旅人的华尔兹)》",
+        "幸运方块",
+        "我的世界",
+        "枪械",
+        "沙盒游戏",
+        "魔法",
+        "Minecraft",
+        "MC整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:置顶评论自取(+20)"
+      ]
+    },
+    {
       "bvid": "BV1KHCuzwEzw",
       "aid": 117738425025773,
       "title": "【MC整合包发布】奥术之旅1.1天空之城，在云端聆听风的呼吸，在山海纵观新的风景",
@@ -3445,6 +4052,242 @@
       "releaseReasons": [
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1PsCTzHEJo",
+      "aid": 117737552616038,
+      "title": "[我的世界]无职转生整合包下载与介绍-整合包发布",
+      "packName": "无职转生与介绍",
+      "description": "下载地址把简介展开 整合包群：240052014 ———————————— X需要用到解压软件的解压版X 「界王的无职转生-1.1版.zip」 https://drive.uc.cn/s/ce982a92ef864?public=1 ———————————— X游戏启动器直接导入版X 「界王的无职转生-1.1版.exe」 https://drive.uc.cn/s/0ce93b6a17274?public=1 ———————————— X用手机玩下这个版本X 「界王的无职转生-1.1版.apk」 https://drive.uc.cn/s/5ab3c4b845104?public=1 ————————————",
+      "cover": "https://i0.hdslb.com/bfs/archive/aeec3516a9bdae8a65fd9d1fc0852c50f9ddd6ab.jpg",
+      "duration": 103,
+      "durationText": "01:43",
+      "pubdate": 1796533133,
+      "tname": "",
+      "author": {
+        "mid": 72690876,
+        "name": "爱吃土豆的界王",
+        "face": "https://i0.hdslb.com/bfs/face/5c1ab7be1b4b7b9b64c2b4ec9003f7c00baa4569.jpg"
+      },
+      "stats": {
+        "view": 1682,
+        "like": 29,
+        "favorite": 16,
+        "coin": 9,
+        "reply": 5
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "我的世界整合包发布",
+        "我的世界无职转生",
+        "整合包发布"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1bVCTzfEyQ",
+      "aid": 117737401686435,
+      "title": "[苦力雷]无尽征途低配改版整合包发布！",
+      "packName": "无尽征途低配改版",
+      "description": "我用夸克网盘给你分享了「无尽征途」，点击链接或复制整段内容，打开「夸克APP」即可获取。 /~af173cna7N~:/ 链接：https://pan.quark.cn/s/921bfc4d412b",
+      "cover": "https://i0.hdslb.com/bfs/archive/d6680a307488a187c28ac97b04eb55415fb34c71.jpg",
+      "duration": 73,
+      "durationText": "01:13",
+      "pubdate": 1796530389,
+      "tname": "",
+      "author": {
+        "mid": 3546663910115585,
+        "name": "基岩版苦力雷",
+        "face": "https://i2.hdslb.com/bfs/face/758bf49651109e726d6426f88e10e1774a1dfc46.jpg"
+      },
+      "stats": {
+        "view": 257,
+        "like": 8,
+        "favorite": 3,
+        "coin": 2,
+        "reply": 5
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "轻量优化"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "发现《Army》",
+        "整合包",
+        "我的世界",
+        "雾中人",
+        "无尽征途",
+        "必剪创作"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1YdCwzREek",
+      "aid": 117734046238288,
+      "title": "[整合包发布]Minecraft26.3高版本沉浸式整合包",
+      "packName": "26.3高版本沉浸式",
+      "description": "整合包下载地址： 夸克链接：https://pan.quark.cn/s/6dcbed40faf6 提取码：G1jv",
+      "cover": "https://i1.hdslb.com/bfs/archive/0a6f296042fcc73dc104ab6d4d6eabf6a6b5978b.jpg",
+      "duration": 161,
+      "durationText": "02:41",
+      "pubdate": 1796479198,
+      "tname": "",
+      "author": {
+        "mid": 101151027,
+        "name": "凤梨包好吃",
+        "face": "https://i0.hdslb.com/bfs/face/bf5e4f1fd6641bdeea086e3ac62b513107b71435.jpg"
+      },
+      "stats": {
+        "view": 2040,
+        "like": 52,
+        "favorite": 73,
+        "coin": 18,
+        "reply": 15
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Tek It》",
+        "我的世界MC",
+        "我的世界",
+        "沙盒游戏",
+        "像素风",
+        "mc"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1wnCAzBEgE",
+      "aid": 117733777743581,
+      "title": "【我的世界】蛊真人（更新）整合包分享-下载与介绍",
+      "packName": "蛊真人（更新） 与介绍",
+      "description": "蛊真人模组作者@The小灰 @奈落就是我 下载地址把简介展开 整合包群：1044829484 整合包群2：1098073681 ———————————— X需要用到解压软件的解压版X 「1.21.1大爱仙尊-2.7版.zip」 链接：https://pan.quark.cn/s/5821bb209ba9 ———————————— X游戏启动器直接导入版X 「1.21.1大爱仙尊-2.7版.exe」 链接：https://pan.quark.cn/s/8fdd077727fb ———————————— X用手机玩下这个版本X 「1.21.1大爱仙尊-2.7版.apk」 链接：https://pan.quark.cn/s/ddd0c3bf04a5 ————————————",
+      "cover": "https://i0.hdslb.com/bfs/archive/aeb88e9f38a57e1875472f2acb2414f851c78af0.jpg",
+      "duration": 145,
+      "durationText": "02:25",
+      "pubdate": 1796475121,
+      "tname": "",
+      "author": {
+        "mid": 626737872,
+        "name": "Lux-大力士",
+        "face": "https://i0.hdslb.com/bfs/face/8a4997455a1db6a0d749e64296fe02691005850e.jpg"
+      },
+      "stats": {
+        "view": 669,
+        "like": 6,
+        "favorite": 3,
+        "coin": 0,
+        "reply": 1
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "我的世界大爱仙尊",
+        "我的世界蛊真人",
+        "我的世界整合包发布",
+        "整合包推荐"
+      ],
+      "isOriginal": false,
+      "releaseScore": 78,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1X2kYzMEGn",
+      "aid": 117733274427283,
+      "title": "【我的世界】昆仑大陆X以斗罗大陆为背景的整合包下载与介绍-整合包发布",
+      "packName": "昆仑大陆X以斗罗大陆为背景的与介绍",
+      "description": "模组作者：@Fenrisel 下载地址把简介展开 整合包群：240052014 ———————————— X需要用到解压软件的解压版X 「昆仑大陆-1.3版.zip」 链接：https://pan.quark.cn/s/8c37c92bf80d ———————————— X游戏启动器直接导入版X 「昆仑大陆-1.3版.exe」 链接：https://pan.quark.cn/s/fe9ac84c6177 ———————————— X用手机玩下这个版本X 「昆仑大陆-1.3版.apk」 链接：https://pan.quark.cn/s/10af55d896e7 ————————————",
+      "cover": "https://i1.hdslb.com/bfs/archive/5be037c9dc91507b23cabe34fb7932c8b188d426.jpg",
+      "duration": 174,
+      "durationText": "02:54",
+      "pubdate": 1796467366,
+      "tname": "",
+      "author": {
+        "mid": 72690876,
+        "name": "爱吃土豆的界王",
+        "face": "https://i0.hdslb.com/bfs/face/5c1ab7be1b4b7b9b64c2b4ec9003f7c00baa4569.jpg"
+      },
+      "stats": {
+        "view": 5188,
+        "like": 59,
+        "favorite": 48,
+        "coin": 28,
+        "reply": 13
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "我的世界斗罗大陆生存",
+        "我的世界整合包发布",
+        "我的世界昆仑大陆",
+        "我的世界昆仑大陆生存",
+        "我的世界大陆大陆下载",
+        "斗罗大陆",
+        "我的世界整合包下载",
+        "整合包发布",
+        "我的世界斗罗大陆模组"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
       ]
     },
     {
@@ -3653,6 +4496,256 @@
         "标题发布/版本意图(+26)",
         "含获取指引:交流群获取,简介网盘/链接(+20)",
         "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1r9kszaEiw",
+      "aid": 117727704580915,
+      "title": "【整合包发布】超还原的龙珠爽包【龙珠新生0.6】！！！",
+      "packName": "超还原的龙珠爽包",
+      "description": "跨盘https://pan.quark.cn/s/e7068ac050e0 pan.baidu.com/s/1chR1FdlJBk6w5g2ZlZvkOA?pwd=1111 提取码: 1111 整合包版本0.6,游戏版本1.20.1forge，本次更新具体可以看更新文档！ 关注获取后续更新！",
+      "cover": "https://i1.hdslb.com/bfs/archive/f888d845fc138a2ca8ad32a2d882c944c3eb706a.jpg",
+      "duration": 564,
+      "durationText": "09:24",
+      "pubdate": 1796384700,
+      "tname": "",
+      "author": {
+        "mid": 3546957331040542,
+        "name": "MC绵羊",
+        "face": "https://i1.hdslb.com/bfs/face/7ea0a95c5349fc899360d969a7cbea58826f88c7.jpg"
+      },
+      "stats": {
+        "view": 49651,
+        "like": 1167,
+        "favorite": 829,
+        "coin": 816,
+        "reply": 835
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "龙珠",
+        "整合包",
+        "MC",
+        "Minecraft",
+        "龙珠新生",
+        "我的世界中国版",
+        "整合包推荐"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Forge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1TjkyzbErm",
+      "aid": 117722084088161,
+      "title": "[我的世界]蛊真人整合包下载与介绍-整合包发布",
+      "packName": "蛊真人与介绍",
+      "description": "下载地址把简介展开 整合包群：240052014 ———————————— X需要用到解压软件的解压版X 「大爱仙尊-2.7版.zip」 链接：https://pan.quark.cn/s/ddbad0938185 ———————————— X游戏启动器直接导入版X 「大爱仙尊-2.7版.exe」 链接：https://pan.quark.cn/s/8ced48eb07ed ———————————— X用手机玩下这个版本X 「大爱仙尊-2.7版.apk」 链接：https://pan.quark.cn/s/486bacfaf1ca ————————————",
+      "cover": "https://i0.hdslb.com/bfs/archive/586bb9353fd0bcfadbb1ffacbf561ee575a4dcd7.jpg",
+      "duration": 215,
+      "durationText": "03:35",
+      "pubdate": 1796382000,
+      "tname": "",
+      "author": {
+        "mid": 72690876,
+        "name": "爱吃土豆的界王",
+        "face": "https://i0.hdslb.com/bfs/face/5c1ab7be1b4b7b9b64c2b4ec9003f7c00baa4569.jpg"
+      },
+      "stats": {
+        "view": 11689,
+        "like": 147,
+        "favorite": 169,
+        "coin": 53,
+        "reply": 71
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "我的世界大爱仙尊",
+        "我的世界蛊真人",
+        "我的世界整合包发布",
+        "我的世界蛊真人生存",
+        "我的世界蛊真人整合包",
+        "我的世界蛊真人下载",
+        "我的世界大爱仙尊整合包",
+        "我的世界整合包下载",
+        "整合包发布"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV127kHzbENx",
+      "aid": 117725775076996,
+      "title": "【MC整合包发布:命轮无章3】把空岛生存玩成无限流爽文？开局一个幸运方块,硬刚百倍攻城! 枪械魔法割草战斗爽!",
+      "packName": "【MC整合包发布:命轮无章3】把空岛生存玩成无限流爽文？",
+      "description": "本整合包在关注后私信\"已三连\"也无法获取 整合包定位: 高度魔改,杂糅铁魔法,神化,TACZ等常见模组的非常规冒险爽包 整合包特色: 独特的流程设计与百日倒计时等独有机制 整合包预计流程:15-30h 其实咱对这个包还有很多奇妙的想法,如果这个包一周之内下载量破1w我就接着更新 [更多信息请看置顶评论]",
+      "cover": "https://i2.hdslb.com/bfs/archive/6751775e09842e1c0b68add7b66d5e12c9aa9e8c.jpg",
+      "duration": 58,
+      "durationText": "00:58",
+      "pubdate": 1796352960,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 28177,
+        "like": 1977,
+        "favorite": 1277,
+        "coin": 285,
+        "reply": 114
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险",
+        "空岛生存",
+        "魔改专家",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "置顶评论自取"
+      ],
+      "biliTags": [
+        "发现《X-COOL!》",
+        "幸运方块",
+        "沙盒游戏",
+        "我的世界",
+        "Minecraft",
+        "MC整合包"
+      ],
+      "isOriginal": true,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:置顶评论自取(+20)"
+      ]
+    },
+    {
+      "bvid": "BV1TRkHzPE8d",
+      "aid": 117725103918031,
+      "title": "MC整合包发布-unbound简易整合的太空探索26.3版本",
+      "packName": "unbound简易整合的太空探索26.3版本",
+      "description": "unbound简易整合包：一个主要以unbound模组和其它辅助模组的简易整合包（做了些减负），版本为26.3 首先叠个甲：用到了ai！不喜欢我没办法好叭，我毕竟不是专门做整合包的up，我是个实况教程up好叭，顺带求求关注和三连！ unbound更新，整合包也会同步更新 夸克盘：https://pan.quark.cn/s/ec8c271577bf?pwd=NAhp 百度盘: https://pan.baidu.com/s/1dMhnVZgD6IHqs41fXbgMYg?pwd=qfsc 用ai搓了几个减负的东西： 1.一个调节各维度或星球的事件/天气等物品 2.一个商店mod：有些基础资源/难获取的蓝图/开启地牢boss房间的物品 3.增加了日志队伍模式，可以邀请朋友，然后同步日志进度 4.结构罗盘和群系罗盘的unbound汉化 5.地图的汉化资源包26.3没有，用26.2和ai搓了个汉化资源包",
+      "cover": "https://i1.hdslb.com/bfs/archive/4aa917163f0f414512a854b88e83ca8a245c74db.jpg",
+      "duration": 233,
+      "durationText": "03:53",
+      "pubdate": 1796342767,
+      "tname": "",
+      "author": {
+        "mid": 355715522,
+        "name": "冰糖雪梨不太甜冫",
+        "face": "https://i2.hdslb.com/bfs/face/f75b55d74ae96de8af3203296102e4986fb6ec02.jpg"
+      },
+      "stats": {
+        "view": 6750,
+        "like": 108,
+        "favorite": 179,
+        "coin": 49,
+        "reply": 63
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘"
+      ],
+      "biliTags": [
+        "发现《昏婚欲睡的下午》",
+        "方块制片局",
+        "我的世界",
+        "沙盒游戏",
+        "整合包",
+        "MOD",
+        "unbound",
+        "像素风",
+        "我的世界模组推荐",
+        "mc整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1JD1rzJEiF",
+      "aid": 117714433739641,
+      "title": "这世界真是英杰无数!我的世界古真人整合包发布。",
+      "packName": "这世界真是英杰无数 古真人。",
+      "description": "我用夸克网盘给你分享了「蛊真人.zip」，点击链接或复制整段内容，打开「夸克APP」即可获取。/~50a83chDGr~:/链接：https://pan.quark.cn/s/8617931357b7 作者大大 @The小灰",
+      "cover": "https://i1.hdslb.com/bfs/archive/060770d3013576919d912ad053057c0d956be848.jpg",
+      "duration": 78,
+      "durationText": "01:18",
+      "pubdate": 1796179859,
+      "tname": "",
+      "author": {
+        "mid": 1313361500,
+        "name": "清风与爱梦",
+        "face": "https://i2.hdslb.com/bfs/face/afa10773928cd5e520b7d689036acab42744861f.jpg"
+      },
+      "stats": {
+        "view": 978,
+        "like": 15,
+        "favorite": 13,
+        "coin": 0,
+        "reply": 20
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "动作游戏",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
       ]
     },
     {

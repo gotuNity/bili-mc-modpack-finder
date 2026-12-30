@@ -17,21 +17,29 @@ ROOT_DIR = CRAWLER_DIR.parent
 if str(CRAWLER_DIR) not in sys.path:
     sys.path.insert(0, str(CRAWLER_DIR))
 
-from filter_engine import build_modpack_record, evaluate_video, prefilter_search_title  # noqa: E402
+from filter_engine import (  # noqa: E402
+    TITLE_STRONG_RELEASE_RE,
+    build_modpack_record,
+    clean_text,
+    evaluate_video,
+    prefilter_search_title,
+)
 from llm_reviewer import is_llm_enabled, review_gray_zone_candidate  # noqa: E402
 from wbi import BilibiliClient, BilibiliRiskControlError  # noqa: E402
 
 # Release-focused search queries (paired with order)
+# Exact-phrase no-space queries ("MC整合包发布", "我的世界整合包发布") come first for highest signal.
 SEARCH_QUERIES: list[tuple[str, str]] = [
+    ("MC整合包发布", "pubdate"),
+    ("MC整合包发布", "totalrank"),
+    ("MC整合包发布", "stow"),
+    ("我的世界整合包发布", "pubdate"),
     ("我的世界 整合包 发布", "pubdate"),
-    ("MC 整合包 发布", "pubdate"),
-    ("我的世界 整合包 发布", "totalrank"),
     ("MC 自制整合包 发布", "pubdate"),
     ("我的世界 原创整合包 发布", "pubdate"),
     ("我的世界 整合包 正式版", "pubdate"),
     ("我的世界 整合包 公测", "pubdate"),
     ("我的世界 整合包 开源", "pubdate"),
-    ("我的世界 整合包 下载", "pubdate"),
     ("我的世界 整合包 更新", "pubdate"),
     ("我的世界 1.20.1 整合包 发布", "pubdate"),
     ("我的世界 1.21 整合包 发布", "pubdate"),
@@ -80,7 +88,8 @@ def run_crawl(
             if bvid:
                 accepted_map[bvid] = old
 
-    candidate_bvids: list[str] = []
+    strong_candidates: list[str] = []
+    normal_candidates: list[str] = []
     seen_bvids: set[str] = set()
     total_search_hits = 0
     consecutive_risk_errors = 0
@@ -89,7 +98,11 @@ def run_crawl(
     for keyword, order in SEARCH_QUERIES:
         if circuit_tripped:
             break
-        for page in range(1, max_pages + 1):
+        # When doing a --since backfill, paginate deeper on the primary exact-phrase pubdate queries
+        query_max_pages = max_pages
+        if since_ts and order == "pubdate" and keyword in ("MC整合包发布", "我的世界整合包发布"):
+            query_max_pages = max(max_pages, 15)
+        for page in range(1, query_max_pages + 1):
             try:
                 results = client.search_videos(keyword, order=order, page=page, page_size=20)
                 consecutive_risk_errors = 0
@@ -120,13 +133,19 @@ def run_crawl(
                     continue
                 seen_bvids.add(bvid)
                 if prefilter_search_title(title):
-                    candidate_bvids.append(bvid)
+                    if TITLE_STRONG_RELEASE_RE.search(clean_text(title)):
+                        strong_candidates.append(bvid)
+                    else:
+                        normal_candidates.append(bvid)
 
-            time.sleep(random.uniform(0.8, 1.5))
-            if page_all_older:
+            time.sleep(random.uniform(0.7, 1.3))
+            if page_all_older or not results:
                 break
-            if len(candidate_bvids) >= max_details * 2:
+            if not since_ts and (len(strong_candidates) + len(normal_candidates)) >= max_details * 2:
                 break
+
+    # Prioritize titles that explicitly say "整合包发布/首发/公测/开源" first!
+    candidate_bvids = strong_candidates + normal_candidates
 
     # Prioritize brand-new candidates; only refresh a small rolling slice of already-known items
     # so hourly runs stay lightweight (~10-25 API calls instead of 60+ every hour).
