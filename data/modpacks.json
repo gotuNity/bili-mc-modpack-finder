@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:10:57+08:00",
-  "total": 109,
+  "updatedAt": "2026-12-30T04:14:43+00:00",
+  "total": 131,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
-      "searchHits": 1042,
-      "inspected": 200,
-      "accepted": 22,
-      "grayZone": 99,
-      "rejected": 178,
+      "searchHits": 300,
+      "inspected": 60,
+      "accepted": 17,
+      "grayZone": 38,
+      "rejected": 43,
       "circuitTripped": false
     }
   },
@@ -5816,6 +5816,175 @@
       ]
     },
     {
+      "bvid": "BV1929aBUEfZ",
+      "aid": 116492783847329,
+      "title": "【整合包发布】魔女之旅——开启一场永不回头的旅途",
+      "packName": "魔女之旅 开启一场永不回头的旅途",
+      "description": "你是否喜欢四处探索，却因为需要回家而无法远行？ 是否走遍千山，却只看到单调的重复？ 不如，来一场永不回头的魔法之旅吧~ 本整合包以遥远的地平线，阡陌交通，新生魔艺，瓦尔基里（不含机械动力）为基础，添加众多群系、结构与生物，为旅途增添新意。丰富露营式玩法，将基地随身携带。魔改新生魔艺流程，随着旅行逐步变强。添加经济系统，出售菜品赚取货币。难度较为简单，适合休闲游玩。 下载链接： 夸克：https://pan.quark.cn/s/e2160cae99d2 百度网盘： https://pan.baidu.com/s/1LGyhR8nNSZ9zmknMTZFPTA?pwd=8r8e 提取码: 8r8e 企鹅：236766001",
+      "cover": "https://i1.hdslb.com/bfs/archive/0b578e06ab5e0ede11f89bc9c7866c9f7fac9c5c.jpg",
+      "duration": 89,
+      "durationText": "01:29",
+      "pubdate": 1777538991,
+      "tname": "",
+      "author": {
+        "mid": 152890836,
+        "name": "夏祭日渡火平雷的少女",
+        "face": "https://i0.hdslb.com/bfs/face/181504ed567d640f0b931d5db1a6817d1ca1263b.jpg"
+      },
+      "stats": {
+        "view": 745392,
+        "like": 32248,
+        "favorite": 35037,
+        "coin": 7359,
+        "reply": 2304
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "魔法奇幻",
+        "RPG冒险",
+        "养老种田",
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《リテラチュア》",
+        "沙盒游戏",
+        "整合包",
+        "MOD",
+        "我的世界",
+        "Minecraft",
+        "旅途",
+        "魔女之旅"
+      ],
+      "isOriginal": true,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1ckFuz1Egz",
+      "aid": 116001765066053,
+      "title": "剑与王国正式版发布：这才是国王该玩的Minecraft！",
+      "packName": "剑与王国：这才是国王该玩的",
+      "description": "感谢秦亦禾大佬帮忙制作的宣传视频，这部分让我自己折腾的话我得弄的头大 对了，视频商业合作什么的请从右上角联合投稿那边点秦亦禾，他才是视频制作的大佬 总之，经过超~长~时间的更新和开发，这个整合包终于可以宣布正式版本了（实际上宣布1.0已经过了一段时间来测试和修复bug。截至目前最版本是1.4.1） 优化，稳定性，游戏内容之类的都能保证了，欢迎大家游玩 其他说明： ①下载整合包[不需要点赞关注三连然后私聊]，去回复置顶地址直接下载！我私信太多已经懒得看了 ②服务端的制作由花花云提供，你也可以去上面的地址找到服务端的下载。 ③安装整合包的方式是打开你自己的启动器，把你下载的整合包压缩包直接拖入启动器窗口 ④如果提示下载失败或者下载地址连接失败，等一段时间后再次尝试，或者使用梯子，这不是BUG ⑤可直接在整合包内点击多人游戏进入官服游玩",
+      "cover": "https://i0.hdslb.com/bfs/archive/85d332898b0c67a028f83f64c99f4d3787346e48.jpg",
+      "duration": 177,
+      "durationText": "02:57",
+      "pubdate": 1770046614,
+      "tname": "",
+      "author": {
+        "mid": 238125,
+        "name": "二十二度幻月",
+        "face": "https://i0.hdslb.com/bfs/face/f5e58fe1496ab6fc0ebf75e03b0500373c3241e0.jpg"
+      },
+      "stats": {
+        "view": 1087874,
+        "like": 41656,
+        "favorite": 41056,
+        "coin": 16453,
+        "reply": 7032
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "模拟经营",
+        "冒险",
+        "中世纪",
+        "百年战争",
+        "我的世界",
+        "Minecraft",
+        "剑与王国",
+        "城市营造",
+        "MC整合包",
+        "模拟殖民地"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1kE2ZBEEPz",
+      "aid": 115675867645017,
+      "title": "【整合包介绍】它使你扣下的每一次扳机都与众不同 | 子弹呼啸枪战整合包发布",
+      "packName": "它使你扣下的每一次扳机都与众不同   子弹呼啸枪战",
+      "description": "如题，这个整合包对原版Tacz的更改从开枪的那一刻到子弹命中后的几十秒贯穿始终。整合包内含三个原创模组 一个二创GUI包 一个二创地图等等 ============链接渠道============ 视频中整合包下载：https://www.123865.com/s/7lMvvd-ooknH（下载不用花钱登录一下即可，地图和枪包也在此链接内，请使用PCL安装） 文件大小：474MB MC百科在审 Bug反馈：登录656.flna.top或加入QQ群1033096961 原作者地图下载：https://pan.quark.cn/s/eb33b308a573 提取码：JEGL 原作者整合包下载：https://pan.quark.cn/s/3e1a8d2058e7?pwd=SU6Y 提取码：SU6Y ============基本信息============ 整合包全名：Bullet Whizz 子弹呼啸 By喵的击中友军 六五六二改 适配MC版本：Forge1.20.1 整合包原作者：@-喵的击中友军- 整合包许可证：CC-BY NC SA4.0 具体内容详见后文 我包模组基本玩法与原作者的原版包同步更新一致，重点突破了GUI等一些地方，如果认为此包比较大可以尝试原作者的原包 ============注意事项============ · 仅需将地图包中的压缩文件解压后放在游戏目录下的sa",
+      "cover": "https://i2.hdslb.com/bfs/archive/61ce57b01cb810191651050c9fad180af376a32b.jpg",
+      "duration": 180,
+      "durationText": "03:00",
+      "pubdate": 1765073771,
+      "tname": "",
+      "author": {
+        "mid": 516946949,
+        "name": "-六五六-",
+        "face": "https://i2.hdslb.com/bfs/face/881dd9fbe720b1349f31dd61e36081d0dedc8767.jpg"
+      },
+      "stats": {
+        "view": 523251,
+        "like": 41795,
+        "favorite": 42984,
+        "coin": 11482,
+        "reply": 1276
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "联机向",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "MC百科",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "整合包",
+        "沙盒游戏",
+        "FPS",
+        "MOD",
+        "TACZ",
+        "枪战",
+        "像素风",
+        "子弹",
+        "发布"
+      ],
+      "isOriginal": true,
+      "releaseScore": 100,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,MC百科(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Forge(+6)"
+      ]
+    },
+    {
       "bvid": "BV1GxaVzREvK",
       "aid": 115124400561913,
       "title": "「CRAFT OF DUTY&方块行动」1.3.5更新发布-方块行动服务器正式公测！",
@@ -5866,6 +6035,764 @@
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘(+28)",
         "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1VXtqzSECX",
+      "aid": 114986407954080,
+      "title": "【MC整合包发布】乌托邦探险之旅3.5，伴着音乐踏遍未知风景，带上相机定格旅途美好瞬间，闲暇之余经营自己的小农场，在四季流转里寻找缤纷，每个地方都藏着惊喜！",
+      "packName": "【MC整合包发布】乌托邦探险之旅3.5，伴着音乐踏遍未知",
+      "description": "整合包名称：乌托邦探险之旅3.5 游戏版本：1.20.1 fabric 模组数量：465 此次重写了大部分任务线，任务背景动态化重置，美化了游戏GUI,新的logo和新的主界面，新增超多种生物群系和各种物品及生物，优化了游戏性能，所有农作物产出的物品可售卖，自制boss和装备模组，删除了部分冗杂模组，不同模组的食物配方做了兼容，农作物配方做了兼容，树木材料做了兼容等等，修复一些模组的bug以及修复上版本的各种bug。 玩法：【交易/探索/风景/沉浸式/休闲养老/种田/烹饪/视觉/音乐/战斗/旅行/多维度/中世纪】 以下是整合包两种获取方式 ： 1、关注UP后，会自动私信发给你链接，打开和我的对话框就能看到（是机器人自动回复哦~） 2、如果早已经关注了，可以回复我整合包的名字获取。 3、如果失效的话就重新关注一下 （关注后触发的的自动回复一天只能触发一次） 如果喜欢我的整合包，一键三连支持一下UP吧~ 往期更新介绍： 乌托邦探险之旅1：BV1xw411U7gd 乌托邦探险之旅2：BV1QB4y1R7tS 乌托邦探险之旅2.2：BV1Tu4y157K9 乌托邦探险之旅2.3：BV1XC4y1e7EQ 乌托邦探险之旅3.0：BV1DA4m137gu 乌托邦探险之旅3.2：BV1Kf421X7cg 乌托邦探险之旅3.5：hey！朋友，你正看着呢！",
+      "cover": "https://i1.hdslb.com/bfs/archive/d4912f0139e0100cdd2f4595f4959cdb12537bb4.jpg",
+      "duration": 704,
+      "durationText": "11:44",
+      "pubdate": 1754634600,
+      "tname": "",
+      "author": {
+        "mid": 43865538,
+        "name": "Limit小火柴",
+        "face": "https://i0.hdslb.com/bfs/face/0723ff432b5cb4e64e0a72224c4e8af73138126b.jpg"
+      },
+      "stats": {
+        "view": 2830955,
+        "like": 70512,
+        "favorite": 48426,
+        "coin": 53335,
+        "reply": 15473
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Fabric"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "魔改专家"
+      ],
+      "downloadChannels": [],
+      "biliTags": [
+        "发现《想在夏日撞见你》",
+        "乌托邦探险之旅",
+        "沙盒游戏",
+        "单机游戏",
+        "旅行",
+        "我的世界",
+        "光影",
+        "Minecraft",
+        "MC整合包",
+        "游戏鉴赏家"
+      ],
+      "isOriginal": true,
+      "releaseScore": 72,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Fabric(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1RPTxzcELj",
+      "aid": 114629992783721,
+      "title": "【枪械/ysm/拔刀剑/冒险】整合包正式发布：落幕曲",
+      "packName": "正式：落幕曲",
+      "description": "aaaaa终于发布了呢，这个包对新手非常友好呢，整体难度适中，上手简单任务完整 下载链接：https://pan.quark.cn/s/4e69ec77f734 整合包使用JAVA17或者JAVA21即可 QQ频道 ：pd71444201 二群：1022800788 三群：913702943 四群：976108112 五群：731281813 六群：853786300 七群：1026221123八群：1048816036 九群：1054334724 十群：157142744 十一群：775758141 十二群：774397337 十三群：1017853726 十四群：1053214578 十五群：603584457 （满了就加别的群） XyeBBS面板服广告： https://bbs.xyeidc.com/resources/806",
+      "cover": "https://i2.hdslb.com/bfs/archive/7b4f7446b64fbbc9c8de554741297234e9ee3948.jpg",
+      "duration": 349,
+      "durationText": "05:49",
+      "pubdate": 1749115019,
+      "tname": "",
+      "author": {
+        "mid": 357872669,
+        "name": "末影蘸酱",
+        "face": "https://i2.hdslb.com/bfs/face/773477d8a4ec2964adff3dfe70b149590ede90d4.jpg"
+      },
+      "stats": {
+        "view": 2384944,
+        "like": 56317,
+        "favorite": 58059,
+        "coin": 29237,
+        "reply": 12283
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《みちしるべ（路标）》",
+        "枪械",
+        "冒险",
+        "拔刀剑",
+        "整合包",
+        "魔法",
+        "我的世界",
+        "tacz",
+        "ysm",
+        "落幕曲"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1VNLRzYERC",
+      "aid": 114403752155883,
+      "title": "【方块宝可梦整合包】（ZA全mega已更新！）全系统、全图鉴！《去吧，方可梦大师》4.0“双版本”正式发布！也有服务端哦~持续更新方可梦最新内容~",
+      "packName": "去吧，方可梦大师",
+      "description": "是它，是它，就是它！我们的小外挂——极巨化！经过四个月的更新《去吧，方可梦大师》总算集齐了全系统和全图鉴！为了在五一假期前肝出来给大家玩，UP已经十几天没玩游戏了QwQ，每天都肝到凌晨。虽然更新内容罗列起来也就这些，但这其中的工作量真的抽象。回想这个包刚做出来的时候额外方可梦的数据包都很杂，互相之间不兼容，我也是从早兼容到晚，可以很自豪的说当时我整理的集合应该是能找到最快最全的（自封的）。不过现在已经有各种各样的兼容发布了就是了，都是我已经做过的哈哈~这么努力的UP不关注三连走起嘛？QwQ 虽说系统和图鉴集齐了，但后续UP依然会帮各位关注方可梦模组社区，持续更新整合包，顺便自己给一些方可梦加些动作动画之类的（兼容着兼容着，我已经完全学会了如何从头制作一只自创方可梦！）。 此次更新也要感谢各位热心群友的爱发电，比如无铭提供的骑乘兼容、椰子提供的任务优化思路、白喵提供的服务端等。你们是缀棒的~ 整合包算是步入了一个大阶段，故此唠叨一下。希望各位能玩的开心，有bug可以进群反馈，等我五一旅游回来会一一修复~",
+      "cover": "https://i0.hdslb.com/bfs/archive/c284f154cf471b07666b40a356486a43614c736f.jpg",
+      "duration": 246,
+      "durationText": "04:06",
+      "pubdate": 1745663034,
+      "tname": "",
+      "author": {
+        "mid": 12000265,
+        "name": "在职玩家JoStar",
+        "face": "https://i1.hdslb.com/bfs/face/ac8dcdb5c6226b4db5cf75510215859eed392e6a.jpg"
+      },
+      "stats": {
+        "view": 2657597,
+        "like": 178699,
+        "favorite": 141313,
+        "coin": 281464,
+        "reply": 14577
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "联机向",
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "爱发电"
+      ],
+      "biliTags": [
+        "推荐宝藏游戏",
+        "我的世界",
+        "游戏",
+        "宝可梦",
+        "MOD",
+        "整合包",
+        "沙盒游戏",
+        "Cobblemon",
+        "联机",
+        "方块宝可梦"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:爱发电(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1iRL7zYExj",
+      "aid": 114396772701581,
+      "title": "【MC整合包发布：愚者】愚弄、伪装、欺诈，屠龙者终成恶龙。扮演所有的生物，使用它们的能力编织一场完美的欺诈盛宴！",
+      "packName": "【MC整合包发布：愚者】愚弄、伪装、欺诈，屠龙者终成恶龙",
+      "description": "《愚者》是一款高版本冒险向整合包。 整合包版本：1.20.1 整合包主题：伪装和欺诈。 核心玩法：变身、交易、遗物和愚者仪式。 最终目的：发现并完成一场最完美的欺诈演出。 整合包特色： 1.全新的战斗方式：玩家可以变成不同的生物，并获得它们的生物特征和技能进行战斗 2.原创200+遗物饰品 3.自由的流派选择：机械、巨龙、魔法、血肉、烈焰、尸骸、旅者等全新流派 4.原创七大Boss，并为其添加了70+的强力技能 5.原创维度：愚者之径 6.独特的难度系统 7.围绕原创内容的定制主线剧情 8.良好的优化：精选160+模组，进行了渲染参数和性能参数的调优，以保证大部分玩家能流畅的进行游玩。 9.服务端完全适配：你可以和朋友变成不同的BOSS，使用其能力展开1v1战斗！ 《愚者》整合包永久完全免费！ 整合包下载地址（包含客户端和服务端）：https://bbsmc.net/modpack/the-fool",
+      "cover": "https://i0.hdslb.com/bfs/archive/68980f69b8f57c4c080cd3b242c77e56174c4191.jpg",
+      "duration": 483,
+      "durationText": "08:03",
+      "pubdate": 1745556442,
+      "tname": "",
+      "author": {
+        "mid": 3546847670962695,
+        "name": "流霜雾影",
+        "face": "https://i0.hdslb.com/bfs/face/4b83b466c6a71d92dc2c5174e09315d6a4e7bb35.jpg"
+      },
+      "stats": {
+        "view": 2347954,
+        "like": 66418,
+        "favorite": 53639,
+        "coin": 42768,
+        "reply": 8763
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险",
+        "魔改专家",
+        "轻量优化",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《清醒梦》",
+        "推荐宝藏游戏",
+        "我的世界",
+        "剧情",
+        "沙盒游戏",
+        "魔改",
+        "变身",
+        "像素风",
+        "愚者",
+        "MC整合包"
+      ],
+      "isOriginal": true,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1buwqeJErL",
+      "aid": 113852905754572,
+      "title": "最强开源数字人，易主！！（整合包）LatentSync",
+      "packName": "最强数字人，易主 （）LatentSync",
+      "description": "下载地址1：https://pan.quark.cn/s/b2371c176c48 下载地址2： https://www.afx888.xyz/?thread-2446.htm",
+      "cover": "https://i1.hdslb.com/bfs/archive/ad1635a91bb78cd326e579b9c7ab8f42cc9ac7b7.jpg",
+      "duration": 261,
+      "durationText": "04:21",
+      "pubdate": 1737257851,
+      "tname": "",
+      "author": {
+        "mid": 473829637,
+        "name": "小鹿黑科技",
+        "face": "https://i1.hdslb.com/bfs/face/b3dea1122690f104a83afdb99f07507ffadface8.jpg"
+      },
+      "stats": {
+        "view": 889,
+        "like": 13,
+        "favorite": 35,
+        "coin": 4,
+        "reply": 9
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Outta My Head》",
+        "沙盒游戏",
+        "我的世界",
+        "LatentSync",
+        "最强开源数字人",
+        "像素风",
+        "懒人包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV14TrxYbEWC",
+      "aid": 113771116758947,
+      "title": "还在找任务书汉化？自己汉化Minecraft 1.21 FTB整合包任务书的开源AI大模型汉化工具",
+      "packName": "还在找任务书汉化？自己汉化Minecraft 1.21",
+      "description": "我的世界 FTB Quest 任务书汉化工具 适合于All the mods 10 以上的版本，其他没有测试，开源了，可以看着改改",
+      "cover": "https://i1.hdslb.com/bfs/archive/f634ce3a2690ba1292daaa9c2b2cd810aff10836.jpg",
+      "duration": 334,
+      "durationText": "05:34",
+      "pubdate": 1736009761,
+      "tname": "",
+      "author": {
+        "mid": 8089029,
+        "name": "骑狗上学",
+        "face": "https://i0.hdslb.com/bfs/face/ea96cd46f6ce0c83b77131b7b3e3bc67e0336af4.jpg"
+      },
+      "stats": {
+        "view": 4708,
+        "like": 35,
+        "favorite": 21,
+        "coin": 12,
+        "reply": 11
+      },
+      "mcVersions": [
+        "1.21"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "魔改专家",
+        "剧情任务"
+      ],
+      "downloadChannels": [],
+      "biliTags": [
+        "我的世界",
+        "Minecraft",
+        "开源",
+        "Python",
+        "必剪创作"
+      ],
+      "isOriginal": false,
+      "releaseScore": 66,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1Ji421a7sR",
+      "aid": 1456409890,
+      "title": "新旅途！邂逅超多动物与自然的休闲之旅【MC整合包发布】自然之旅1.20.1",
+      "packName": "新旅途 邂逅超多动物与自然的休闲之旅自然之旅1.20.1",
+      "description": "制作方向更像是1.16.5版自然之旅的高版本重置吧 模组数量220+ 关注后，私信回复 自然之旅3，获取下载链接 或者进入交流频道下载 【1.20.1版本的探索自然正在路上，是以自然之旅3为基础的升级版，有更丰富独特的群系，更多结构探索等内容】",
+      "cover": "https://i1.hdslb.com/bfs/archive/0fddf6483076468eb7f7499b32acf26f84cccf2e.jpg",
+      "duration": 213,
+      "durationText": "03:33",
+      "pubdate": 1722607406,
+      "tname": "",
+      "author": {
+        "mid": 583920906,
+        "name": "吴也mc",
+        "face": "https://i0.hdslb.com/bfs/face/95e7542dfb5c06a0b96fe19f55f1cd283ac04ff6.jpg"
+      },
+      "stats": {
+        "view": 1411466,
+        "like": 32548,
+        "favorite": 30092,
+        "coin": 11150,
+        "reply": 5869
+      },
+      "mcVersions": [
+        "1.20.1",
+        "1.16.5"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《蜜桃物语》",
+        "推荐宝藏游戏",
+        "沙盒游戏",
+        "我的世界",
+        "单机游戏",
+        "minecraft",
+        "MC整合包",
+        "自然之旅"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1Kf421X7cg",
+      "aid": 1205383327,
+      "title": "【MC整合包发布】乌托邦探险之旅3.2，在花海里感受宁静，在山峰之巅寻找勇气，在音符间倾听人生。记录游戏每一处风景，这个充满诗意的乌托邦，期待旅者的到来！",
+      "packName": "【MC整合包发布】乌托邦探险之旅3.2，在花海里感受宁静",
+      "description": "整合包名称：乌托邦探险之旅3.1 游戏版本：1.20.1 fabric 模组数量：522 此次完全重写了大部分任务线，美化了任务背景，新增100多种群系和各种物品，优化了游戏性能，不同模组配方做了兼容，部分模组的农作物也做了季节兼容，修复上版本的各种bug。 玩法：【交易/探索/风景/沉浸式/休闲养老/种田/烹饪/视觉/音乐/战斗/旅行/多维度/中世纪】 以下是整合包两种获取方式 ： 1、关注UP后，会自动私信发给你链接，打开和我的对话框就能看到（是机器人自动回复哦~） 2、如果早已经关注了，可以回复我整合包的名字获取。 3、如果失效的话就重新关注一下 （关注后触发的的自动回复一天只能触发一次） 如果喜欢我的整合包，一键三连支持一下UP吧~ 往期更新介绍： 乌托邦探险之旅1：BV1xw411U7gd 乌托邦探险之旅2：BV1QB4y1R7tS 乌托邦探险之旅2.2：BV1Tu4y157K9 乌托邦探险之旅2.3：BV1XC4y1e7EQ 乌托邦探险之旅3.0：BV1DA4m137gu 乌托邦探险之旅3.1：hey！朋友，你正看着呢！",
+      "cover": "https://i0.hdslb.com/bfs/archive/5c5b2de1cc52541a2d9520d5ba14ec6788c353d3.jpg",
+      "duration": 667,
+      "durationText": "11:07",
+      "pubdate": 1717396200,
+      "tname": "",
+      "author": {
+        "mid": 43865538,
+        "name": "Limit小火柴",
+        "face": "https://i0.hdslb.com/bfs/face/0723ff432b5cb4e64e0a72224c4e8af73138126b.jpg"
+      },
+      "stats": {
+        "view": 3701873,
+        "like": 81738,
+        "favorite": 58759,
+        "coin": 49407,
+        "reply": 20169
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Fabric"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "魔改专家"
+      ],
+      "downloadChannels": [],
+      "biliTags": [
+        "发现《夏日漱石》",
+        "推荐宝藏游戏",
+        "沙盒游戏",
+        "我的世界",
+        "光影",
+        "旅行",
+        "单机游戏",
+        "Minecraft",
+        "乌托邦探险之旅",
+        "画质"
+      ],
+      "isOriginal": false,
+      "releaseScore": 72,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Fabric(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1DA4m137gu",
+      "aid": 1100914050,
+      "title": "【大型养老探险整合包发布】乌托邦探险之旅3.0，探索上千种结构，造访丰富的自然群系，欣赏生动的生物动画，在纯音乐的旋律下沉浸式游戏！",
+      "packName": "【大型养老探险整合包发布】乌托邦探险之旅3.0，探索上千",
+      "description": "整合包名称：乌托邦探险之旅3.0 游戏版本：1.20.1 fabric 模组数量：505 此次添加了超多自然生物群系等，每个群系的分布的权重都经过调整，使其完美贴合原版的生物群系。新增的维度等着你去探索，美化了任务线，优化了内存占用和游戏加载速度。 玩法：【交易/探索/风景/沉浸式/休闲养老/种田/烹饪/视觉/音乐/战斗/旅行/多维度/中世纪】 以下是整合包两种获取方式 ： 1、关注UP后，会自动私信发给你链接，打开和我的对话框就能看到（是机器人自动回复哦~） 2、如果早已经关注了，可以回复我整合包的名字获取。 3、如果失效的话就重新关注一下 （关注后触发的的自动回复一天只能触发一次） 如果喜欢我的整合包，一键三连支持一下UP吧~ 往期更新介绍： 乌托邦探险之旅1：BV1xw411U7gd 乌托邦探险之旅2：BV1QB4y1R7tS 乌托邦探险之旅2.2：BV1Tu4y157K9 乌托邦探险之旅2.3：BV1XC4y1e7EQ 乌托邦探险之旅3.0：hey！朋友，你正看着呢！",
+      "cover": "https://i0.hdslb.com/bfs/archive/ee75d4543028a3201c1e1dd6444b95272e2af6f9.jpg",
+      "duration": 602,
+      "durationText": "10:02",
+      "pubdate": 1708405200,
+      "tname": "",
+      "author": {
+        "mid": 43865538,
+        "name": "Limit小火柴",
+        "face": "https://i0.hdslb.com/bfs/face/0723ff432b5cb4e64e0a72224c4e8af73138126b.jpg"
+      },
+      "stats": {
+        "view": 2312090,
+        "like": 122477,
+        "favorite": 86368,
+        "coin": 41921,
+        "reply": 10466
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Fabric"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "魔改专家"
+      ],
+      "downloadChannels": [],
+      "biliTags": [
+        "发现《Sunshine》",
+        "推荐宝藏游戏",
+        "生存",
+        "光影",
+        "单机游戏",
+        "沙盒",
+        "我的世界",
+        "MC",
+        "Minecraft",
+        "乌托邦探险之旅"
+      ],
+      "isOriginal": false,
+      "releaseScore": 72,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Fabric(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1xw411U7gd",
+      "aid": 320726957,
+      "title": "【大型整合包发布】乌托邦探险之旅！探索上百种结构，山脉、海洋、天空，美景绵延不绝！",
+      "packName": "【大型整合包发布】乌托邦探险之旅！探索上百种结构，山脉、",
+      "description": "整合包名称：乌托邦探险之旅 游戏版本：1.20.1 感谢你游玩此整合包，请耐心看完简介。 玩法：【交易/探索/沉浸式/种田/烹饪/视觉/听觉/战斗/旅行】 整合包一共有276个模组。 由于我做视频收尾的时候FTB任务模组才更新1.20.1，但如果此时做完FTB任务会拖更久。 目前大家先用进度吧，如果反响很高的话，会爆更FTB任务的。 以下是整合包两种获取方式 ： 1、关注UP后，会自动私信发给你链接，打开和我的对话框就能看到（是机器人自动回复哦~） 2、如果早已经关注了，可以回复我整合包的名字获取。 3、如果失效的话就重新关注一下 （关注后触发的的自动回复一天只能触发一次） 如果喜欢我的整合包，一键三连支持一下UP吧~ 整合包安装教程：下载好的压缩包不要解压拖入PCL2启动器安装即可。 服务器：高频VPS-面板服租用：https://cloud.tanggaoyun.cn/aff/YWOVILCC 希望下一个整合包你们还能喜欢。 交流下载频道：https://kook.top/NLeXC8 村民小偷数据包制作@友止殷Eugene",
+      "cover": "https://i0.hdslb.com/bfs/archive/7b22d2e30d80de9a4c0bd6d157b210f1b73d5fb7.jpg",
+      "duration": 602,
+      "durationText": "10:02",
+      "pubdate": 1694237400,
+      "tname": "",
+      "author": {
+        "mid": 43865538,
+        "name": "Limit小火柴",
+        "face": "https://i0.hdslb.com/bfs/face/0723ff432b5cb4e64e0a72224c4e8af73138126b.jpg"
+      },
+      "stats": {
+        "view": 952196,
+        "like": 42219,
+        "favorite": 39842,
+        "coin": 23476,
+        "reply": 2472
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "魔改专家",
+        "联机向",
+        "剧情任务"
+      ],
+      "downloadChannels": [],
+      "biliTags": [
+        "发现《Brojk》",
+        "万物皆可游戏",
+        "整合包",
+        "游戏",
+        "单机游戏",
+        "我的世界",
+        "沙盒",
+        "Minecraft",
+        "大型整合包",
+        "我的世界整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 66,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1tN411Y7Zd",
+      "aid": 489120729,
+      "title": "【MC整合包发布】体验悠然人生！以种植等收获来推动经济发展的休闲空岛整合包！",
+      "packName": "体验悠然人生 以种植等收获来推动经济发展的休闲空岛",
+      "description": "上期预告片：BV1oX4y147vW 你的三连就是我更新的最大动力！！！ 这是基于1.16.5forge版本的空岛整合 整合包名称：悠然人生 【主要玩法：种田/钓鱼/养殖/烹饪/机械动力/村庄发展/殖民地建设，以收获换取经济，体验从零发展到逐渐壮大的令人收获满满的过程】 模组数量：130+ 目前有未知原因导致需分配10g才不会出现退出卡保存中 空岛默认创建就是，不需要选 这是基于空岛而整合，所以不推荐手动选默认地形。 关注后回复【悠然人生1空岛】可获取下载链接",
+      "cover": "https://i2.hdslb.com/bfs/archive/8d6b73292a9a6c74c48e423ad082f0d3af366a5c.jpg",
+      "duration": 379,
+      "durationText": "06:19",
+      "pubdate": 1690698254,
+      "tname": "",
+      "author": {
+        "mid": 583920906,
+        "name": "吴也mc",
+        "face": "https://i0.hdslb.com/bfs/face/95e7542dfb5c06a0b96fe19f55f1cd283ac04ff6.jpg"
+      },
+      "stats": {
+        "view": 701377,
+        "like": 24459,
+        "favorite": 13655,
+        "coin": 10762,
+        "reply": 4808
+      },
+      "mcVersions": [
+        "1.16.5"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "科技工业",
+        "空岛生存",
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《浪漫》",
+        "推荐宝藏游戏",
+        "沙盒游戏",
+        "MINECRAFT",
+        "我的世界",
+        "悠然人生",
+        "空岛",
+        "星露谷",
+        "MC整合包",
+        "游戏鉴赏家"
+      ],
+      "isOriginal": false,
+      "releaseScore": 92,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.16.5(+10)",
+        "含加载器:Forge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1sY411d7bd",
+      "aid": 263097733,
+      "title": "【MC整合包发布】灾难降临！你需要击杀怪物，升级枪械技能树，开拓安全区，重建家园！",
+      "packName": "【MC整合包发布】灾难降临！你需要击杀怪物，升级枪械技能",
+      "description": "欢迎体验萌新的第三次整合包制作！ 这次的整合可能有点难度啦，不休闲啦 游戏：Minecraft 整合包名称：灾难降临 【主要玩法：击杀怪物，升级枪械技能树，开拓安全区，重建家园】 游戏版本：1.16.5 关注后回复【灾难降临】可获取下载链接",
+      "cover": "https://i2.hdslb.com/bfs/archive/8e16040c829de98c8288a5452ec25c837f63b111.jpg",
+      "duration": 360,
+      "durationText": "06:00",
+      "pubdate": 1669517043,
+      "tname": "",
+      "author": {
+        "mid": 583920906,
+        "name": "吴也mc",
+        "face": "https://i0.hdslb.com/bfs/face/95e7542dfb5c06a0b96fe19f55f1cd283ac04ff6.jpg"
+      },
+      "stats": {
+        "view": 1707562,
+        "like": 49280,
+        "favorite": 46134,
+        "coin": 18682,
+        "reply": 2768
+      },
+      "mcVersions": [
+        "1.16.5"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "养老种田",
+        "恐怖求生",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《String Tek》",
+        "推荐宝藏游戏",
+        "单机游戏",
+        "沙盒游戏",
+        "我的世界",
+        "MC",
+        "丧尸",
+        "灾难降临",
+        "游戏鉴赏家"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.16.5(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1UY4y1u7qf",
+      "aid": 645041694,
+      "title": "【MC整合包发布】这就是我要的休闲之旅，享受钓鱼，养动物，田园生活，虚拟人生！自然之旅！",
+      "packName": "【MC整合包发布】这就是我要的休闲之旅，享受钓鱼，养动物",
+      "description": "欢迎体验自然之旅，有什么问题可以在频道联系我 我是个新手，也希望能够得到大家的帮助，加入整合包制作我也很欢迎 这是基于原海岛生存所用整合包 第一集：BV1JY411E7Qw 第二集：BV15r4y1b7hC 海岛是利用TerraForged地形设置而成 在这个整合包并不是默认海岛地形，可以自行设置 🖥️下载链接： 关注后自动弹出下载链接或回复整合包名字：自然之旅1 *请勿直接分享下载链接，请分享本视频链接* 自五月更新第二集以后，我就停了整整3个月 没有热度是动力下降的原因，也是视频风格需要改进的提醒 8月中旬我决定先把整合包发出来，也算是完成一个坑先 大多数时候是在进行翻译、任务设置、兼容测试 原以为一个星期左右能搞定，没想到也拖更了几个星期 你喜欢这种类型的整合包吗？ 不妨三连支持一下吧！ 你的三连是我更新的最大动力！ 小目标：三连总数过1万继续更新",
+      "cover": "https://i0.hdslb.com/bfs/archive/2bafc4499e45babd7e98744f1a583997a0aa7c1a.jpg",
+      "duration": 167,
+      "durationText": "02:47",
+      "pubdate": 1661944524,
+      "tname": "",
+      "author": {
+        "mid": 583920906,
+        "name": "吴也mc",
+        "face": "https://i0.hdslb.com/bfs/face/95e7542dfb5c06a0b96fe19f55f1cd283ac04ff6.jpg"
+      },
+      "stats": {
+        "view": 1565268,
+        "like": 87305,
+        "favorite": 52446,
+        "coin": 30919,
+        "reply": 3001
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《夏日漱石》",
+        "推荐宝藏游戏",
+        "MC",
+        "单机游戏",
+        "我的世界",
+        "沙盒",
+        "整合包",
+        "Minecraft",
+        "游戏鉴赏家",
+        "游戏万事屋"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1tU4y1A7km",
+      "aid": 675694807,
+      "title": "【MC】大型生活向中文整合包发布！— [Isekai Life's Fantasy-异界生活幻想 v1.3] — 史诗级的MC生活！",
+      "packName": "【MC】大型生活向中文整合包发布！— [Isekai L",
+      "description": "游戏版本：1.16.5 整合包与服务端下载：https://kaihei.co/XXjj2n 常见问题：https://kaihei.co/ch2XvQ（记得选分类） 问题反馈：https://kaihei.co/bgG0ff（在反馈任何问题前，请阅读常见问题） *你的点赞对我来说非常重要。 2021/10/15 - 整合包已更新v1.3 更新日志：https://kaihei.co/ISVhNq 文件内附带*保姆级更新教程*，手把手教你转移存档。 整合包从制作到历时一个月的服务器游玩测试，现在已经是开包即用的稳定版！ 只要运行环境正确，不会崩端，更不会崩档，大家可以放心的游玩~ 你无须经过我的同意就能在视频与直播中播放此整合包， 你不能宣称这些内容是“自己”制作的。 ———————— 这一两年，国外论坛出现了大量优秀的模组，但国内MC圈处在一个非常尴尬的局面。 由于新玩家入坑困难，热度不足导致许多mod缺少搬运与汉化，缺少汉化又导致新mod难以流行，最终陷入一个恶性循环。 因此，我在保持游戏简洁性为前提，以增强Mc的内容为目标，挑选了许多新模组，为大家呈现出这个全新的，更具色彩的，无与伦比的Mc世界。 制作整合包与汉化模组是无偿工作，这花费了我大量的时间，希望你们能喜欢。 [向MC社区的每位贡献者致敬。] ———————— 视频中出现的模组： Terraforged — www.",
+      "cover": "https://i1.hdslb.com/bfs/archive/c7bba03808052205e0a2f80706d723e4713a9d82.jpg",
+      "duration": 245,
+      "durationText": "04:05",
+      "pubdate": 1632753375,
+      "tname": "",
+      "author": {
+        "mid": 5642589,
+        "name": "我再也肝不动了",
+        "face": "https://i0.hdslb.com/bfs/face/a0a8a091394d8ceb59c563a5fbb82649bc576903.jpg"
+      },
+      "stats": {
+        "view": 4602635,
+        "like": 235569,
+        "favorite": 195869,
+        "coin": 238267,
+        "reply": 13373
+      },
+      "mcVersions": [
+        "1.16.5"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "养老种田",
+        "魔改专家",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "CurseForge"
+      ],
+      "biliTags": [
+        "MINECRAFT",
+        "沙盒",
+        "我的世界",
+        "整合包",
+        "模拟经营",
+        "异界生活幻想",
+        "种菜",
+        "休闲游戏",
+        "模组汉化"
+      ],
+      "isOriginal": false,
+      "releaseScore": 100,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.16.5(+10)",
+        "含加载器:Forge(+6)"
       ]
     }
   ]
