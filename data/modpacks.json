@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:50:30+00:00",
+  "updatedAt": "2026-12-30T01:55:42+00:00",
   "total": 50,
   "meta": {
     "source": "bilibili-wbi-search",
@@ -8,9 +8,9 @@
     "lastRunStats": {
       "searchHits": 148,
       "inspected": 60,
-      "accepted": 2,
-      "grayZone": 39,
-      "rejected": 58,
+      "accepted": 1,
+      "grayZone": 38,
+      "rejected": 59,
       "circuitTripped": false
     }
   },
@@ -141,7 +141,7 @@
         "face": "https://i2.hdslb.com/bfs/face/001a430182836c2c567f0707f32f75b34ee7538f.jpg"
       },
       "stats": {
-        "view": 155,
+        "view": 173,
         "like": 11,
         "favorite": 7,
         "coin": 4,
@@ -159,16 +159,16 @@
         "爱发电"
       ],
       "biliTags": [
+        "我的世界",
+        "整合包",
+        "沙盒游戏",
         "自制",
+        "游戏",
         "猎奇",
         "娱乐",
-        "整合包",
-        "我的世界",
         "AI",
-        "游戏",
-        "沙盒游戏",
-        "像素风",
-        "奶龙"
+        "奶龙",
+        "像素风"
       ],
       "isOriginal": false,
       "releaseScore": 70,
