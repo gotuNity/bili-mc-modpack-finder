@@ -242,9 +242,15 @@ def evaluate_video(
         return FilterDecision("rejected", 0, ["未命中整合包主题"])
     if NON_MC_GAME_RE.search(c_title) and not re.search(r"(我的世界|minecraft)", c_title, re.IGNORECASE):
         return FilterDecision("rejected", 0, ["标题指向非 MC 游戏"])
-    # Reject single-mod / shader / resourcepack videos whose title doesn't mention modpack
-    if not MODPACK_TOPIC_RE.search(c_title) and re.search(r"(模组|光影|材质包|资源包|数据包|地图)", c_title, re.IGNORECASE):
-        return FilterDecision("rejected", 15, ["标题指向单个模组/光影/资源包而非整合包"])
+    # Reject single-mod / shader / resourcepack / standalone tool videos whose title doesn't mention modpack
+    if not MODPACK_TOPIC_RE.search(c_title) and re.search(
+        r"(模组|光影|材质包|资源包|数据包|地图|编辑器|联机工具|不用开服务器)",
+        c_title,
+        re.IGNORECASE,
+    ):
+        return FilterDecision("rejected", 15, ["标题指向单个模组/光影/工具而非整合包"])
+    if re.search(r"(整合包体验|AI\s*Agent|Skill)", c_title, re.IGNORECASE):
+        return FilterDecision("rejected", 15, ["标题指向整合包体验或外围开发工具"])
 
     # 2. Strong negative checks on title
     has_strong_title_release = bool(TITLE_STRONG_RELEASE_RE.search(c_title))

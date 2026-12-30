@@ -24,13 +24,19 @@ from wbi import BilibiliClient, BilibiliRiskControlError  # noqa: E402
 # Release-focused search queries (paired with order)
 SEARCH_QUERIES: list[tuple[str, str]] = [
     ("我的世界 整合包 发布", "pubdate"),
+    ("MC 整合包 发布", "pubdate"),
     ("我的世界 整合包 发布", "totalrank"),
     ("MC 自制整合包 发布", "pubdate"),
     ("我的世界 原创整合包 发布", "pubdate"),
-    ("我的世界 整合包 公测 开源", "pubdate"),
+    ("我的世界 整合包 正式版", "pubdate"),
+    ("我的世界 整合包 公测", "pubdate"),
+    ("我的世界 整合包 开源", "pubdate"),
+    ("我的世界 整合包 下载", "pubdate"),
+    ("我的世界 整合包 更新", "pubdate"),
     ("我的世界 1.20.1 整合包 发布", "pubdate"),
     ("我的世界 1.21 整合包 发布", "pubdate"),
     ("我的世界 魔改整合包 发布", "pubdate"),
+    ("我的世界 整合包 汉化 发布", "pubdate"),
 ]
 
 
@@ -44,12 +50,22 @@ def load_existing(path: Path) -> list[dict[str, Any]]:
         return []
 
 
+def parse_since_ts(since_str: str | None) -> int | None:
+    if not since_str:
+        return None
+    dt = datetime.strptime(since_str.strip(), "%Y-%m-%d").replace(
+        tzinfo=timezone(timedelta(hours=8))
+    )
+    return int(dt.timestamp())
+
+
 def run_crawl(
     *,
     max_pages: int = 2,
     max_details: int = 60,
     refresh_existing: int = 8,
-    max_items: int = 240,
+    max_items: int = 500,
+    since_ts: int | None = None,
     output_path: Path = ROOT_DIR / "data" / "modpacks.json",
     snapshot_path: Path = ROOT_DIR / "public" / "data" / "modpacks.json",
     merge_existing: bool = True,
@@ -92,9 +108,14 @@ def run_crawl(
                 continue
 
             total_search_hits += len(results)
+            page_all_older = bool(since_ts and order == "pubdate" and results)
             for item in results:
                 bvid = str(item.get("bvid") or "").strip()
                 title = str(item.get("title") or "")
+                pubdate = int(item.get("pubdate") or 0)
+                if since_ts and pubdate and pubdate < since_ts:
+                    continue
+                page_all_older = False
                 if not bvid or bvid in seen_bvids:
                     continue
                 seen_bvids.add(bvid)
@@ -102,6 +123,8 @@ def run_crawl(
                     candidate_bvids.append(bvid)
 
             time.sleep(random.uniform(0.8, 1.5))
+            if page_all_older:
+                break
             if len(candidate_bvids) >= max_details * 2:
                 break
 
@@ -235,7 +258,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Fetch Bilibili Minecraft modpack release videos.")
     parser.add_argument("--max-pages", type=int, default=2, help="Max search pages per query")
     parser.add_argument("--limit", type=int, default=80, help="Max video detail requests per run")
-    parser.add_argument("--max-items", type=int, default=240, help="Max items kept in modpacks.json")
+    parser.add_argument("--max-items", type=int, default=500, help="Max items kept in modpacks.json")
+    parser.add_argument("--since", type=str, default=None, help="Only crawl videos published on/after YYYY-MM-DD (UTC+8)")
     parser.add_argument("--no-merge", action="store_true", help="Do not merge with previous modpacks.json")
     args = parser.parse_args()
 
@@ -243,6 +267,7 @@ def main() -> None:
         max_pages=args.max_pages,
         max_details=args.limit,
         max_items=args.max_items,
+        since_ts=parse_since_ts(args.since),
         merge_existing=not args.no_merge,
     )
 
