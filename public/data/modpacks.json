@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:14:43+00:00",
-  "total": 131,
+  "updatedAt": "2026-12-30T04:21:32+00:00",
+  "total": 141,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 17,
-      "grayZone": 38,
-      "rejected": 43,
+      "accepted": 10,
+      "grayZone": 45,
+      "rejected": 50,
       "circuitTripped": false
     }
   },
@@ -5187,6 +5187,58 @@
       ]
     },
     {
+      "bvid": "BV1sbWb6JEhq",
+      "aid": 117587463705875,
+      "title": "[VM汉化组][重投]可以在各种世界玩的科技包！科技城3汉化发布&安装教程",
+      "packName": "可以在各种世界玩的科技包 科技城3汉化&安装教程",
+      "description": "整合包在各种世界类型下都有适配，各位游玩的时候可以根据自己喜好选择。 整合包版本：1.21.1 NeoForge 整合包链接：https://www.curseforge.com/minecraft/modpacks/techopolis-3 汉化下载：https://vmct.top/modpacks/techopolis3 I18n模组下载：https://www.curseforge.com/minecraft/mc-mods/i18nupdatemod 各位有想让我们汉化的内容可以在评论留言哦",
+      "cover": "https://i2.hdslb.com/bfs/archive/c6045ee28661b577fb056561d711350ddfabdcb2.jpg",
+      "duration": 106,
+      "durationText": "01:46",
+      "pubdate": 1794268800,
+      "tname": "",
+      "author": {
+        "mid": 3546956559288550,
+        "name": "VM汉化组",
+        "face": "https://i1.hdslb.com/bfs/face/87922c5ae887d58a96a4cbed573b30f52ffecdd2.jpg"
+      },
+      "stats": {
+        "view": 5639,
+        "like": 164,
+        "favorite": 142,
+        "coin": 24,
+        "reply": 9
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "科技工业"
+      ],
+      "downloadChannels": [
+        "CurseForge"
+      ],
+      "biliTags": [
+        "整合包",
+        "我的世界",
+        "Minecraft",
+        "科技城3",
+        "techopolis 3",
+        "VM汉化组"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
       "bvid": "BV1DzWn6zE6W",
       "aid": 117581792937530,
       "title": "让你在“我的世界”里玩“守望先锋”！【免费开源整合包】",
@@ -5284,6 +5336,55 @@
         "含具体获取平台:百度网盘(+28)",
         "含MC版本:1.21.1(+10)",
         "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV18ZxX6eE6E",
+      "aid": 117558187400095,
+      "title": "【方可梦整合包】不可思议的迷宫《隙之探险队》汉化发布",
+      "packName": "隙之探险队",
+      "description": "https://www.youtube.com/watch?v=nHlZPJD_48A&t=5s https://www.youtube.com/watch?v=nHlZPJD_48A&t=5s 夸克网盘：https://pan.quark.cn/s/7ae85711cd5b?pwd=NibB 提取码：NibB 百度网盘： https://pan.baidu.com/s/1NT_2qs3TsVorXDaLU5ypPg?pwd=nqtg 提取码: nqtg",
+      "cover": "https://i0.hdslb.com/bfs/archive/ef000983a418e3a6ab5b21abaee29d553cf6976e.jpg",
+      "duration": 327,
+      "durationText": "05:27",
+      "pubdate": 1793795768,
+      "tname": "",
+      "author": {
+        "mid": 3707054256556771,
+        "name": "账号已注销",
+        "face": "https://i0.hdslb.com/bfs/face/member/noface.jpg"
+      },
+      "stats": {
+        "view": 6324,
+        "like": 265,
+        "favorite": 350,
+        "coin": 29,
+        "reply": 25
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "MOD",
+        "宝可梦",
+        "我的世界",
+        "整合包",
+        "不可思议的迷宫",
+        "PMD"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)"
       ]
     },
     {
@@ -5599,6 +5700,59 @@
       ]
     },
     {
+      "bvid": "BV1bAHb6JEWR",
+      "aid": 117389005952280,
+      "title": "巧克力版整合包汉化发布！16颗眼睛+机械动力+凋灵风暴终局！保姆级安装教程+汉化补丁！手把手教你从零开荒到破碎维度！MC汉化大集合表格！",
+      "packName": "巧克力版整合包汉化发布！16颗眼睛+机械动力+凋灵风暴终",
+      "description": "三连+关注不要再白嫖啦！ - 整合包下载地址：https://www.curseforge.com/minecraft/modpacks/mc-chocolate-edition - 汉化表格链接：可能会更新链接所以要在**UP主主页动态置顶**拿表格链接噢 任何整合包都一样，如果在表格中没有搜到，可以往下填入需要汉化的整合包！！ - 本汉化补丁使用以下工具制作： https://www.bilibili.com/read/cv27842040 萌新开多人服务器推荐:https://www.bilibili.com/opus/882821284947296272",
+      "cover": "https://i2.hdslb.com/bfs/archive/3b6966b3f9e6c046401744ca6ec71dc1f4b88718.jpg",
+      "duration": 233,
+      "durationText": "03:53",
+      "pubdate": 1791217776,
+      "tname": "",
+      "author": {
+        "mid": 383989569,
+        "name": "柠娜",
+        "face": "https://i0.hdslb.com/bfs/face/af3b3e575454c86b20c5db180a6f57c3e5ecf504.jpg"
+      },
+      "stats": {
+        "view": 10971,
+        "like": 263,
+        "favorite": 50,
+        "coin": 86,
+        "reply": 13
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《给我一首歌的时间》",
+        "我的世界",
+        "模组",
+        "生存游戏",
+        "整合包",
+        "教程",
+        "汉化补丁",
+        "正版",
+        "手把手",
+        "柠娜"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
       "bvid": "BV1i3ar6ZEv4",
       "aid": 117365350074033,
       "title": "【MC整合包发布】：「幻梦境」在这如梦幻泡影的世界中追寻一切的尽头吧",
@@ -5760,6 +5914,168 @@
       ]
     },
     {
+      "bvid": "BV15ehR64EJE",
+      "aid": 117336728148035,
+      "title": "[VM汉化组][重投]航空学主题的大型整合包！FTB Skies 2 Aero宣传片&汉化发布",
+      "packName": "[VM汉化组][重投]航空学主题的大型整合包！FTB S",
+      "description": "本账号为VM汉化组全新官方账号，原账号已停更，本视频为历史作品补档重投。 详细迁移说明、汉化业务情况及新交流群通知，请查看个人主页【置顶动态】。 片头剪辑：@TexTrue 片头配音：@盐味药 整合包版本：1.21.1 NeoForge 整合包下载地址：https://www.curseforge.com/minecraft/modpacks/ftb-skies-2-aero 汉化包下载地址：https://vmct.top/modpacks/skies2-aero i18n模组下载地址：https://www.mcmod.cn/class/1188.html",
+      "cover": "https://i1.hdslb.com/bfs/archive/044fb44601b53799a0cdff968b0ae9403779a4d3.jpg",
+      "duration": 161,
+      "durationText": "02:41",
+      "pubdate": 1790416465,
+      "tname": "",
+      "author": {
+        "mid": 3546956559288550,
+        "name": "VM汉化组",
+        "face": "https://i1.hdslb.com/bfs/face/87922c5ae887d58a96a4cbed573b30f52ffecdd2.jpg"
+      },
+      "stats": {
+        "view": 6989,
+        "like": 200,
+        "favorite": 155,
+        "coin": 37,
+        "reply": 14
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "科技工业",
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "MC百科",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "整合包",
+        "我的世界",
+        "Minecraft",
+        "机械动力",
+        "Skies Aero",
+        "航空学",
+        "VM汉化组"
+      ],
+      "isOriginal": false,
+      "releaseScore": 100,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge,MC百科(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1EThy6NEs2",
+      "aid": 117330973562342,
+      "title": "[VM汉化组][重投] 耗时两年制作的RPG整合包！破晓之界2.0版本宣传片&汉化发布",
+      "packName": "耗时两年制作的RPG 破晓之界2.0版本宣传片&汉化",
+      "description": "本账号为VM汉化组全新官方账号，原账号已停更，本视频为历史作品补档重投。 详细迁移说明、汉化业务情况及新交流群通知，请查看个人主页【置顶动态】。 片头剪辑：@TexTrue 片头配音：@盐味药 视频翻译：@X209_ 原视频地址：https://www.youtube.com/watch?v=kLeTRSq_mTk 整合包地址：https://www.curseforge.com/minecraft/modpacks/dawn-craft 汉化下载：https://vmct.top/modpacks/dawn Github：https://github.com/VM-Chinese-translate-group/dawncraft-Chinese-patch-Pack 整合包作者赞助渠道：https://www.patreon.com/bstylia14 汉化征集页面：https://vmct.top/translation-feedback 2.0汉化贡献者（排名不分前后） KamiKaguya，冰琳，醉冰茶，X209，Cat_maybe，Future233，Wulian233，Litchi，fgt1t5y，Tu0Ma，PigeonFish，yinzi，cat 特别鸣谢 KamiKaguya（帮助我们进行汉化更新，提前提醒我们），醉冰茶（帮助我们测试汉化并解决硬编码）",
+      "cover": "https://i1.hdslb.com/bfs/archive/1c6edd44480d4547203c48a27cd0798f865781be.jpg",
+      "duration": 169,
+      "durationText": "02:49",
+      "pubdate": 1790328832,
+      "tname": "",
+      "author": {
+        "mid": 3546956559288550,
+        "name": "VM汉化组",
+        "face": "https://i1.hdslb.com/bfs/face/87922c5ae887d58a96a4cbed573b30f52ffecdd2.jpg"
+      },
+      "stats": {
+        "view": 25841,
+        "like": 536,
+        "favorite": 678,
+        "coin": 78,
+        "reply": 35
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "GitHub/Gitee",
+        "交流群获取"
+      ],
+      "biliTags": [
+        "整合包",
+        "RPG",
+        "沙盒游戏",
+        "我的世界",
+        "Minecraft",
+        "黎明世界",
+        "Dawncraft",
+        "VM汉化组"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge,GitHub/Gitee(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1N48F6DEwW",
+      "aid": 117126392386716,
+      "title": "内容超多的RPG整合包更新了！卓越 II 4.0版本更新汉化发布&官方汉化安装教程",
+      "packName": "内容超多的RPG整合包更新了！卓越 II 4.0版本更新",
+      "description": "[PCL启动器注意] 下载后，一定要在启动器内将版本名中的 ™ 符号删除，否则无法启动游戏！ 整合包版本：1.20.1 Fabric 汉化地址：https://vmct-cn.top/modpacks/prominence2 整合包原地址：https://www.curseforge.com/minecraft/modpacks/prominence-2-rpg I18n模组下载：https://www.curseforge.com/minecraft/mc-mods/i18nupdatemod Vault Patcher模组下载（必下）：https://www.curseforge.com/minecraft/mc-mods/vault-patcher 汉化组问题反馈群：https://vmct-cn.top/community 视频录制：@cat酱_ 视频剪辑：@TexTrue 整合包目前仍在4.0早期版本，游戏体验可能较差。 [宣传] VM汉化组招新了！急缺视频剪辑和译者！汉化组群：662316426 同时也欢迎玩家们在官网的汉化征集页面中积极提交内容！点赞数多的内容我们汉化组会优先考虑汉化。 汉化征集页面：https://vmct-cn.top/translation-feedback",
+      "cover": "https://i0.hdslb.com/bfs/archive/3bd5e012833833ae15be94abe5509a413dbde4bd.jpg",
+      "duration": 275,
+      "durationText": "04:35",
+      "pubdate": 1787209200,
+      "tname": "",
+      "author": {
+        "mid": 2085089798,
+        "name": "曲逸完全没有睡",
+        "face": "https://i2.hdslb.com/bfs/face/2e7929b6fe9fe8b558a0e944d9651885657524a1.jpg"
+      },
+      "stats": {
+        "view": 15705,
+        "like": 267,
+        "favorite": 195,
+        "coin": 96,
+        "reply": 131
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Fabric"
+      ],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "交流群获取"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "我的世界",
+        "RPG",
+        "整合包",
+        "Prominence",
+        "卓越2",
+        "安装教程"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Fabric(+6)"
+      ]
+    },
+    {
       "bvid": "BV1c4gK6LEH4",
       "aid": 117094213490019,
       "title": "【MC整合包发布】筑梦·远行_bata测试1.0-原版增强休闲冒险整合包，少量魔改，寻找最初游玩我的世界的那份初心与激情",
@@ -5813,6 +6129,210 @@
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘,蓝奏云(+28)",
         "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1tEgY6vET9",
+      "aid": 116974155729885,
+      "title": "我的世界侏罗纪整合包发布 版本为1.21.1 侏罗纪模组已进行汉化",
+      "packName": "侏罗纪 版本为1.21.1 侏罗纪模组已进行汉化",
+      "description": "此整合包是突发奇想发的 侏罗纪mod的汉化是使用ai进行的不是本人汉化 没有那么多技术 ----------------------------------------------------------------- 三连关注后获取下载地址 有任何问题可以私聊 群：1090334122 链接挂了可以加群下载",
+      "cover": "https://i1.hdslb.com/bfs/archive/54a21ce65aa3c029bdbd11e826a2cc73e46a1be9.jpg",
+      "duration": 117,
+      "durationText": "01:57",
+      "pubdate": 1784884207,
+      "tname": "",
+      "author": {
+        "mid": 3546810448612122,
+        "name": "最爱仪仪",
+        "face": "https://i0.hdslb.com/bfs/face/e4f2b3b766cb183e5b1702f1810919850ad2ee7e.jpg"
+      },
+      "stats": {
+        "view": 31261,
+        "like": 802,
+        "favorite": 770,
+        "coin": 876,
+        "reply": 144
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "侏罗纪",
+        "我的世界侏罗纪模组",
+        "我的世界侏罗纪"
+      ],
+      "isOriginal": false,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1XhTs6CE5k",
+      "aid": 116854836240106,
+      "title": "重生之我是暗影君主？我独自升级好玩的冒险整合包汉化发布！mc汉化大集合表格！保姆级汉化补丁安装教程！手把手教你安装汉化",
+      "packName": "重生之我是暗影君主？我独自升级好玩的冒险整合包汉化发布！",
+      "description": "三连+关注不要再白嫖啦！ - 整合包下载地址：https://www.curseforge.com/minecraft/modpacks/solo-leveling-reawakening - 汉化表格链接：可能会更新链接所以要在**UP主主页动态置顶**拿表格链接噢 任何整合包都一样，如果在表格中没有搜到，可以往下填入需要汉化的整合包！！ - 本汉化补丁使用以下工具制作： https://www.bilibili.com/read/cv27842040 萌新开多人服务器推荐:https://www.bilibili.com/opus/882821284947296272",
+      "cover": "https://i1.hdslb.com/bfs/archive/a9efe645cacf81e5c71524158930bb0bf6c78eda.jpg",
+      "duration": 233,
+      "durationText": "03:53",
+      "pubdate": 1783072800,
+      "tname": "",
+      "author": {
+        "mid": 383989569,
+        "name": "柠娜",
+        "face": "https://i0.hdslb.com/bfs/face/af3b3e575454c86b20c5db180a6f57c3e5ecf504.jpg"
+      },
+      "stats": {
+        "view": 19814,
+        "like": 482,
+        "favorite": 259,
+        "coin": 203,
+        "reply": 30
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "我的世界",
+        "MOD",
+        "教程",
+        "补丁",
+        "安装教程",
+        "像素风",
+        "教程攻略",
+        "保姆级"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1GUji6PECk",
+      "aid": 116775328945814,
+      "title": "超硬核生存整合包！rlcraft-dregora 汉化发布！附下保姆级安装教程载安装汉化到游玩的全套教程汉化补丁！我的世界汉化大集合表格！",
+      "packName": "超硬核生存整合包！rlcraft-dregora 汉化发",
+      "description": "三连+关注不要再白嫖啦！ - 整合包下载地址：https://www.curseforge.com/minecraft/modpacks/rlcraft-dregora - 汉化表格链接：可能会更新链接所以要在**UP主主页动态置顶**拿表格链接噢 任何整合包都一样，如果在表格中没有搜到，可以往下填入需要汉化的整合包！！ - 本汉化补丁使用以下工具制作： https://www.bilibili.com/read/cv27842040 萌新开多人服务器推荐:https://www.bilibili.com/opus/882821284947296272",
+      "cover": "https://i1.hdslb.com/bfs/archive/c1dc5ef847664359108e257d2d67e1f90f36aa03.jpg",
+      "duration": 233,
+      "durationText": "03:53",
+      "pubdate": 1781850285,
+      "tname": "",
+      "author": {
+        "mid": 383989569,
+        "name": "柠娜",
+        "face": "https://i0.hdslb.com/bfs/face/af3b3e575454c86b20c5db180a6f57c3e5ecf504.jpg"
+      },
+      "stats": {
+        "view": 25847,
+        "like": 574,
+        "favorite": 287,
+        "coin": 328,
+        "reply": 42
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "恐怖求生",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界",
+        "MOD",
+        "沙盒游戏",
+        "像素风",
+        "汉化补丁",
+        "补丁",
+        "教程攻略",
+        "保姆级"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1DY7C6nEae",
+      "aid": 116696660580080,
+      "title": "这是我的世界2.0??？更好的MC4 Better MC 4汉化发布！附下保姆级安装教程载安装汉化到游玩的全套教程汉化补丁！我的世界汉化大集合表格！",
+      "packName": "这是我的世界2.0??？更好的MC4 Better MC",
+      "description": "三连+关注不要再白嫖啦！ - 整合包介绍:评论置顶！ - 整合包下载地址：https://www.curseforge.com/minecraft/modpacks/better-mc-forge-bmc4 - 汉化表格链接：可能会更新链接所以要在**UP主主页动态置顶**拿表格链接噢 任何整合包都一样，如果在表格中没有搜到，可以往下填入需要汉化的整合包！！ - 本汉化补丁使用以下工具制作： https://www.bilibili.com/read/cv27842040 萌新开多人服务器推荐:https://www.bilibili.com/opus/882821284947296272",
+      "cover": "https://i0.hdslb.com/bfs/archive/f3b989ea4e3cd9064a79304d6b63bf97652bd2cb.jpg",
+      "duration": 227,
+      "durationText": "03:47",
+      "pubdate": 1780653600,
+      "tname": "",
+      "author": {
+        "mid": 383989569,
+        "name": "柠娜",
+        "face": "https://i0.hdslb.com/bfs/face/af3b3e575454c86b20c5db180a6f57c3e5ecf504.jpg"
+      },
+      "stats": {
+        "view": 113617,
+        "like": 2548,
+        "favorite": 2097,
+        "coin": 2103,
+        "reply": 226
+      },
+      "mcVersions": [],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "联机向"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "MOD",
+        "我的世界",
+        "整合包",
+        "补丁",
+        "安装教程",
+        "汉化教程",
+        "汉化补丁",
+        "教程攻略",
+        "手把手",
+        "保姆级教程"
+      ],
+      "isOriginal": false,
+      "releaseScore": 90,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)",
+        "含加载器:Forge(+6)"
       ]
     },
     {
