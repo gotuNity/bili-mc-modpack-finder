@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:26:29+08:00",
-  "total": 87,
+  "updatedAt": "2026-12-30T04:00:36+00:00",
+  "total": 92,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
-      "searchHits": 782,
-      "inspected": 220,
-      "accepted": 42,
-      "grayZone": 72,
-      "rejected": 178,
+      "searchHits": 280,
+      "inspected": 60,
+      "accepted": 5,
+      "grayZone": 33,
+      "rejected": 55,
       "circuitTripped": false
     }
   },
@@ -3769,6 +3769,67 @@
       ]
     },
     {
+      "bvid": "BV1Xr17zTEjZ",
+      "aid": 117682590452711,
+      "title": "星门归途 现已推出正式版【我的世界整合包】",
+      "packName": "星门归途 现已推出",
+      "description": "下载地址： https://www.curseforge.com/minecraft/modpacks/wormgate-homeward https://pan.quark.cn/s/5005da6cf00f（客户端） https://pan.quark.cn/s/b4bba033c974（服务端） 交流群：959255745 你睁开眼，记忆里只剩一段中断的星际航行。环顾四周，结论只有一个：这里全是氢。液态氢海洋翻涌到视野尽头，基地像一座孤岛悬浮其上。 氢海之上没有退路。在把归家之门立起来之前，先学会享受这片翻涌的海洋。 ■ 版本/类型：Minecraft 1.21.1 多模组科技向魔改整合包 ■ 核心目标：在氢海覆盖的异星从零起步，用工业与科技亲手建造归途之门 ■ 模组内容：200+模组。主线由铁砧工艺、AE2、奥瑞科技、通用机械等科技大型模组撑起；自然灵气、新生魔艺、星辉魔法、神秘农艺等作为支线风景，想深入就深入，浅尝辄止也不影响回家。配方与机制经过深度魔改，模组联动环环相扣。 ■ 任务引导：FTB Quests 编写，清晰简洁，附实用提示，帮你快速上手，同时保留自由探索空间。 ■ 游玩方式：支持单人/多人。可以独自把产线一层层点亮，也可以拉上朋友分工协作、共同建造、分线发展。 ■ 额外 DLC：创造猪咪。给已经把自动化玩到极致的人准备的后期奖励，不影响主线，但会让后期工厂进",
+      "cover": "https://i1.hdslb.com/bfs/archive/eee2c4286ea5bb7474299f442b2c4387f2bad2ea.jpg",
+      "duration": 95,
+      "durationText": "01:35",
+      "pubdate": 1795694074,
+      "tname": "",
+      "author": {
+        "mid": 397715744,
+        "name": "枫桦灰桥",
+        "face": "https://i2.hdslb.com/bfs/face/cf1ae9106abf1a12a9e11ccebe11c79b97b32bfe.jpg"
+      },
+      "stats": {
+        "view": 14827,
+        "like": 526,
+        "favorite": 730,
+        "coin": 65,
+        "reply": 81
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "科技工业",
+        "魔法奇幻",
+        "RPG冒险",
+        "空岛生存",
+        "养老种田"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "CurseForge",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《永恒呼吸》",
+        "沙盒游戏",
+        "整合包",
+        "生存",
+        "我的世界",
+        "原创",
+        "MOD",
+        "模组",
+        "铁砧工艺",
+        "星门归途"
+      ],
+      "isOriginal": false,
+      "releaseScore": 78,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘,CurseForge(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
       "bvid": "BV1NCyZzNEyX",
       "aid": 117671215503126,
       "title": "2026年小翔的修仙世界最强魔改整合包修仙启示录0.6正式版发布 整合包在简介",
@@ -3806,6 +3867,54 @@
         "小翔的修仙世界"
       ],
       "isOriginal": true,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
+      ]
+    },
+    {
+      "bvid": "BV1bDypzkEFX",
+      "aid": 117648281044672,
+      "title": "【Minecraft】【非官方高版本重制】神秘时代 4：承续版——正式版发布、长期维护计划与整合包企划",
+      "packName": "神秘时代 4：承续版 、长期维护计划与企划",
+      "description": "神秘时代 4：承续版信息与交流群：1125142992 官方网站：tc4c.zer0m1nd.me（持续维护中） BGM： Excalibur ~Revived resolution~ - Project Grimoire Lia=Fail - Team Grimoire",
+      "cover": "https://i1.hdslb.com/bfs/archive/0248cb0ec3f8dd358dc933f1bbcd02390dccfa0e.jpg",
+      "duration": 261,
+      "durationText": "04:21",
+      "pubdate": 1795170555,
+      "tname": "",
+      "author": {
+        "mid": 38914311,
+        "name": "zer0M1nd-零心-",
+        "face": "https://i0.hdslb.com/bfs/face/5baa5369c8164825aa1f26837205d1cfcc20c196.jpg"
+      },
+      "stats": {
+        "view": 6493,
+        "like": 225,
+        "favorite": 203,
+        "coin": 141,
+        "reply": 67
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "神秘时代",
+        "神秘时代4",
+        "MOD",
+        "我的世界",
+        "演示",
+        "Minecraft",
+        "TC4",
+        "Thaumcraft"
+      ],
+      "isOriginal": false,
       "releaseScore": 62,
       "releaseReasons": [
         "标题强发布意图(+42)",
@@ -3982,6 +4091,55 @@
         "简介含发布/更新说明(+14)",
         "含MC版本:1.20.1(+10)",
         "含加载器:Forge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1DzWn6zE6W",
+      "aid": 117581792937530,
+      "title": "让你在“我的世界”里玩“守望先锋”！【免费开源整合包】",
+      "packName": "让你在“”里玩“守望先锋”",
+      "description": "github开源地址：https://github.com/RPQ123/overwatch-x-minecraft 持续补全剩余内容中，欢迎反馈~ 由于某些原因，暂停更新。",
+      "cover": "https://i2.hdslb.com/bfs/archive/6fdf4db0036210207ec1a445f7cde0882f637c2d.jpg",
+      "duration": 635,
+      "durationText": "10:35",
+      "pubdate": 1794156280,
+      "tname": "",
+      "author": {
+        "mid": 13152709,
+        "name": "莫师傅Merciful",
+        "face": "https://i1.hdslb.com/bfs/face/524a7b2ddb29f0b40bd1c968d286401770375c55.jpg"
+      },
+      "stats": {
+        "view": 15250,
+        "like": 344,
+        "favorite": 331,
+        "coin": 71,
+        "reply": 67
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "GitHub/Gitee"
+      ],
+      "biliTags": [
+        "守望先锋",
+        "FPS",
+        "娱乐",
+        "第一视角",
+        "我的世界",
+        "游戏实况",
+        "minecraft",
+        "overwatch",
+        "守望先锋英雄召集",
+        "开源"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:GitHub/Gitee(+28)",
+        "简介含发布/更新说明(+14)"
       ]
     },
     {
@@ -4185,6 +4343,51 @@
         "含具体获取平台:夸克网盘(+28)",
         "简介含发布/更新说明(+14)",
         "含MC版本:1.21(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1n5JU6dE9e",
+      "aid": 117446300140658,
+      "title": "这才叫全能Minecraft启动器！Axolotl Launcher把「模组+整合包+光影+资源包+实例管理」全塞进一个开源APP",
+      "packName": "这才叫全能Minecraft启动器！Axolotl La",
+      "description": "Axolotl Launcher：https://pan.quark.cn/s/1df806867637",
+      "cover": "https://i2.hdslb.com/bfs/archive/278f350da059b40401f2050e856eebcf00df9795.jpg",
+      "duration": 64,
+      "durationText": "01:04",
+      "pubdate": 1792088476,
+      "tname": "",
+      "author": {
+        "mid": 1340956639,
+        "name": "哆啦A梦宝藏库",
+        "face": "https://i1.hdslb.com/bfs/face/8aa2ae49bc147491cb76feda959b2a708072e3c9.jpg"
+      },
+      "stats": {
+        "view": 2639,
+        "like": 62,
+        "favorite": 57,
+        "coin": 2,
+        "reply": 6
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "我的世界",
+        "MOD",
+        "沙盒游戏",
+        "演示",
+        "教程攻略",
+        "启动器",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
       ]
     },
     {
@@ -4517,6 +4720,59 @@
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘,蓝奏云(+28)",
         "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1GxaVzREvK",
+      "aid": 115124400561913,
+      "title": "「CRAFT OF DUTY&方块行动」1.3.5更新发布-方块行动服务器正式公测！",
+      "packName": "「CRAFT OF DUTY&方块行动」1.3.5更新发",
+      "description": "整合包下载链接：https://pan.quark.cn/s/aeff04e35dba 提取码：XE5L 三角洲刀包：@Wemql倾城 CodModernWarfare:@白久谷 服务器腐竹:@爱摆烂の一氧化二氢 艰难地在开学前一刻把服务器端了上来,使用1.3.5即可直接进入服务器畅玩！",
+      "cover": "https://i1.hdslb.com/bfs/archive/b2a30a9921e48d763a06f26d97fefed5aa1b900d.jpg",
+      "duration": 183,
+      "durationText": "03:03",
+      "pubdate": 1756674000,
+      "tname": "",
+      "author": {
+        "mid": 1605216990,
+        "name": "袋子不是带子",
+        "face": "https://i0.hdslb.com/bfs/face/6c751c095c526946bd3e574f14f66bb9a8fafdd7.jpg"
+      },
+      "stats": {
+        "view": 95800,
+        "like": 1422,
+        "favorite": 2273,
+        "coin": 397,
+        "reply": 418
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "联机向",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "推荐宝藏游戏",
+        "沙盒游戏",
+        "整合包",
+        "FPS",
+        "我的世界",
+        "使命召唤",
+        "Minecraft",
+        "Craft of Duty",
+        "枪战",
+        "使命召唤:现代战争"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
       ]
     }
   ]
