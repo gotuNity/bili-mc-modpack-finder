@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:12:27+00:00",
+  "updatedAt": "2026-12-30T09:27:03+00:00",
   "total": 146,
   "meta": {
     "source": "bilibili-wbi-search",
@@ -8,9 +8,9 @@
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 2,
+      "accepted": 0,
       "grayZone": 48,
-      "rejected": 58,
+      "rejected": 60,
       "circuitTripped": false
     }
   },
