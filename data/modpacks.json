@@ -1,20 +1,321 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:23:02+00:00",
-  "total": 153,
+  "updatedAt": "2026-12-31T21:55:05+00:00",
+  "total": 160,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 4,
+      "accepted": 7,
       "grayZone": 45,
-      "rejected": 56,
+      "rejected": 53,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1NH2tzRERW",
+      "aid": 117882709082206,
+      "title": "【整合包发布】宝可梦：我的卡洛斯之旅，完美复刻动漫《宝可梦xyz》，宝玩家与MC玩家最沉浸式的一集！",
+      "packName": "宝可梦xyz",
+      "description": "如果那天在棱镜塔上，伸手接住呱呱泡蛙的人是你呢？ 从密阿雷机场出发，和小光、波加曼沿湖散步，穿过香薰市的红桥，等百刻市的日晷亮起，再去海边的精练之塔，见见可尔妮和路卡利欧。 等你带着八枚徽章走进卡洛斯联盟，记得回头看一眼。那只当初在你脚边蹦蹦跳跳的呱呱泡蛙，已经能迎着喷火龙的火焰，掷出水手里剑了。 整合包介绍 以 Minecraft 1.21.1 和方可梦 1.8.4 为基础，包含131章主线、76项支线、八座道馆、旅行露营、NPC互动、超级进化与六对六联盟决赛。 这一次，故事的主角是你。 —————————————— 下载链接：https://pan.quark.cn/s/1b9c912b1b64 q： 242291254",
+      "cover": "https://i1.hdslb.com/bfs/archive/e037fd34de3c2304933b988c0564b5f751abb99e.jpg",
+      "duration": 93,
+      "durationText": "01:33",
+      "pubdate": 1798747499,
+      "tname": "",
+      "author": {
+        "mid": 3461570589886526,
+        "name": "冰冻酸奶盒",
+        "face": "https://i2.hdslb.com/bfs/face/eef9228cca364121dcee69acad83ef6f1d2bf212.jpg"
+      },
+      "stats": {
+        "view": 171,
+        "like": 14,
+        "favorite": 15,
+        "coin": 4,
+        "reply": 3
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "剧情任务",
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "整合包",
+        "小智",
+        "宝可梦",
+        "我的世界",
+        "神奇宝贝",
+        "卡洛斯",
+        "宣传片",
+        "mc",
+        "xyz"
+      ],
+      "isOriginal": false,
+      "releaseScore": 94,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1Se2bzvE2n",
+      "aid": 117882256166397,
+      "title": "【整合包发布】万界小铺：次元行商！经营店铺、招募女仆、跨维度贸易！",
+      "packName": "万界小铺：次元行商 经营店铺、招募女仆、跨维度贸易",
+      "description": "《万界小铺：次元行商》是一款原创模拟经营整合包。 ◇从一间街边小店起步，自由进货、上架、定价与扩建。 ◇招募女仆，安排店员分工，打造自己的经营团队。 ◇经营餐馆与酒馆，为来自不同世界的顾客准备美食。 ◇接取跨维度委托，让女仆驾驶飞机、骑乘扫帚送货。 ◇探索未知世界，开辟商路，结识新的伙伴。 整合包信息 ◇ 游戏版本 Minecraft Java 1.20.1 ◇ 加载器 Forge 47.4.20 ◇ 整合包版本 0.1.0 试玩版 ◇ 主要玩法 模拟经营、探索冒险、农业烹饪、机械自动化 试玩与安装信息见置顶评论。 整合包仍在持续开发中，欢迎各位掌柜提出建议！",
+      "cover": "https://i2.hdslb.com/bfs/archive/b8b59e73cfc579966ec4b4893f573a9f4edf7867.jpg",
+      "duration": 74,
+      "durationText": "01:14",
+      "pubdate": 1798740748,
+      "tname": "",
+      "author": {
+        "mid": 400802930,
+        "name": "FreeSheep_羊",
+        "face": "https://i2.hdslb.com/bfs/face/26026b588f8d9a093096732ac9fcf92e9fe8672b.jpg"
+      },
+      "stats": {
+        "view": 113,
+        "like": 14,
+        "favorite": 8,
+        "coin": 11,
+        "reply": 6
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "科技工业",
+        "RPG冒险",
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "置顶评论自取"
+      ],
+      "biliTags": [
+        "料理",
+        "模拟经营",
+        "整合包",
+        "我的世界",
+        "车万女仆",
+        "店铺",
+        "mc"
+      ],
+      "isOriginal": true,
+      "releaseScore": 78,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:置顶评论自取(+20)",
+        "含MC版本:1.20.1(+10)",
+        "含加载器:Forge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1rG2bzSEfD",
+      "aid": 117882155440736,
+      "title": "将科学可控的伤害机制带到MC 开源mod [可可的战斗机制]",
+      "packName": "将科学可控的伤害机制带到 mod",
+      "description": "https://github.com/ANDAANCO/cocos-combat-mechanics",
+      "cover": "https://i0.hdslb.com/bfs/archive/b3186578c95f0016f195c830e15704c430a1340f.jpg",
+      "duration": 735,
+      "durationText": "12:15",
+      "pubdate": 1798739055,
+      "tname": "",
+      "author": {
+        "mid": 32217684,
+        "name": "大鬼狐",
+        "face": "https://i0.hdslb.com/bfs/face/333aa40bb9ef563062980aee518d0b96e5d9f7d3.jpg"
+      },
+      "stats": {
+        "view": 48,
+        "like": 2,
+        "favorite": 1,
+        "coin": 0,
+        "reply": 0
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "GitHub/Gitee"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "模组",
+        "数学",
+        "MOD",
+        "我的世界",
+        "机制",
+        "mc",
+        "热奶茶",
+        "mc整合包"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:GitHub/Gitee(+28)"
+      ]
+    },
+    {
+      "bvid": "BV14LSczREWK",
+      "aid": 117824626362215,
+      "title": "【MC大型整合包发布】开放ARPG地图-【避役科】",
+      "packName": "开放ARPG地图",
+      "description": "避役科制作组力在创作最纯粹的原创世界观ARPG地图。 目前已开放下载链接。 本地图目前开放了第一章主线内容和部分支线， 游玩时长至少在15小时。 第一章完整版尚待完成，制作组诚邀建筑大佬加入！",
+      "cover": "https://i0.hdslb.com/bfs/archive/33e17d22596de22515044d6d3b5927a91736ad47.jpg",
+      "duration": 207,
+      "durationText": "03:27",
+      "pubdate": 1798732800,
+      "tname": "",
+      "author": {
+        "mid": 3493127048399031,
+        "name": "避役科制作组",
+        "face": "https://i0.hdslb.com/bfs/face/b638f79a105744da6e418d3bf4b76140b7e39b34.jpg"
+      },
+      "stats": {
+        "view": 183,
+        "like": 12,
+        "favorite": 12,
+        "coin": 12,
+        "reply": 4
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "养老种田",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《苦难精算师》",
+        "RPG",
+        "沙盒游戏",
+        "我的世界",
+        "ARPG",
+        "影之刃",
+        "RPG地图"
+      ],
+      "isOriginal": true,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1cX24z1EbV",
+      "aid": 117881148937666,
+      "title": "【MC整合包测试发布】我的世界整合包余烬纪年v0.91测试版发布测试",
+      "packName": "余烬纪年v0.91测试版测试",
+      "description": "下载链接：https://pan.quark.cn/s/9e90f60e62aa qq交流群：317771910",
+      "cover": "https://i2.hdslb.com/bfs/archive/9d6e40d9cd436c5c76c3258bd6339a6fe0673985.jpg",
+      "duration": 141,
+      "durationText": "02:21",
+      "pubdate": 1798723856,
+      "tname": "",
+      "author": {
+        "mid": 159126768,
+        "name": "爱腻了不爱",
+        "face": "https://i0.hdslb.com/bfs/face/d7cdb62d663c33b5ceb11d45972c5271013dec0d.jpg"
+      },
+      "stats": {
+        "view": 52,
+        "like": 3,
+        "favorite": 4,
+        "coin": 0,
+        "reply": 0
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "整合包",
+        "沙盒游戏",
+        "我的世界",
+        "MOD",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 68,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1VN2tziEyF",
+      "aid": 117880746149793,
+      "title": "【MC整合包发布】Journey of Adventure - Epic fight：踏上一场充满冒险的旅途，打Boss，升级，没有复杂的机制，体验最简单的快乐",
+      "packName": "【MC整合包发布】Journey of Adventur",
+      "description": "Curseforge下载链接https://www.curseforge.com/minecraft/modpacks/journey-of-adventure-epic-fight 也可在PCL整合包搜索列表中下载！",
+      "cover": "https://i2.hdslb.com/bfs/archive/27fa222df4d2f5d409d59a6c89555e6516314318.jpg",
+      "duration": 167,
+      "durationText": "02:47",
+      "pubdate": 1798717729,
+      "tname": "",
+      "author": {
+        "mid": 3691005232548639,
+        "name": "Minecraft_Enke",
+        "face": "https://i0.hdslb.com/bfs/face/25b7b403081002769140db1504f6ba6cdd851141.jpg"
+      },
+      "stats": {
+        "view": 48,
+        "like": 4,
+        "favorite": 4,
+        "coin": 2,
+        "reply": 2
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "CurseForge",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Flash Funk》",
+        "我的世界",
+        "整合包",
+        "Journey of Adventure",
+        "宣传片",
+        "整合包发布"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
     {
       "bvid": "BV1RJ2szbEUz",
       "aid": 117880679110091,
@@ -7234,6 +7535,58 @@
         "简介含发布/更新说明(+14)",
         "含MC版本:1.20.1(+10)",
         "含加载器:Fabric(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1oR8kz6ECu",
+      "aid": 114945622611274,
+      "title": "【MC整合包地图发布】森语田园 -『方块人也要拥有属于自己的农场』",
+      "packName": "森语田园  『方块人也要拥有属于自己的农场』",
+      "description": "地图制作：@i江枫渔火i 服务端：﻿@真的是左泄sama嘛 视频拍摄+剪辑：@诗与炸鸡 游戏内任务背景：@宅一夏 下载链接：关注UP主后发送：森语田园",
+      "cover": "https://i1.hdslb.com/bfs/archive/b9c3d3554ea023bf0462af805ff709d4c74b3f1d.jpg",
+      "duration": 174,
+      "durationText": "02:54",
+      "pubdate": 1753931115,
+      "tname": "",
+      "author": {
+        "mid": 449328286,
+        "name": "i江枫渔火i",
+        "face": "https://i1.hdslb.com/bfs/face/42e13e17074227e4f060b2b07ad5c2c28beb8bc5.jpg"
+      },
+      "stats": {
+        "view": 616088,
+        "like": 13163,
+        "favorite": 15371,
+        "coin": 3290,
+        "reply": 1888
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "养老种田",
+        "魔改专家",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "整合包",
+        "我的世界",
+        "地图",
+        "多人",
+        "农场",
+        "种田",
+        "魔改",
+        "休闲"
+      ],
+      "isOriginal": false,
+      "releaseScore": 60,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
       ]
     },
     {
