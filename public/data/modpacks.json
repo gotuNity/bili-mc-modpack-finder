@@ -1,20 +1,134 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T23:42:30+00:00",
-  "total": 146,
+  "updatedAt": "2026-12-31T06:36:38+00:00",
+  "total": 149,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 0,
-      "grayZone": 46,
-      "rejected": 60,
+      "accepted": 3,
+      "grayZone": 44,
+      "rejected": 57,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1c72JzxEG2",
+      "aid": 117860093402618,
+      "title": "【整合包发布】「现已加入神秘时代4」神秘启旅2.0版本",
+      "packName": "「现已加入神秘时代4」神秘启旅2.0版本",
+      "description": "时隔三个月的更新，这就是我对神秘时代的所有理解 游戏版本：1.20.1 模组数量：318 整合包版本：正式版 1.10.5 作者：MGK 推荐JAVA17启动，内存分配8GB 下载链接： 夸克网盘：https://pan.quark.cn/s/7fef45163676 百度网盘：https://pan.baidu.com/s/1wWkZOGtP2TKIffmkeRIGcg?pwd=5uqc 整合包交流群： 一群·1020494436 游玩途中遇到任何问题可以到评论区或群里反馈",
+      "cover": "https://i1.hdslb.com/bfs/archive/fdcf569f7341abcc562b25e38caaf37fa6c30757.jpg",
+      "duration": 1121,
+      "durationText": "18:41",
+      "pubdate": 1798689600,
+      "tname": "",
+      "author": {
+        "mid": 22156950,
+        "name": "Verre",
+        "face": "https://i0.hdslb.com/bfs/face/ff817ff4cb5fa3b695c1a2fc9e3b2717a5ebcc9b.jpg"
+      },
+      "stats": {
+        "view": 5712,
+        "like": 437,
+        "favorite": 363,
+        "coin": 347,
+        "reply": 112
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《眼泪的香味》",
+        "沙盒游戏",
+        "魔法",
+        "整合包",
+        "神秘时代",
+        "我的世界",
+        "MOD",
+        "诡厄巫法",
+        "神秘启旅",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 94,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1HW22zKE2f",
+      "aid": 117877323596740,
+      "title": "【MC整合包发布: 永生V1.4】2026劲爆尾杀! 爆爽娱乐模式来袭!!",
+      "packName": "2026劲爆尾杀  爆爽娱乐模式来袭",
+      "description": "整合包：【永生·零 溯忆】发布 整合包版本：1.20.1；整合包主题：地牢肉鸽 支持多人,建议1~6,最多10人 整合包特色：几乎百分百原创内容(战斗体系,敌人,武器,收藏品等)，附带专属地图，给玩家流畅愉快的游戏体验 在探索途中，利用自己的【职业技能】，获得【天赋】和【收藏品】，构筑出自己喜欢的流派并且探索这个世界的真相吧! --------------------------- 目前为公测V1.4，后续会更新或调整部分内容 该整合包(包括核心模组和地图)永久免费 --------------------------- 夸克 客户端下载地址: 链接：https://pan.quark.cn/s/ea6e217d943f?pwd=bnWC 提取码：bnWC 夸克一直把服务端判定为违规文件orz 要服务端请加群或者走底下googledrive下载 Googledrive下载地址(内容一致): 客户端-下载包(需要下载): https://drive.google.com/file/d/123ZHXQL0mAOqoN6h6UZkeB1tkwnzDzoo/view?usp=sharing 服务端: https://drive.google.com/file/d/1tk5EGdTG9MRlKl_3bPJeSU518W77eBUc/view?usp=sharing -------------",
+      "cover": "https://i1.hdslb.com/bfs/archive/1d2d44b0e34f42e3c62add1ccb4bf90da96a834f.jpg",
+      "duration": 240,
+      "durationText": "04:00",
+      "pubdate": 1798675200,
+      "tname": "",
+      "author": {
+        "mid": 335350270,
+        "name": "TearH_Pi",
+        "face": "https://i1.hdslb.com/bfs/face/7832d5d78364e1967e4d7df37a113444b2daaeb6.jpg"
+      },
+      "stats": {
+        "view": 5273,
+        "like": 261,
+        "favorite": 200,
+        "coin": 135,
+        "reply": 41
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "轻量优化",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "推荐宝藏游戏",
+        "MC",
+        "地图",
+        "整合包",
+        "原创",
+        "模组",
+        "我的世界",
+        "肉鸽",
+        "炫酷",
+        "MC整合包"
+      ],
+      "isOriginal": true,
+      "releaseScore": 94,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
+      ]
+    },
     {
       "bvid": "BV1Pb2rztEUV",
       "aid": 117874102437536,
@@ -5535,6 +5649,62 @@
         "标题发布/版本意图(+26)",
         "含具体获取平台:夸克网盘(+28)",
         "含MC版本:1.21.1(+10)"
+      ]
+    },
+    {
+      "bvid": "BV1NWxz6nEhW",
+      "aid": 117532669251964,
+      "title": "【MC整合包发布: 永生V1.2】行至伟岸巨构的彼端，向着时空的尽头前进",
+      "packName": "行至伟岸巨构的彼端，向着时空的尽头前进",
+      "description": "整合包：【永生·零 溯忆】发布 整合包版本：1.20.1；整合包主题：地牢肉鸽 支持多人,建议1~6,最多10人 整合包特色：几乎百分百原创内容(战斗体系,敌人,武器,收藏品等)，附带专属地图，给玩家流畅愉快的游戏体验 在探索途中，利用自己的【职业技能】，获得【天赋】和【收藏品】，构筑出自己喜欢的流派并且探索这个世界的真相吧! --------------------------- 目前为公测V1.2，算是早期版本，后续会更新或调整大量新内容 如果你有建议/灵感需要提出/投稿，请加QQ群932358868私信我(群主)！ 该整合包(包括核心模组和地图)永久免费 --------------------------- 下载链接:请跳转新版视频简介:BV1HW22zKE2f --------------------------- 更新内容(V1.1d→V1.2) 3结局 新局外成长 军人,纵火者,血肉战士大重做,大量天赋优化/重构 成就系统实装 种子系统实装 历史对局实装 新UI系统全面实装 极大量的便捷性优化 两把新混沌品质武器,两种新品级(不朽/亘古) 更变态的挑战词条:\"神临\"系列实装，给永生顶级玩家的考验 --------------------------- 那么，祝你玩得开心 :D",
+      "cover": "https://i1.hdslb.com/bfs/archive/1d2d44b0e34f42e3c62add1ccb4bf90da96a834f.jpg",
+      "duration": 199,
+      "durationText": "03:19",
+      "pubdate": 1793406345,
+      "tname": "",
+      "author": {
+        "mid": 335350270,
+        "name": "TearH_Pi",
+        "face": "https://i1.hdslb.com/bfs/face/7832d5d78364e1967e4d7df37a113444b2daaeb6.jpg"
+      },
+      "stats": {
+        "view": 71027,
+        "like": 1083,
+        "favorite": 1608,
+        "coin": 438,
+        "reply": 314
+      },
+      "mcVersions": [
+        "1.20.1"
+      ],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "轻量优化",
+        "联机向"
+      ],
+      "downloadChannels": [
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "推荐宝藏游戏",
+        "我的世界",
+        "MC",
+        "模组",
+        "整合包",
+        "沙盒游戏",
+        "地图",
+        "像素风",
+        "永生"
+      ],
+      "isOriginal": true,
+      "releaseScore": 86,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)",
+        "含MC版本:1.20.1(+10)"
       ]
     },
     {
