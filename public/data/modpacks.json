@@ -1,20 +1,216 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T06:36:38+00:00",
-  "total": 149,
+  "updatedAt": "2026-12-31T15:23:02+00:00",
+  "total": 153,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 3,
-      "grayZone": 44,
-      "rejected": 57,
+      "accepted": 4,
+      "grayZone": 45,
+      "rejected": 56,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1RJ2szbEUz",
+      "aid": 117880679110091,
+      "title": "【我的世界】烦村黄昏3.6.9版本正式发布！重大更新",
+      "packName": "烦村黄昏3.6.9版本正式 重大更新",
+      "description": "📦【整合包怎么获取】 ① 刚关注的朋友，记得查收私信。 ② 已经关注过，直接私信我「获取」。 ③ 私信次数用完了？加群获取。 官网 https://villager-dusk.github.io/ 💬【玩家 QQ 群】 243868451 828359394 1073218502 1073217587 180748919 839949762(推荐加入，群成员较少) 1076548007(推荐加入，群成员较少) 选一个群就好，记得看公告🤤 找队友、看更新都可以来。反馈 bug 请带上截图或日志，说说怎么触发的。 ⚔️【3.6.9 更新一览】 00:18 六把新武器，01:30 七种魔法附魔 04:06 竞技场重做，04:27 黑斧 HIM 召唤末影龙！ 📺【烦村黄昏历代版本发布】 1.0 BV1j1421S7CD 1.3 BV1yr421u72d 1.4 BV12r421T7Lb 1.4.5 BV1svvkekEHo 2.0 BV17Ke3eME7F 2.0.5a BV1bBzEYMEgq 2.1.5 BV1XEfiYkEjP 3.0.0 BV1S98pzzEB9 3.0.0 Hotfix BV1gU8CzeEff 3.0.0 Hotfix 3 BV1DuthzREFP 3.0.1 BV1w4b5zAENx 3.0.3c BV1Dje7zNEMN 3.1.3 BV1wpxNzPEms",
+      "cover": "https://i2.hdslb.com/bfs/archive/9c139290f4485b24eb5b88ed6eace06ebd7c171f.jpg",
+      "duration": 277,
+      "durationText": "04:37",
+      "pubdate": 1798716711,
+      "tname": "",
+      "author": {
+        "mid": 1015730693,
+        "name": "玩了114514分钟mc",
+        "face": "https://i2.hdslb.com/bfs/face/83627c92ac2c90195901388e447267a7f943abf4.jpg"
+      },
+      "stats": {
+        "view": 1118,
+        "like": 91,
+        "favorite": 35,
+        "coin": 29,
+        "reply": 26
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "我的世界",
+        "整合包",
+        "冒险",
+        "沙盒游戏",
+        "MOD",
+        "Minecraft",
+        "烦村黄昏",
+        "史诗战斗",
+        "java版",
+        "烦村"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1QW2szdEwh",
+      "aid": 117880628776801,
+      "title": "我的世界;整合包发布「基因英雄·末日」0.39，征服者康/第一个后期BOSS更新!以及其他的一些更新内容...",
+      "packName": "我的世界;整合包发布「基因英雄·末日」0.39，征服者康",
+      "description": "我用夸克网盘给你分享了「基因英雄·末日0.39(1).zip」，点击链接或复制整段内容，打开「夸克APP」即可获取。 /~2a1f3dMSlk~:/ 链接：https://pan.quark.cn/s/53d158094f2e",
+      "cover": "https://i0.hdslb.com/bfs/archive/52fbe628bb8bd03b4d4056e467f39f4bbfd5fdea.jpg",
+      "duration": 395,
+      "durationText": "06:35",
+      "pubdate": 1798716328,
+      "tname": "",
+      "author": {
+        "mid": 3546891946035739,
+        "name": "水元呀",
+        "face": "https://i1.hdslb.com/bfs/face/1b35e200d0ade9ab0bbe275d96cac41ee42faaf1.jpg"
+      },
+      "stats": {
+        "view": 405,
+        "like": 39,
+        "favorite": 27,
+        "coin": 31,
+        "reply": 4
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "恐怖求生"
+      ],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "发现《神临》",
+        "漫威",
+        "MOD",
+        "生存",
+        "整合包",
+        "BOSS",
+        "沙盒游戏",
+        "我的世界",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1t52xzQECF",
+      "aid": 117880075131195,
+      "title": "【MC整合包发布:命轮无章4·诸神黄昏】如同开挂一般的战斗体验,无限成长的巫法枪械,这个元旦,让我们杀穿末日菌潮!",
+      "packName": "【MC整合包发布:命轮无章4·诸神黄昏】如同开挂一般的战",
+      "description": "本整合包为命轮无章4的改包 有原包有较大出入,请先游玩原包再来玩诸神黄昏 本整合包在关注后私信\"已三连\"也无法获取 下载链接:https://www.xyebbs.com/res-id/IR4 交流群:1018021087 一周下载过w火速推出服务端喵",
+      "cover": "https://i0.hdslb.com/bfs/archive/b2142d42b736b097f0c3d0858f353dcf97baa641.jpg",
+      "duration": 50,
+      "durationText": "00:50",
+      "pubdate": 1798707433,
+      "tname": "",
+      "author": {
+        "mid": 1593122193,
+        "name": "墨言eclipse",
+        "face": "https://i0.hdslb.com/bfs/face/4bb6e03c6d3a867540057fec0f4382c9229e2323.jpg"
+      },
+      "stats": {
+        "view": 1675,
+        "like": 96,
+        "favorite": 61,
+        "coin": 20,
+        "reply": 18
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "恐怖求生",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《BLOODSEEKER》",
+        "游戏实况",
+        "沙盒游戏",
+        "我的世界",
+        "枪械",
+        "Minecraft",
+        "诸神黄昏",
+        "战斗爽"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取,简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1dc2DzqERD",
+      "aid": 117879571809920,
+      "title": "[整合包更新]元旦更新内容介绍+鹿紫云一术式改动及特效~",
+      "packName": "元旦更新内容介绍+鹿紫云一术式改动及特效",
+      "description": "下载链接~请看该期视频内容简介~：BV1Ycxq6tEPA 本视频由夏知安的大肥鱼协同制作~然后鹿紫云一的特效也是靠大肥鱼弄的~ 本次主要更新了鹿紫云一和元旦物品相关内容哦~ 以及修复了一些其余bug，比如整合包里面JJE模组的一些bug，还有十影的相关问题以及优化~ 然后12月30号的版本的那个任务包-一些二好用的指令-里面的：咒力根基（Slop）六维清零，返还修炼点 这个由于我失误弄错了，那个重置的指令实则没有返还，那条指令的后面一段 是 norefund，需要把no去掉，refund这样才会返还修炼点哦~由于我懒得弄了~所以我打算下个版本在修啦~这个版本玩家需要的话就自己弄吧~（不小心弄没的那只能自己找办法啦~不好意思涅~）",
+      "cover": "https://i2.hdslb.com/bfs/archive/da03b9bb4e97f16968623106f04d3b8859997c6f.jpg",
+      "duration": 763,
+      "durationText": "12:43",
+      "pubdate": 1798699667,
+      "tname": "",
+      "author": {
+        "mid": 3493125104339313,
+        "name": "_夏知安_",
+        "face": "https://i0.hdslb.com/bfs/face/2fa76f68d6bfaa6e1769e6a2359dca32431800c1.jpg"
+      },
+      "stats": {
+        "view": 2090,
+        "like": 54,
+        "favorite": 20,
+        "coin": 30,
+        "reply": 3
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《Heroes 2.0》",
+        "我的世界MC",
+        "内容",
+        "活动",
+        "更新内容"
+      ],
+      "isOriginal": false,
+      "releaseScore": 76,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:简介网盘/链接(+20)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
     {
       "bvid": "BV1c72JzxEG2",
       "aid": 117860093402618,
