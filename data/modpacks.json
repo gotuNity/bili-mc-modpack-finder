@@ -1,20 +1,230 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T21:55:05+00:00",
-  "total": 160,
+  "updatedAt": "2027-01-01T02:49:19+00:00",
+  "total": 164,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 7,
-      "grayZone": 45,
-      "rejected": 53,
+      "accepted": 4,
+      "grayZone": 42,
+      "rejected": 56,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1cB2az8Eo5",
+      "aid": 117884269363451,
+      "title": "[整合包发布] 后室-新时代 | 是时候让minecraft整合包进入新时代了",
+      "packName": "后室 新时代   是时候让进入新时代了",
+      "description": "下载地址https://sanss.lanzout.com/iqa4C4lf0rib",
+      "cover": "https://i1.hdslb.com/bfs/archive/7f0038ac3667d333a5f7802d572fe09aa82c549a.jpg",
+      "duration": 59,
+      "durationText": "00:59",
+      "pubdate": 1798771466,
+      "tname": "",
+      "author": {
+        "mid": 440167419,
+        "name": "_TruNK",
+        "face": "https://i0.hdslb.com/bfs/face/e10b513a29dbbe14b04c928755a3ea756307f940.jpg"
+      },
+      "stats": {
+        "view": 2,
+        "like": 1,
+        "favorite": 0,
+        "coin": 0,
+        "reply": 0
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "蓝奏云",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "我的世界？我的世界启动！",
+        "整合包",
+        "我的世界",
+        "MOD",
+        "后室",
+        "ai"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:蓝奏云(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1Xo2azjEGr",
+      "aid": 117884068038215,
+      "title": "最强新手引导，化身末影龙娘『化龍』MC整合包1.4.1版本发布！",
+      "packName": "最强新手引导，化身末影龙娘『化龍』1.4.1版本",
+      "description": "整合包名字：化龍 整合包版本：1.4.1-fix 加载器版本：1.21.1 NeoForge QQ群：438513469 白龙、末影龙娘模型来源@伊洛是哥斯拉嘛 ，GPT龙娘参考图来源@ZipZipPipe 『化龍』是一款以龙为主题，以龙的成长与战斗、沉浸式剧情、龙娘化形为主要玩法的冒险整合包。 再次历经三月的打磨，终于是把世界观和剧情构建好了。新版本在极大扩展了序章剧情的同时，使用原创的NPC系统配合沉浸式新手引导，让从没接触过整合包的玩家，也能轻松上手。 同时还修复了大量的BUG，大幅提高了游戏稳定性，基本不会遇到游戏崩溃的问题了， 并且在性能优化上取得了质的飞跃，无论是低配电脑，还是手机端，都能轻松带动。 最后，祝大家元旦快乐！",
+      "cover": "https://i1.hdslb.com/bfs/archive/a53be2d74a514755cc565587b471afe725bf3a07.jpg",
+      "duration": 358,
+      "durationText": "05:58",
+      "pubdate": 1798768800,
+      "tname": "",
+      "author": {
+        "mid": 386355910,
+        "name": "Pork猪排",
+        "face": "https://i1.hdslb.com/bfs/face/754f8d210042ad6e40e5bc676a38d9eeca94a671.jpg"
+      },
+      "stats": {
+        "view": 711,
+        "like": 84,
+        "favorite": 56,
+        "coin": 66,
+        "reply": 17
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [
+        "RPG冒险",
+        "轻量优化",
+        "剧情任务"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "发现《你的盛夏永不凋谢》",
+        "末影龙",
+        "我的世界",
+        "沙盒游戏",
+        "MC",
+        "宣传片",
+        "龙娘",
+        "像素风",
+        "MC整合包",
+        "化龙"
+      ],
+      "isOriginal": true,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含获取指引:交流群获取(+20)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
+      ]
+    },
+    {
+      "bvid": "BV1Do28zBEjY",
+      "aid": 117883162068967,
+      "title": "我的世界：2027开年新作整合包发布明日之子超级英雄整合包生存试玩介绍",
+      "packName": "：2027开年新作明日之子超级英雄生存试玩介绍",
+      "description": "模组下载地址：https://www.curseforge.com/minecraft/mc-mods/man-of-tomorrow 汉化小伙伴@神评论rag 整合包作者@水元呀 血隐粉丝群：看动态置顶和动态置顶的置顶评论",
+      "cover": "https://i1.hdslb.com/bfs/archive/f0516b1cc5a6927835729b99676922f5ffb2db2b.jpg",
+      "duration": 438,
+      "durationText": "07:18",
+      "pubdate": 1798761600,
+      "tname": "",
+      "author": {
+        "mid": 40966125,
+        "name": "血隐Void",
+        "face": "https://i0.hdslb.com/bfs/face/622f81d60c7094b7970986d297050854a7c40f65.jpg"
+      },
+      "stats": {
+        "view": 789,
+        "like": 27,
+        "favorite": 21,
+        "coin": 9,
+        "reply": 6
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "CurseForge",
+        "置顶评论自取",
+        "交流群获取",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "推荐宝藏游戏",
+        "超人",
+        "钢铁侠",
+        "沙盒游戏",
+        "我的世界",
+        "DC",
+        "闪电侠",
+        "超级英雄",
+        "漫威",
+        "明日之子"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:CurseForge(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1yy2SzEEfS",
+      "aid": 117879420755517,
+      "title": "【MC整合包发布】来一场独特的非常规冒险之旅！超限征伐2.1正式发布！",
+      "packName": "来一场独特的非常规冒险之旅 超限征伐2.1正式",
+      "description": "超限征伐整合包也是迎来2.1版本的无敌大更新 超限征伐特色内容：FX战士久留美，类幸存者割草玩法，以及灭建国手套和极致的自由度 整合包下载： 下载链接：https://pan.quark.cn/s/c80557ba857f 另外也在xyebbs上发布了捏~可以去看看哦~（新人作者，多多关照捏~） 下载链接：https://www.xyebbs.com/resources/161913 推荐玩法： 想办法赚取足够多的emc在fx终端里兑换成日元，充值到超限终端里，体验更平衡的类幸存者闯关玩法。 也可以先去闯关赚点钱兑换成emc，在主世界里选一条喜欢的通关路线然后开始发展此路线的装备去征伐BOSS 还可以来和四位主角对话以及后续的剧情推进，直到最终攻略她~ 2.1更新日志 1.fx战士久留美：新增fx新闻的回复面板可以回复中文，之前只能输入英文字母。 2.超限终端玩法调整：关卡退出后，传送回主世界设置的重生点，而不是初始点。 3.超限终端玩法调整：技能配置，新增5种技能可任选选2种进行流派搭配，技能可以养成和升级。 4.超限终端玩法调整：武器熟练度强化，满级100级，新增4本不同等级的熟练度书。 5.超限终端玩法调整：波次削减到15波，并把每波时间上限压至到30秒，35秒，45秒，节奏更快。 6.超限终端玩法调整：第五波开始刷新携带装备的精英怪，第十波开始刷新携带重型装备的精英怪，第十",
+      "cover": "https://i1.hdslb.com/bfs/archive/d42bd17353b8e5e57af2ee70e4b936284ee54455.jpg",
+      "duration": 466,
+      "durationText": "07:46",
+      "pubdate": 1798758000,
+      "tname": "",
+      "author": {
+        "mid": 1480503380,
+        "name": "菩-提-树-下",
+        "face": "https://i2.hdslb.com/bfs/face/56611428778acc0aab35afae9cc7dd1efba30075.jpg"
+      },
+      "stats": {
+        "view": 580,
+        "like": 18,
+        "favorite": 10,
+        "coin": 2,
+        "reply": 4
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "剧情任务",
+        "枪械现代"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《ありがとう… (谢谢…)》",
+        "我的世界",
+        "整合包",
+        "枪械",
+        "恋爱",
+        "拔刀剑",
+        "冒险",
+        "类幸存者",
+        "超限征伐",
+        "肉鸽"
+      ],
+      "isOriginal": false,
+      "releaseScore": 84,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
     {
       "bvid": "BV1NH2tzRERW",
       "aid": 117882709082206,
