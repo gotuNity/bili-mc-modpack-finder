@@ -1,20 +1,122 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T11:16:32+00:00",
-  "total": 169,
+  "updatedAt": "2027-01-01T18:56:44+00:00",
+  "total": 172,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 5,
+      "accepted": 3,
       "grayZone": 41,
-      "rejected": 55,
+      "rejected": 57,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1rJ2YzhE5W",
+      "aid": 117885963863256,
+      "title": "【整合包发布】超帅的龙珠爽包【龙珠新生1.0】",
+      "packName": "超帅的龙珠爽包",
+      "description": "下载：https://pan.quark.cn/s/e7068ac050e0 pan.baidu.com/s/1_Md7ozSEij5POxjP24gJrA?pwd=1111 提取码: 1111 随着一个月的更新，整合包也趋于完善，在此发布1.0版本 还有什么问题可以问绵羊",
+      "cover": "https://i0.hdslb.com/bfs/archive/4428a5d082ce651c29c2c701682846e5e2f5126c.jpg",
+      "duration": 78,
+      "durationText": "01:18",
+      "pubdate": 1798804500,
+      "tname": "",
+      "author": {
+        "mid": 3546957331040542,
+        "name": "MC绵羊",
+        "face": "https://i1.hdslb.com/bfs/face/7ea0a95c5349fc899360d969a7cbea58826f88c7.jpg"
+      },
+      "stats": {
+        "view": 5757,
+        "like": 428,
+        "favorite": 172,
+        "coin": 235,
+        "reply": 154
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "宝可梦/动漫"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《DAN DAN 心魅かれてく》",
+        "龙珠",
+        "整合包",
+        "沙盒游戏",
+        "MC",
+        "我的世界",
+        "Minecraft",
+        "龙珠新生",
+        "我的世界中国版",
+        "整合包推荐"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)"
+      ]
+    },
+    {
+      "bvid": "BV1GH2izoEsN",
+      "aid": 117886316187638,
+      "title": "【无限圣斗：重生】V1.0发布，更好的战斗体验！",
+      "packName": "V1.0，更好的战斗体验",
+      "description": "无限圣斗：重生 V1.0终于发布了，一路走来已经从无限圣斗1.0做到重生1.0了啊 以下是下载链接 夸克盘： 链接：https://pan.quark.cn/s/7db22d63f4fe 度盘： 链接: https://pan.baidu.com/s/1-PvAhnuuomZ9xFKknPKwRg?pwd=1145 提取码: 1145",
+      "cover": "https://i2.hdslb.com/bfs/archive/6d0f06b37a3123a7964316d1e4442c74b2e355b7.jpg",
+      "duration": 138,
+      "durationText": "02:18",
+      "pubdate": 1798802707,
+      "tname": "",
+      "author": {
+        "mid": 3494376137296239,
+        "name": "senseiのプラナ",
+        "face": "https://i0.hdslb.com/bfs/face/40ee815320a4a98554d5d4606f9fe08e8567d291.jpg"
+      },
+      "stats": {
+        "view": 553,
+        "like": 14,
+        "favorite": 19,
+        "coin": 4,
+        "reply": 3
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "百度网盘",
+        "简介网盘/链接"
+      ],
+      "biliTags": [
+        "发现《SLOW MOTION (高燃版)》",
+        "整合包",
+        "我的世界",
+        "Minecraft",
+        "史诗战斗整合包",
+        "无限圣斗：重生",
+        "史诗战斗"
+      ],
+      "isOriginal": false,
+      "releaseScore": 68,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘,百度网盘(+28)",
+        "简介含发布/更新说明(+14)"
+      ]
+    },
     {
       "bvid": "BV1so2YzKEz6",
       "aid": 117885829648664,
@@ -64,6 +166,54 @@
         "标题强发布意图(+42)",
         "含具体获取平台:夸克网盘(+28)",
         "简介含发布/更新说明(+14)"
+      ]
+    },
+    {
+      "bvid": "BV1hr2YzjEUr",
+      "aid": 117885661879453,
+      "title": "1.1通用应力整合包正式版，游戏版本1.21.1，加载器NeoForge",
+      "packName": "1.1通用应力整合包正式版，游戏版本1.21.1，加载器",
+      "description": "「1.1通用应力整...orge」，点击链接或复制整段内容，打开「夸克APP」即可获取。 /~cb0c3dNJEz~:/ 链接：https://pan.quark.cn/s/d60d1b0bfce1",
+      "cover": "https://i1.hdslb.com/bfs/archive/194dc1f363cfbec33c15c7b1ab820342a5bf652b.jpg",
+      "duration": 946,
+      "durationText": "15:46",
+      "pubdate": 1798792856,
+      "tname": "",
+      "author": {
+        "mid": 3632319329994965,
+        "name": "胡桃LUO小号",
+        "face": "https://i2.hdslb.com/bfs/face/2978fe391d7d6f642527a95d7897b74b95d439de.jpg"
+      },
+      "stats": {
+        "view": 62,
+        "like": 4,
+        "favorite": 2,
+        "coin": 1,
+        "reply": 1
+      },
+      "mcVersions": [
+        "1.21.1"
+      ],
+      "loaders": [
+        "NeoForge"
+      ],
+      "gameplayTags": [],
+      "downloadChannels": [
+        "夸克网盘"
+      ],
+      "biliTags": [
+        "发现《ひやむぎ、そーめん、時々うどん》",
+        "我的世界",
+        "沙盒游戏",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 70,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘(+28)",
+        "含MC版本:1.21.1(+10)",
+        "含加载器:NeoForge(+6)"
       ]
     },
     {
