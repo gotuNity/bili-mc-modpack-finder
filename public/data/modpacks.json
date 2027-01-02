@@ -1,20 +1,70 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T15:25:36+00:00",
-  "total": 179,
+  "updatedAt": "2027-01-02T20:49:25+00:00",
+  "total": 180,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 5,
-      "grayZone": 43,
-      "rejected": 55,
+      "accepted": 1,
+      "grayZone": 34,
+      "rejected": 59,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV15smGzhEHw",
+      "aid": 117893110957623,
+      "title": "【最新整合包更新】最终魔法使：1.0.1正式版宣传片",
+      "packName": "最终魔法使：1.0.1宣传片",
+      "description": "交流群：1092111806 整合包链接：https://bbsmc.net/modpack/fme",
+      "cover": "https://i0.hdslb.com/bfs/archive/52ddf9991e30fbac5be0e7562f40ea0588913142.jpg",
+      "duration": 48,
+      "durationText": "00:48",
+      "pubdate": 1798906180,
+      "tname": "",
+      "author": {
+        "mid": 1424949239,
+        "name": "落烟雨辰呀",
+        "face": "https://i2.hdslb.com/bfs/face/e7b0dc828be411a30fdb54271c82f5feb701e08c.jpg"
+      },
+      "stats": {
+        "view": 748,
+        "like": 65,
+        "favorite": 58,
+        "coin": 26,
+        "reply": 13
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "魔法奇幻",
+        "RPG冒险"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "沙盒游戏",
+        "RPG",
+        "我的世界",
+        "整合包",
+        "MOD",
+        "魔法",
+        "最终魔法使",
+        "最新",
+        "像素风"
+      ],
+      "isOriginal": false,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
+      ]
+    },
     {
       "bvid": "BV138mgzJEcU",
       "aid": 117892490205606,
