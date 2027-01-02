@@ -1,20 +1,127 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T00:47:29+00:00",
-  "total": 172,
+  "updatedAt": "2027-01-02T07:48:58+00:00",
+  "total": 174,
   "meta": {
     "source": "bilibili-wbi-search",
     "llmReviewEnabled": false,
     "lastRunStats": {
       "searchHits": 300,
       "inspected": 60,
-      "accepted": 0,
-      "grayZone": 40,
-      "rejected": 60,
+      "accepted": 2,
+      "grayZone": 41,
+      "rejected": 58,
       "circuitTripped": false
     }
   },
   "items": [
+    {
+      "bvid": "BV1LjmMznEDD",
+      "aid": 117889453528796,
+      "title": "【整合包发布】尘土哀歌 PVE末日搜打撤RPG 深度定制魔改",
+      "packName": "尘土哀歌 PVE末日搜打撤RPG 深度定制魔改",
+      "description": "前往BBSMC下载: https://bbsmc.net/modpack/ctag 经过几个月的更新尘土哀歌从0.4.21版本脱胎换骨了，玩法和内容很多，就不全部展示了，目前进度大概是刚打完肉山，另外整合包含定制光影，带不动可以关了不影响。 整合包以RPG搜打撤为主要玩法，结合了七日杀、泰拉瑞亚、消失的光芒的玩法，整合包理论无人数上限，推荐人数为1-4人游玩。 后续也会继续沉底，感谢大家支持。 粉丝群： ①980602143 ②1055382189 ③775965995",
+      "cover": "https://i2.hdslb.com/bfs/archive/51a8179342f4c73ad8c307e5a984727a98322cbf.jpg",
+      "duration": 180,
+      "durationText": "03:00",
+      "pubdate": 1798859280,
+      "tname": "",
+      "author": {
+        "mid": 24549773,
+        "name": "Wizard烈黉",
+        "face": "https://i2.hdslb.com/bfs/face/c7f93868763990e7bdaf488ebb8222a3b3dd64eb.jpg"
+      },
+      "stats": {
+        "view": 1466,
+        "like": 152,
+        "favorite": 146,
+        "coin": 88,
+        "reply": 34
+      },
+      "mcVersions": [],
+      "loaders": [],
+      "gameplayTags": [
+        "RPG冒险",
+        "恐怖求生",
+        "魔改专家"
+      ],
+      "downloadChannels": [
+        "交流群获取"
+      ],
+      "biliTags": [
+        "发现《Run, Jump, Fight》",
+        "我的世界",
+        "丧尸",
+        "整合包",
+        "沙盒游戏",
+        "RPG",
+        "冒险",
+        "搜打撤",
+        "尘土哀歌",
+        "寒假"
+      ],
+      "isOriginal": true,
+      "releaseScore": 62,
+      "releaseReasons": [
+        "标题强发布意图(+42)",
+        "含获取指引:交流群获取(+20)"
+      ]
+    },
+    {
+      "bvid": "BV1RvmTzEEvc",
+      "aid": 117889906574882,
+      "title": "［MC 手机Java版］【方境助手】2.0 正式版，修复大量bug，毛玻璃界面 + 一键优化",
+      "packName": "［MC 手机Java版］【方境助手】2.0 正式版，修复",
+      "description": "方境助手 2.0.0 正式版 · 构建 38 更新啦！MON 0.7 手机移植版（ZL2 / FCL）的配置与优化小助手。 ### 构建 38 更新 - 修正方境队友人数扩展 fangjing-squad-limit.jar 缺少 pack.mcmeta，导致 Forge 报「未能加载有效的 ResourcePackInfo」的问题；旧版扩展重新应用一次即可修复。 - 新增 Rust 原生核心 JNI：方案参数计算（JVM 内存/视距/分辨率）与雪花粒子物理，原生库缺失或异常时自动回退 JS 实现。 ### 2.0 正式版亮点 - 全新多色毛玻璃界面：十套配色、工具页四色毛玻璃、滚动高斯模糊；保留开屏壁纸与正式版字样，轻触可跳过。 - 方镜流畅引擎 1.0：按本机能力检测游戏模式、高刷与 CPU 控热，检测结果与可选优化分开显示，支持回读与恢复。 - 整合包：自动识别 MON 0.7.5 与 Forge 启动参数，支持签名版 0.1.54 队友人数扩展（1/2 人，恢复 4 人移除扩展）。新增手电筒黑屏与镭射兼容方案。 - 存档：自动查找 ZL2 / FCL 独立与共享目录，核对世界数量、名称与路径，支持备份、修复、回收站。 - 作者方案：按模组名匹配，保留已有版本和停用项；键位同步、MG / MGL 渲染器与 ZL2 / FCL 启动器方案。 - 六幅功能页动态壁纸（Aame、X",
+      "cover": "https://i2.hdslb.com/bfs/archive/f6143b51d69a79afd0d47c24521d0b853be6bc4c.jpg",
+      "duration": 217,
+      "durationText": "03:37",
+      "pubdate": 1798857269,
+      "tname": "",
+      "author": {
+        "mid": 3546581089388600,
+        "name": "MCleader_",
+        "face": "https://i2.hdslb.com/bfs/face/c322649437768c55c758b7395019c40cf76f9d3a.jpg"
+      },
+      "stats": {
+        "view": 1097,
+        "like": 54,
+        "favorite": 40,
+        "coin": 12,
+        "reply": 19
+      },
+      "mcVersions": [],
+      "loaders": [
+        "Forge"
+      ],
+      "gameplayTags": [
+        "轻量优化"
+      ],
+      "downloadChannels": [
+        "夸克网盘",
+        "GitHub/Gitee",
+        "置顶评论自取"
+      ],
+      "biliTags": [
+        "发现《HYPNOTIC》",
+        "我的世界",
+        "沙盒游戏",
+        "Minecraft",
+        "FCL启动器",
+        "ZL2启动器",
+        "我的世界手机优化",
+        "mon0.7",
+        "我的世界战术整合包",
+        "我的世界手机版"
+      ],
+      "isOriginal": false,
+      "releaseScore": 60,
+      "releaseReasons": [
+        "标题发布/版本意图(+26)",
+        "含具体获取平台:夸克网盘,GitHub/Gitee(+28)",
+        "含加载器:Forge(+6)"
+      ]
+    },
     {
       "bvid": "BV1rJ2YzhE5W",
       "aid": 117885963863256,
